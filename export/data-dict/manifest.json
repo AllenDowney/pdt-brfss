@@ -1,6 +1,6 @@
 {
  "pdt_version": "0.1.0",
- "inputs_sha256": "1d91a5f7adfdd056a13e2a209f092fc60532c2d013dd279b7e4ad337661a0b12",
+ "inputs_sha256": "c5f0bd5af216c9d55c57b5adfb90b12ff8975de5a46f2ee3e603bc670d405d70",
  "dataset": "brfss",
  "spec": "0.1.0",
  "files": [
@@ -28,7 +28,7 @@
    "provenance_fields": 138,
    "untyped": 3,
    "open_ranges": 1,
-   "missing_codes": 33,
+   "missing_codes": 34,
    "groups": 148,
    "links": 300,
    "histories": 24
@@ -41,7 +41,7 @@
    "provenance_fields": 138,
    "untyped": 3,
    "open_ranges": 1,
-   "missing_codes": 34,
+   "missing_codes": 35,
    "groups": 148,
    "links": 300,
    "histories": 24

@@ -83,6 +83,7 @@ ROW = re.compile(rf"^\s{{0,14}}({VALUE})\s+(\S.*?)\s{{2,}}({NUM})\s+({NUM})\s+({
 ROW_NO_LABEL = re.compile(rf"^\s{{0,14}}({VALUE})\s{{2,}}({NUM})\s+({NUM})\s+({NUM})\s*$")   # IYEAR
 COUNTS_AT_END = re.compile(rf"^(.*?)\s{{2,}}({NUM})\s+({NUM})\s+({NUM})\s*$")
 ROW_ONE_COUNT = re.compile(rf"^\s{{0,14}}({VALUE})\s+(\S.*?)\s{{2,}}([\d,]+)(?:\s+\.\s+\.)?\s*$")
+ROW_BLANK_COUNT = re.compile(r"^\s{0,14}(BLANK)\s{2,}([\d,]+)\s*$")   # _RACEGR2 2011-12: a count, no label
 ROW_NO_COUNTS = re.compile(r"^\s{0,14}(BLANK|HIDDEN|[-\d.]+(?:\s*-\s*[-\d.]+)?)\s{2,}(\S.*?)\s*$")
 VALUE_TOKEN = re.compile(r"^(BLANK|HIDDEN|-?[\d.]+(?:\s*-(?:\s*-?[\d.]+)?)?)$")
 RANGE_END = re.compile(r"^\s{0,14}(-?[\d.]+)(?:\s+(.*))?$")
@@ -124,6 +125,11 @@ def parse_rows_pdf(lines):
         if m and VALUE_TOKEN.match(m.group(1).strip()):
             rows.append({"value": re.sub(r"\s+", " ", m.group(1).strip()), "label": m.group(2).strip(),
                          "notes": [], "frequency": number(m.group(3)), "percent": None, "weighted": None})
+            continue
+        m = ROW_BLANK_COUNT.match(text)
+        if m:
+            rows.append({"value": "BLANK", "label": "", "notes": [],
+                         "frequency": number(m.group(2)), "percent": None, "weighted": None})
             continue
         m = ROW_NO_COUNTS.match(text)
         if m and VALUE_TOKEN.match(m.group(1).strip()) and not text.strip().startswith("Notes:"):

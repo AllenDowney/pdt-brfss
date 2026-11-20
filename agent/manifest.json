@@ -1,6 +1,6 @@
 {
  "pdt_version": "0.1.0",
- "inputs_sha256": "1d91a5f7adfdd056a13e2a209f092fc60532c2d013dd279b7e4ad337661a0b12",
+ "inputs_sha256": "c5f0bd5af216c9d55c57b5adfb90b12ff8975de5a46f2ee3e603bc670d405d70",
  "dataset": "brfss",
  "max_tokens": 20000,
  "shards": [
@@ -27,7 +27,7 @@
      "path": "shards/table/2011.jsonl",
      "form": "jsonl",
      "variables": 23,
-     "tokens": 8231
+     "tokens": 8283
     },
     {
      "path": "shards/table/2011.txt",
@@ -60,7 +60,7 @@
      "path": "shards/table/2012.jsonl",
      "form": "jsonl",
      "variables": 23,
-     "tokens": 8230
+     "tokens": 8282
     },
     {
      "path": "shards/table/2012.txt",
@@ -723,7 +723,7 @@
      "path": "shards/group/2011-section-calculated-race-variables.jsonl",
      "form": "jsonl",
      "variables": 1,
-     "tokens": 579
+     "tokens": 631
     },
     {
      "path": "shards/group/2011-section-calculated-race-variables.txt",
@@ -1383,7 +1383,7 @@
      "path": "shards/group/2012-section-calculated-race-variables.jsonl",
      "form": "jsonl",
      "variables": 1,
-     "tokens": 579
+     "tokens": 631
     },
     {
      "path": "shards/group/2012-section-calculated-race-variables.txt",

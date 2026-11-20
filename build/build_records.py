@@ -207,6 +207,16 @@ def build_variable(year, name, concept, entry, frame, data_label):
         if v == "HIDDEN":       # "Data not displayed": the codebook hides the distribution (strata, weights)
             hidden_note = f"The codebook doesn't print this variable's values: \"{row['label']}\"."
             continue
+        if v == "BLANK" and not row["label"]:
+            # _RACEGR2 2011-12: a BLANK row with a count and no label. The percentages leave it
+            # out, but the codebook doesn't say what it is, so it stays unresolved (STANDARD.md §4.2).
+            values.append({"code": ".", "kind": "unresolved",
+                           "origin": {"origin": "publisher", "source": cb_source,
+                                      "note": (f"The {year} codebook lists BLANK with frequency "
+                                               f"{row['frequency']:,} and no label or percentages. "
+                                               "Checked the codebook entry and the variable's notes; "
+                                               "neither says what it means.")}})
+            continue
         types = missing_types(row["label"]) if row["label"] else None
         val = {"code": code_of(v, is_text), "kind": "missing" if types else "valid"}
         if row["label"]:
