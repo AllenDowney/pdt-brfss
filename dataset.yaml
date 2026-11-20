@@ -1,0 +1,85 @@
+# The dataset, its terms and its releases (STANDARD.md §2.1, §8).
+# Schema: PublicDataToolkit/schema/dataset.schema.json. Edited by hand.
+standard_version: "0.1"
+id: brfss
+kind: survey
+title: "Behavioral Risk Factor Surveillance System"
+publisher:
+  name: "Centers for Disease Control and Prevention (CDC), Division of Population Health"
+  url: "https://www.cdc.gov/"
+url: "https://www.cdc.gov/brfss/"
+description: >
+  An annual telephone survey of US adults about health-related risk behaviors, chronic
+  health conditions and use of preventive services, run by the state health departments
+  with the CDC since 1984. Since 2011 it samples cell phones as well as landlines, and its
+  weights are raked rather than post-stratified. Each year has a core questionnaire asked
+  in every state, optional modules that each state chooses, and questions a state adds itself.
+citation: >
+  Centers for Disease Control and Prevention (CDC). Behavioral Risk Factor Surveillance
+  System Survey Data. Atlanta, Georgia: U.S. Department of Health and Human Services,
+  Centers for Disease Control and Prevention, [year].
+terms:
+  url: "https://www.cdc.gov/other/agencymaterials.html"
+  summary: >
+    The BRFSS public files have no data use agreement; the annual data pages, the BRFSS Data
+    User Guide (2013) and the annual overviews say nothing about use or redistribution. CDC's
+    "Use of Agency Materials" applies: "Most of the information on the CDC and ATSDR websites
+    is not subject to copyright, is in the public domain, and may be freely used or
+    reproduced without obtaining copyright permission," provided that (1) the material is
+    attributed to CDC ("Source: CDC"); (2) a disclaimer says the use doesn't imply
+    endorsement by CDC, HHS or the US government; (3) the substantive content isn't changed;
+    and (4) the use says the material is available on the agency's website for no charge.
+    The publisher's files ship unchanged, the common format is a lossless re-encoding, and
+    corrections stay separate from the source records, so (3) holds. The README carries (1),
+    (2) and (4). Allen Downey decided these terms on 2026-11-19 (PublicDataToolkit Task 30).
+  notice: >
+    Source: CDC, Behavioral Risk Factor Surveillance System (BRFSS). The BRFSS data and
+    documentation were developed by the Centers for Disease Control and Prevention and are
+    available at no charge on the CDC website, https://www.cdc.gov/brfss/. This use of the
+    material, including any links to the CDC website, does not imply endorsement by CDC, HHS
+    or the United States Government.
+  data: ship
+  documentation: ship
+  metadata: ship
+  llm_processing: allowed
+  reviewed_by: Allen Downey
+  reviewed_on: "2026-11-19"
+naming:
+  case: upper
+  note: >
+    Names are uppercase in the data and the codebooks. A leading underscore marks a variable
+    CDC calculated from others (the Data User Guide, p. 10).
+design:
+  weights: [_LLCPWT]
+  strata: _STSTR
+  psu: _PSU
+  note: >
+    _LLCPWT is the final weight for the combined landline and cell-phone file. Optional
+    modules fielded on only some of a state's questionnaire versions have their own weights in
+    the version files, which this repo doesn't cover.
+dimensions:
+  wave:
+    label: "survey year"
+    note: >
+      The year of the annual file. Interviews for a year's file continue into the first months
+      of the next year, so IYEAR (the interview year) isn't the wave; the data has no wave column.
+  sample:
+    label: "state"
+    note: >
+      Used only for items in optional modules, which each state chooses to field: an
+      availability entry with a sample is the state with that FIPS code (_STATE) asking the
+      item that year. Core items are asked in every state and have no sample.
+releases:
+  - {id: "2011", label: "BRFSS 2011 (landline and cell phone)", status: current, sources: [brfss-2011-data, brfss-2011-codebook, brfss-2011-calculated]}
+  - {id: "2012", label: "BRFSS 2012 (landline and cell phone)", status: current, sources: [brfss-2012-data, brfss-2012-codebook, brfss-2012-calculated]}
+  - {id: "2013", label: "BRFSS 2013 (landline and cell phone)", status: current, sources: [brfss-2013-data, brfss-2013-codebook, brfss-2013-calculated]}
+  - {id: "2014", label: "BRFSS 2014 (landline and cell phone)", status: current, sources: [brfss-2014-data, brfss-2014-codebook, brfss-2014-calculated]}
+  - {id: "2015", label: "BRFSS 2015 (landline and cell phone)", status: current, sources: [brfss-2015-data, brfss-2015-codebook, brfss-2015-calculated]}
+  - {id: "2016", label: "BRFSS 2016 (landline and cell phone)", status: current, sources: [brfss-2016-data, brfss-2016-codebook, brfss-2016-calculated]}
+  - {id: "2017", label: "BRFSS 2017 (landline and cell phone)", status: current, sources: [brfss-2017-data, brfss-2017-codebook, brfss-2017-calculated]}
+  - {id: "2018", label: "BRFSS 2018 (landline and cell phone)", status: current, sources: [brfss-2018-data, brfss-2018-codebook, brfss-2018-calculated]}
+  - {id: "2019", label: "BRFSS 2019 (landline and cell phone)", status: current, sources: [brfss-2019-data, brfss-2019-codebook, brfss-2019-calculated]}
+  - {id: "2020", label: "BRFSS 2020 (landline and cell phone)", status: current, sources: [brfss-2020-data, brfss-2020-codebook, brfss-2020-calculated]}
+  - {id: "2021", label: "BRFSS 2021 (landline and cell phone)", status: current, sources: [brfss-2021-data, brfss-2021-codebook, brfss-2021-calculated]}
+  - {id: "2022", label: "BRFSS 2022 (landline and cell phone)", status: current, sources: [brfss-2022-data, brfss-2022-codebook, brfss-2022-calculated]}
+  - {id: "2023", label: "BRFSS 2023 (landline and cell phone)", status: current, sources: [brfss-2023-data, brfss-2023-codebook, brfss-2023-calculated]}

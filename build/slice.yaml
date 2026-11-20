@@ -1,0 +1,36 @@
+# The slice: 23 concepts over the 2011-2023 annual files. Edited by hand; read by
+# build/build_records.py. Each concept lists the name its variable has in each year
+# (`names`: a year range, or `all`), as the annual SAS layouts (SASOUT<yy>_LLCP.SAS) and the
+# data files spell it. A concept is our grouping for building and reporting, not a claim
+# that two names are the same item: links come only from the publisher's statements and
+# from the naming rule in build_links.py (STANDARD.md §5.2, rule 2).
+#
+# measure (origin: hand) is the kind of quantity the valid values are (STANDARD.md §4.1).
+years: [2011, 2023]
+concepts:
+  # design
+  state:        {names: {all: _STATE},   measure: categorical}
+  iyear:        {names: {all: IYEAR},    measure: categorical}
+  stratum:      {names: {all: _STSTR},   measure: identifier}
+  psu:          {names: {all: _PSU},     measure: identifier}
+  weight:       {names: {all: _LLCPWT},  measure: weight}
+  # demographics
+  sex:          {names: {2011-2017: SEX, 2018: SEX1, 2019-2023: SEXVAR}, measure: categorical}
+  age_group:    {names: {all: _AGEG5YR}, measure: ordinal}
+  race_group:   {names: {2011-2012: _RACEGR2, 2013-2021: _RACEGR3, 2022: _RACEGR4, 2023: _RACEGR3}, measure: categorical}
+  education:    {names: {all: EDUCA},    measure: ordinal}
+  income:       {names: {2011-2020: INCOME2, 2021-2023: INCOME3}, measure: ordinal}
+  # outcomes
+  general_health: {names: {all: GENHLTH},  measure: ordinal}
+  physical_days:  {names: {all: PHYSHLTH}, measure: count}
+  mental_days:    {names: {all: MENTHLTH}, measure: count}
+  depression:     {names: {2011-2018: ADDEPEV2, 2019-2023: ADDEPEV3}, measure: categorical}
+  life_satisfaction: {names: {2011-2017: LSATISFY, 2022-2023: LSATISFY}, measure: ordinal}
+  drink_days:     {names: {2011-2021: ALCDAY5, 2022-2023: ALCDAY4}, measure: count}
+  binge_count:    {names: {all: DRNK3GE5}, measure: count}
+  binge:          {names: {2011-2021: _RFBING5, 2022-2023: _RFBING6}, measure: categorical}
+  smoked_100:     {names: {all: SMOKE100}, measure: categorical}
+  smoking_now:    {names: {all: SMOKDAY2}, measure: categorical}
+  smoker_status:  {names: {all: _SMOKER3}, measure: categorical}
+  bmi:            {names: {all: _BMI5},    measure: continuous}
+  bmi_category:   {names: {all: _BMI5CAT}, measure: ordinal}

@@ -1,0 +1,1813 @@
+# Every file this repo depends on (STANDARD.md §2.2). Edited by hand; first written from
+# the CDC's annual-data pages. www.cdc.gov refuses curl's and browsers' User-Agents (403)
+# but accepts urllib's, so `make download` fetches them all.
+sources:
+- id: brfss-2011-overview
+  title: 'BRFSS 2011: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2011/pdf/overview_11.pdf
+  path: data/raw/2011/overview_11.pdf
+  releases:
+  - '2011'
+  documents:
+  - '2011'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 57803
+  sha256: ffcad41e3d03fca852e8bdaf0cde80916cc74b698d75c19e388e178b7c19bd18
+- id: brfss-2011-codebook
+  title: 'BRFSS 2011: Codebook'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2011/pdf/CODEBOOK11_LLCP.pdf
+  path: data/raw/2011/CODEBOOK11_LLCP.pdf
+  releases:
+  - '2011'
+  documents:
+  - '2011'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 2820289
+  sha256: fba4ea5d3a7df5301b2095fa38b4d7db7e350942d865fc1cc2f6cb4545eb62fb
+- id: brfss-2011-calculated
+  title: 'BRFSS 2011: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2011/pdf/2011_Calculated_Variables_Version29.pdf
+  path: data/raw/2011/2011_Calculated_Variables_Version29.pdf
+  releases:
+  - '2011'
+  documents:
+  - '2011'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 383655
+  sha256: 9db0c1163cfbae2d70da74b2d17dfc0d4a6c460c95c19f26958ba8944d39c866
+- id: brfss-2011-comparability
+  title: 'BRFSS 2011: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2011/pdf/compare_11_20121212.pdf
+  path: data/raw/2011/compare_11_20121212.pdf
+  releases:
+  - '2011'
+  documents:
+  - '2011'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 57227
+  sha256: 71e7289d84ba72ad09817e66556f5f8b475939626bc1d82af334b2e5921586cb
+- id: brfss-2011-modules
+  title: 'BRFSS 2011: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2011.htm
+  path: data/raw/2011/state2011.htm
+  releases:
+  - '2011'
+  documents:
+  - '2011'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 87956
+  sha256: 53361516e9935a08eeeacb21e7676bd6ad73131f6f0e0fd48b47a01707cbeb12
+- id: brfss-2011-data
+  title: 'BRFSS 2011: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2011/files/LLCP2011XPT.ZIP
+  path: data/raw/2011/LLCP2011XPT.ZIP
+  releases:
+  - '2011'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 131547028
+  sha256: b8839b393b2f162571223ea40f4f7e60027e24638c200b2ed4751cc7df6f3ad9
+- id: brfss-2011-layout
+  title: 'BRFSS 2011: Variable layout'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2011/pdf/LLCP_VarLayout_11_OneColumn.pdf
+  path: data/raw/2011/LLCP_VarLayout_11_OneColumn.pdf
+  releases:
+  - '2011'
+  documents:
+  - '2011'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 105241
+  sha256: 59569fa65dc9cbfbc2ad2e2fa733d94d3f61163c3a272a68e289c3b4f286b664
+- id: brfss-2011-sasout
+  title: 'BRFSS 2011: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2011/files/SASOUT11_LLCP.SAS
+  path: data/raw/2011/SASOUT11_LLCP.SAS
+  releases:
+  - '2011'
+  documents:
+  - '2011'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 44596
+  sha256: a55355180faa201c6e0e19337f1a4be03a4c78ba8075a117729a625bd4cf7d5a
+- id: brfss-2011-formas
+  title: 'BRFSS 2011: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2011/files/Formas11.sas
+  path: data/raw/2011/Formas11.sas
+  releases:
+  - '2011'
+  documents:
+  - '2011'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 13690
+  sha256: 300b92609207582883e2cecd15ebd276603433144857c32297008505a79c93c7
+- id: brfss-2012-overview
+  title: 'BRFSS 2012: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2012/pdf/Overview_2012.pdf
+  path: data/raw/2012/Overview_2012.pdf
+  releases:
+  - '2012'
+  documents:
+  - '2012'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 100185
+  sha256: 28eef3e41678b4adb17da0507eea4a5731fb959a4e1661992fc052dae59405c5
+- id: brfss-2012-codebook
+  title: 'BRFSS 2012: Codebook'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2012/pdf/CODEBOOK12_LLCP.pdf
+  path: data/raw/2012/CODEBOOK12_LLCP.pdf
+  releases:
+  - '2012'
+  documents:
+  - '2012'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 2432624
+  sha256: 285dbc61f3071e53e7e5d2fb063ce331a6649f6ee866ce8fa96fe0a277c83313
+- id: brfss-2012-calculated
+  title: 'BRFSS 2012: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2012/pdf/2012_Calculated_Variables.pdf
+  path: data/raw/2012/2012_Calculated_Variables.pdf
+  releases:
+  - '2012'
+  documents:
+  - '2012'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 272142
+  sha256: b299ab8a1a0295fe8502b7923261e5532d91aada25dd0d2fc7b91e881b638655
+- id: brfss-2012-comparability
+  title: 'BRFSS 2012: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2012/pdf/Compare_2012.pdf
+  path: data/raw/2012/Compare_2012.pdf
+  releases:
+  - '2012'
+  documents:
+  - '2012'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 107618
+  sha256: dd29d930f87321f02126f0a24ba66c79a2d1623ef206211c4647278a4bbf705e
+- id: brfss-2012-modules
+  title: 'BRFSS 2012: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2012.htm
+  path: data/raw/2012/state2012.htm
+  releases:
+  - '2012'
+  documents:
+  - '2012'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 88074
+  sha256: 95588d2c164e9f57a541aa980c061bd07e30cb31b08cd9684ea7f9334cf69abb
+- id: brfss-2012-data
+  title: 'BRFSS 2012: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2012/files/LLCP2012XPT.ZIP
+  path: data/raw/2012/LLCP2012XPT.ZIP
+  releases:
+  - '2012'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 95413628
+  sha256: 74dfb4dad0eab7a9d84134477a98796dcc1ad9eb7e853e89ebc0d4a5d6be04a5
+- id: brfss-2012-layout
+  title: 'BRFSS 2012: Variable layout'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2012/LLCP_VarLayout_12_OneColumn.HTML
+  path: data/raw/2012/LLCP_VarLayout_12_OneColumn.HTML
+  releases:
+  - '2012'
+  documents:
+  - '2012'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 146399
+  sha256: 0cb4fe67bceb4f3c54774ceb01b4aa11449b79cf4bdc2fc518b66ec2e0ea6791
+- id: brfss-2012-sasout
+  title: 'BRFSS 2012: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2012/files/SASOUT12_LLCP.SAS
+  path: data/raw/2012/SASOUT12_LLCP.SAS
+  releases:
+  - '2012'
+  documents:
+  - '2012'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 36719
+  sha256: 66fabb674cd5871f7f1f4c7dd88bf22d1adc854dd34af45d8178d8cd9e6398d7
+- id: brfss-2012-formas
+  title: 'BRFSS 2012: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2012/files/Formas12.sas
+  path: data/raw/2012/Formas12.sas
+  releases:
+  - '2012'
+  documents:
+  - '2012'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 10815
+  sha256: 8d45ad084ac92334db285aeda215bc29cef59730ca689e39741b154dd98c51b0
+- id: brfss-2013-overview
+  title: 'BRFSS 2013: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2013/pdf/Overview_2013.pdf
+  path: data/raw/2013/Overview_2013.pdf
+  releases:
+  - '2013'
+  documents:
+  - '2013'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 84330
+  sha256: 7253ec4a1048331217554ef91ccadc86cae3cef2605eb1895e7091f8ece79ba7
+- id: brfss-2013-codebook
+  title: 'BRFSS 2013: Codebook'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2013/pdf/CODEBOOK13_LLCP.pdf
+  path: data/raw/2013/CODEBOOK13_LLCP.pdf
+  releases:
+  - '2013'
+  documents:
+  - '2013'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 2671811
+  sha256: fa654615e44bd9851d47ff1c75068dad3266d72211db48167ecddb89eb320ceb
+- id: brfss-2013-calculated
+  title: 'BRFSS 2013: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2013/pdf/2013_calculated_variables_version15.pdf
+  path: data/raw/2013/2013_calculated_variables_version15.pdf
+  releases:
+  - '2013'
+  documents:
+  - '2013'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 1208560
+  sha256: 735bef57f26b0e9b2abac79883cfa251609c99948c637e4adfa519613e40206a
+- id: brfss-2013-comparability
+  title: 'BRFSS 2013: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2013/pdf/compare_2013.pdf
+  path: data/raw/2013/compare_2013.pdf
+  releases:
+  - '2013'
+  documents:
+  - '2013'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 129004
+  sha256: b3e32af9f645e9667626062ff1b5a0aa6a12cd8c101c751d3d82d74b1924f257
+- id: brfss-2013-modules
+  title: 'BRFSS 2013: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2013.htm
+  path: data/raw/2013/state2013.htm
+  releases:
+  - '2013'
+  documents:
+  - '2013'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 88962
+  sha256: 535e44ccb09cbbea08aee49a300e90ecc1da9e7d9b24d3466fe27efad93a6f13
+- id: brfss-2013-data
+  title: 'BRFSS 2013: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2013/files/LLCP2013XPT.ZIP
+  path: data/raw/2013/LLCP2013XPT.ZIP
+  releases:
+  - '2013'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 128972628
+  sha256: 1d227324b889ad03a95e3262dd59b33a7557390c1ed586777f2ade9f1df70e48
+- id: brfss-2013-layout
+  title: 'BRFSS 2013: Variable layout'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2013/LLCP_VarLayout_13_OneColumn.html
+  path: data/raw/2013/LLCP_VarLayout_13_OneColumn.html
+  releases:
+  - '2013'
+  documents:
+  - '2013'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 130211
+  sha256: fe354be25fc58054b79aefdb2112b27c7edaa09b8ee399e0865596918c61e12c
+- id: brfss-2013-sasout
+  title: 'BRFSS 2013: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2013/files/SASOUT13_LLCP.SAS
+  path: data/raw/2013/SASOUT13_LLCP.SAS
+  releases:
+  - '2013'
+  documents:
+  - '2013'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 32433
+  sha256: aaa6707265d11b158f2dfbf403994a855af1377063477ab0942fe47f079bf8a5
+- id: brfss-2013-formas
+  title: 'BRFSS 2013: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2013/files/Formas13.sas
+  path: data/raw/2013/Formas13.sas
+  releases:
+  - '2013'
+  documents:
+  - '2013'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 58920
+  sha256: 63f635c3aca406cefac65304f5aa854b71a473fcabe067188fd286037aaf4627
+- id: brfss-2014-overview
+  title: 'BRFSS 2014: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2014/pdf/Overview_2014.pdf
+  path: data/raw/2014/Overview_2014.pdf
+  releases:
+  - '2014'
+  documents:
+  - '2014'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 166613
+  sha256: c65c4269aa3fd2e3eb8284e387e702ce9b6e63fc8dcc4b640a27af115f923eba
+- id: brfss-2014-codebook
+  title: 'BRFSS 2014: Codebook'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2014/pdf/CODEBOOK14_LLCP.pdf
+  path: data/raw/2014/CODEBOOK14_LLCP.pdf
+  releases:
+  - '2014'
+  documents:
+  - '2014'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 2918480
+  sha256: 22b8431858e5bd28fa8fbdc55fd4e8d0daad1201556cb77aa4fc0c7c82aca273
+- id: brfss-2014-calculated
+  title: 'BRFSS 2014: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2014/pdf/2014calculated_variables_version8.pdf
+  path: data/raw/2014/2014calculated_variables_version8.pdf
+  releases:
+  - '2014'
+  documents:
+  - '2014'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 1214555
+  sha256: 80b8a5e1a29e54991dd64ba575c281279fcffc5de670f997b22b4b98300b9827
+- id: brfss-2014-comparability
+  title: 'BRFSS 2014: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2014/pdf/Compare_2014.pdf
+  path: data/raw/2014/Compare_2014.pdf
+  releases:
+  - '2014'
+  documents:
+  - '2014'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 181216
+  sha256: 5682bfd3a04a71a10f61cbb0a48421f67095044fb570b02a9719686d6a481de7
+- id: brfss-2014-modules
+  title: 'BRFSS 2014: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2014.htm
+  path: data/raw/2014/state2014.htm
+  releases:
+  - '2014'
+  documents:
+  - '2014'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 96110
+  sha256: 694e8b618a5578b23e8bcebdd4e9eb9b30770bfa19a8586feef58ca4bdda7ecf
+- id: brfss-2014-data
+  title: 'BRFSS 2014: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2014/files/LLCP2014XPT.ZIP
+  path: data/raw/2014/LLCP2014XPT.ZIP
+  releases:
+  - '2014'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 72251217
+  sha256: ee6d43cc7034d04635901e06186e8d90a07bd94b39b20ed72c8ce8943315fabe
+- id: brfss-2014-layout
+  title: 'BRFSS 2014: Variable layout'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2014/LLCP_VarLayout_14_OneColumn.html
+  path: data/raw/2014/LLCP_VarLayout_14_OneColumn.html
+  releases:
+  - '2014'
+  documents:
+  - '2014'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 126628
+  sha256: 979cafff6dddd19678018d868965a4294247f2d11543ed0ce1a6d79508a84c11
+- id: brfss-2014-sasout
+  title: 'BRFSS 2014: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2014/files/SASOUT14_LLCP.SAS
+  path: data/raw/2014/SASOUT14_LLCP.SAS
+  releases:
+  - '2014'
+  documents:
+  - '2014'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 28655
+  sha256: 5450eb4b7c8b96f4d6014a8363a4dac68aaa5f04c2e1308b3f74972e4867eb82
+- id: brfss-2014-formas
+  title: 'BRFSS 2014: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2014/files/FORMAS14.sas
+  path: data/raw/2014/FORMAS14.sas
+  releases:
+  - '2014'
+  documents:
+  - '2014'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 52412
+  sha256: ef7eba9dee3aeb06fa1655088b2988387679a7de0e4146de7e84f9d9cbe63c37
+- id: brfss-2015-overview
+  title: 'BRFSS 2015: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2015/pdf/overview_2015.pdf
+  path: data/raw/2015/overview_2015.pdf
+  releases:
+  - '2015'
+  documents:
+  - '2015'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 122247
+  sha256: be69a79e68f34d641282e771f012a75e98bfbfdb7d532e369cf784a1c2595a65
+- id: brfss-2015-codebook
+  title: 'BRFSS 2015: Codebook'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2015/pdf/codebook15_llcp.pdf
+  path: data/raw/2015/codebook15_llcp.pdf
+  releases:
+  - '2015'
+  documents:
+  - '2015'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 6949454
+  sha256: 238bdeecb39c35e871384473cb24c02e3866e4f719da8fcf42154a35c051faca
+- id: brfss-2015-calculated
+  title: 'BRFSS 2015: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2015/pdf/2015_Calculated_Variables_Version4_08_10_17-508c.pdf
+  path: data/raw/2015/2015_Calculated_Variables_Version4_08_10_17-508c.pdf
+  releases:
+  - '2015'
+  documents:
+  - '2015'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 1843587
+  sha256: 0fbf62bbfa8bc26f069295905b622b8aa4f4dc6eb1c8384e4324e03d3c55cbf2
+- id: brfss-2015-comparability
+  title: 'BRFSS 2015: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2015/pdf/compare_2015.pdf
+  path: data/raw/2015/compare_2015.pdf
+  releases:
+  - '2015'
+  documents:
+  - '2015'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 98811
+  sha256: 589bf7dc835cd231606e57061e11dfd837cf1742a636eee7bb398f19bc6f9971
+- id: brfss-2015-modules
+  title: 'BRFSS 2015: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2015.htm
+  path: data/raw/2015/state2015.htm
+  releases:
+  - '2015'
+  documents:
+  - '2015'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 97355
+  sha256: 349a2f549e0fa981862a20c281cffacc4cdbd6c04f34581addaf1586fc26c56a
+- id: brfss-2015-data
+  title: 'BRFSS 2015: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2015/files/LLCP2015XPT.zip
+  path: data/raw/2015/LLCP2015XPT.zip
+  releases:
+  - '2015'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 98843355
+  sha256: 38bfd48c64b99328c67feac36cedfff6f2991d49e89c4ffd549083cb626764f0
+- id: brfss-2015-layout
+  title: 'BRFSS 2015: Variable layout'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2015/llcp_varlayout_15_onecolumn.html
+  path: data/raw/2015/llcp_varlayout_15_onecolumn.html
+  releases:
+  - '2015'
+  documents:
+  - '2015'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 113518
+  sha256: 226644ba60a49a41425d0bd3e78ddda1293c929beb641ce0c4d3fa81ad019bf3
+- id: brfss-2015-sasout
+  title: 'BRFSS 2015: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2015/files/SASOUT15_LLCP.SAS
+  path: data/raw/2015/SASOUT15_LLCP.SAS
+  releases:
+  - '2015'
+  documents:
+  - '2015'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 32556
+  sha256: dfdf7dffaebbbdd553a73511f867408888d665ad95507f786ae1acff060ae506
+- id: brfss-2015-formas
+  title: 'BRFSS 2015: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2015/files/Formas15.sas
+  path: data/raw/2015/Formas15.sas
+  releases:
+  - '2015'
+  documents:
+  - '2015'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 59106
+  sha256: f4629d1e7aa3dff40c6c191b32021c8dae81a29c0cc3b731a9910cc4a9298989
+- id: brfss-2016-overview
+  title: 'BRFSS 2016: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2016/pdf/overview_2016.pdf
+  path: data/raw/2016/overview_2016.pdf
+  releases:
+  - '2016'
+  documents:
+  - '2016'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 239186
+  sha256: af0c52fce461ce8ad150b5063ae9510c3d62b0897df800f367ef47ccb9ef72fb
+- id: brfss-2016-codebook
+  title: 'BRFSS 2016: Codebook'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2016/pdf/codebook16_llcp.pdf
+  path: data/raw/2016/codebook16_llcp.pdf
+  releases:
+  - '2016'
+  documents:
+  - '2016'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 9733627
+  sha256: 82538964a48d6594653e7c53b4c1b6235ca40e773acd2e380a69ee5a38069244
+- id: brfss-2016-calculated
+  title: 'BRFSS 2016: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2016/pdf/2016_calculated_variables_version4.pdf
+  path: data/raw/2016/2016_calculated_variables_version4.pdf
+  releases:
+  - '2016'
+  documents:
+  - '2016'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 1433387
+  sha256: fa9ad03454c93cab709178148372572b6fb383ef8ab200132bc57f80b003230b
+- id: brfss-2016-comparability
+  title: 'BRFSS 2016: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2016/pdf/compare_2016.pdf
+  path: data/raw/2016/compare_2016.pdf
+  releases:
+  - '2016'
+  documents:
+  - '2016'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 200146
+  sha256: 0cae05967d7f522e43d9e1ca6643ffc25b4c10d2c8987c316039cc37422fff1d
+- id: brfss-2016-modules
+  title: 'BRFSS 2016: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2016.htm
+  path: data/raw/2016/state2016.htm
+  releases:
+  - '2016'
+  documents:
+  - '2016'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 99919
+  sha256: 92212c16f906d884a5a3ab9bcfdaad06b2f1455208da92af5ab39c70095d5550
+- id: brfss-2016-data
+  title: 'BRFSS 2016: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2016/files/LLCP2016XPT.zip
+  path: data/raw/2016/LLCP2016XPT.zip
+  releases:
+  - '2016'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 83360774
+  sha256: eac600a8817ef2375eff5cdccba07d820565b61930cab32e24b1c673002ebe83
+- id: brfss-2016-layout
+  title: 'BRFSS 2016: Variable layout'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2016/llcp_varlayout_16_onecolumn.html
+  path: data/raw/2016/llcp_varlayout_16_onecolumn.html
+  releases:
+  - '2016'
+  documents:
+  - '2016'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 110600
+  sha256: e638d5b56df0fd51fa93b387bf692e99b9bc51cd5e1b247673015580605c653a
+- id: brfss-2016-formats
+  title: 'BRFSS 2016: SAS formats'
+  kind: other
+  format: zip
+  url: https://www.cdc.gov/brfss/annual_data/2016/files/format16sas7bcat.zip
+  path: data/raw/2016/format16sas7bcat.zip
+  releases:
+  - '2016'
+  documents:
+  - '2016'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 44196
+  sha256: 25e1c0260aeb821e80237818aac78254d012cbcb39b8c216551ab2d25e3f31e7
+- id: brfss-2016-sasout
+  title: 'BRFSS 2016: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2016/files/SASOUT16_LLCP.SAS
+  path: data/raw/2016/SASOUT16_LLCP.SAS
+  releases:
+  - '2016'
+  documents:
+  - '2016'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 28986
+  sha256: 48c88c826aa9c0f756c167db1f9a10a3220a60b38c975b2de73d01b348526b4d
+- id: brfss-2016-formas
+  title: 'BRFSS 2016: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2016/files/Formas16.sas
+  path: data/raw/2016/Formas16.sas
+  releases:
+  - '2016'
+  documents:
+  - '2016'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 55562
+  sha256: 3385b013c65844a807c1b0373e41c22c82f23bf749037e85dbaea7d41e99df7d
+- id: brfss-2017-overview
+  title: 'BRFSS 2017: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2017/pdf/overview-2017-508.pdf
+  path: data/raw/2017/overview-2017-508.pdf
+  releases:
+  - '2017'
+  documents:
+  - '2017'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 333002
+  sha256: 76fcfb50c6a728c31c26726820133c7dd4d3cb3bcbaff2b210da96591db5e328
+- id: brfss-2017-codebook
+  title: 'BRFSS 2017: Codebook'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2017/pdf/codebook17_llcp-v2-508.pdf
+  path: data/raw/2017/codebook17_llcp-v2-508.pdf
+  releases:
+  - '2017'
+  documents:
+  - '2017'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 10703347
+  sha256: 85447ff42c2af748d83da2d86a41fbc929275c45b420b679367faff7cf60cd53
+- id: brfss-2017-calculated
+  title: 'BRFSS 2017: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2017/pdf/2017-calculated-variables-version4-508.pdf
+  path: data/raw/2017/2017-calculated-variables-version4-508.pdf
+  releases:
+  - '2017'
+  documents:
+  - '2017'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 2003630
+  sha256: 20f5114191efcacda05c8ce71010a86c0cb277a81d41108b2a35d7f10daaa3b7
+- id: brfss-2017-comparability
+  title: 'BRFSS 2017: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2017/pdf/compare-2017-508.pdf
+  path: data/raw/2017/compare-2017-508.pdf
+  releases:
+  - '2017'
+  documents:
+  - '2017'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 580460
+  sha256: ae6118dcea00b8884dcfe0d1e380820f463184144885951202eb37448f88ed8e
+- id: brfss-2017-modules
+  title: 'BRFSS 2017: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2017.htm
+  path: data/raw/2017/state2017.htm
+  releases:
+  - '2017'
+  documents:
+  - '2017'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 103767
+  sha256: b3c344d2ada511402ce574a549f9379f39d33f0c5c6b6970eb529e4ec73442fa
+- id: brfss-2017-data
+  title: 'BRFSS 2017: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2017/files/LLCP2017XPT.zip
+  path: data/raw/2017/LLCP2017XPT.zip
+  releases:
+  - '2017'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 106730113
+  sha256: ed692aae6a5b240c07fe186f0397b874553b805dcc83ab043c234386003bea07
+- id: brfss-2017-layout
+  title: 'BRFSS 2017: Variable layout'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2017/llcp_varlayout_17_onecolumn.html
+  path: data/raw/2017/llcp_varlayout_17_onecolumn.html
+  releases:
+  - '2017'
+  documents:
+  - '2017'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 116534
+  sha256: 4dda962f7d2434df35218cf84e738ac0e3a699935d0aa386a04581d1254ab8b9
+- id: brfss-2017-sasout
+  title: 'BRFSS 2017: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2017/files/SASOUT17_LLCP.SAS
+  path: data/raw/2017/SASOUT17_LLCP.SAS
+  releases:
+  - '2017'
+  documents:
+  - '2017'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 35278
+  sha256: ac5940495c36d52964df3606af7a976c220678575054df048781f59165e0a685
+- id: brfss-2017-formas
+  title: 'BRFSS 2017: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2017/files/Formas17.sas
+  path: data/raw/2017/Formas17.sas
+  releases:
+  - '2017'
+  documents:
+  - '2017'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 65229
+  sha256: 3bc7d0b1130a5f656b476a18b1fa076f64a7b59317293eaa848c0b581a694f3c
+- id: brfss-2018-overview
+  title: 'BRFSS 2018: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2018/pdf/overview-2018-508.pdf
+  path: data/raw/2018/overview-2018-508.pdf
+  releases:
+  - '2018'
+  documents:
+  - '2018'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 103892
+  sha256: 8e3688ca6795bc9553ec881f7a44d33e27eafe604cdef56f8887e8e233847856
+- id: brfss-2018-codebook
+  title: 'BRFSS 2018: Codebook'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2018/pdf/codebook18_llcp-v2-508.pdf
+  path: data/raw/2018/codebook18_llcp-v2-508.pdf
+  releases:
+  - '2018'
+  documents:
+  - '2018'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 2345649
+  sha256: e2ab5b4940a105e9f591b3a186ee23516a77de4581a85b46cedc261ef12282d6
+- id: brfss-2018-calculated
+  title: 'BRFSS 2018: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2018/pdf/2018-calculated-variables-version4-508.pdf
+  path: data/raw/2018/2018-calculated-variables-version4-508.pdf
+  releases:
+  - '2018'
+  documents:
+  - '2018'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 456527
+  sha256: ac1ab572c66f4ee6ed439ca1030a1dc76b889d11af0938d180f29742e1ba8afa
+- id: brfss-2018-comparability
+  title: 'BRFSS 2018: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2018/pdf/compare-2018-508.pdf
+  path: data/raw/2018/compare-2018-508.pdf
+  releases:
+  - '2018'
+  documents:
+  - '2018'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 77426
+  sha256: b7595bbf4bbe7404747fe8a07a7473928f243303c72a4351b959feff715870c9
+- id: brfss-2018-modules
+  title: 'BRFSS 2018: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2018.htm
+  path: data/raw/2018/state2018.htm
+  releases:
+  - '2018'
+  documents:
+  - '2018'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 98128
+  sha256: 852206092c7198e7a88efcfa5d36741e3386dde92f6e53600d93478a840d047d
+- id: brfss-2018-data
+  title: 'BRFSS 2018: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2018/files/LLCP2018XPT.zip
+  path: data/raw/2018/LLCP2018XPT.zip
+  releases:
+  - '2018'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 72859719
+  sha256: 279fa976b2f651839fb15f801f8e822806405ba7280fac705af0ffda3bfef648
+- id: brfss-2018-layout
+  title: 'BRFSS 2018: Variable layout'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2018/llcp_varlayout_18_onecolumn.html
+  path: data/raw/2018/llcp_varlayout_18_onecolumn.html
+  releases:
+  - '2018'
+  documents:
+  - '2018'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 110791
+  sha256: 05959e091a3397bc4f02f81e5a001000944f81950697db7b2202933523566d60
+- id: brfss-2018-sasout
+  title: 'BRFSS 2018: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2018/files/SASOUT18_LLCP.SAS
+  path: data/raw/2018/SASOUT18_LLCP.SAS
+  releases:
+  - '2018'
+  documents:
+  - '2018'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 28355
+  sha256: 8aac8bf04083fc497bca04b530ef7cf750bd02adbc939b3f43ad3337729b4fd9
+- id: brfss-2018-formas
+  title: 'BRFSS 2018: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2018/files/Formas18.sas
+  path: data/raw/2018/Formas18.sas
+  releases:
+  - '2018'
+  documents:
+  - '2018'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 54175
+  sha256: e2052b64ce8b996265ac1c801c569c3e7c4f6112656e6860cde7379695d72b0b
+- id: brfss-2019-overview
+  title: 'BRFSS 2019: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2019/pdf/overview-2019-508.pdf
+  path: data/raw/2019/overview-2019-508.pdf
+  releases:
+  - '2019'
+  documents:
+  - '2019'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 308708
+  sha256: 5fd0159c0f8e8ae2ae15aa2e3cef717b1aca68ceb99df013cfd813b09fa0a5c2
+- id: brfss-2019-codebook
+  title: 'BRFSS 2019: Codebook'
+  kind: codebook
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2019/pdf/codebook19_llcp-v2-508.HTML
+  path: data/raw/2019/codebook19_llcp-v2-508.HTML
+  releases:
+  - '2019'
+  documents:
+  - '2019'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 1863648
+  sha256: 2a7a741c6f5036ea088f9be7c3764275185bb50e88438ff9a71c1585d65821eb
+- id: brfss-2019-calculated
+  title: 'BRFSS 2019: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2019/pdf/2019-calculated-variables-version4-508.pdf
+  path: data/raw/2019/2019-calculated-variables-version4-508.pdf
+  releases:
+  - '2019'
+  documents:
+  - '2019'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 618046
+  sha256: 125fd21919f231e8df8c3bb1f4a3a09714ec58d08f001a7b19ecc6486e6fcc52
+- id: brfss-2019-comparability
+  title: 'BRFSS 2019: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2019/pdf/compare-2019-508.pdf
+  path: data/raw/2019/compare-2019-508.pdf
+  releases:
+  - '2019'
+  documents:
+  - '2019'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 125698
+  sha256: b159a09d40122518ca9bf49f97f99f3b1d9a09fcf62fde50bdeb3ade10278e76
+- id: brfss-2019-modules
+  title: 'BRFSS 2019: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2019.htm
+  path: data/raw/2019/state2019.htm
+  releases:
+  - '2019'
+  documents:
+  - '2019'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 97284
+  sha256: ff1272c1eeeca2e99b340f12d6c889e397db5f85612f71b0b95da6a88b20314b
+- id: brfss-2019-data
+  title: 'BRFSS 2019: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2019/files/LLCP2019XPT.zip
+  path: data/raw/2019/LLCP2019XPT.zip
+  releases:
+  - '2019'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 97972814
+  sha256: 67f64f88ba45faf7c6e73341e75ee392e525c672fcadd5a6618bf5c4fffba304
+- id: brfss-2019-layout
+  title: 'BRFSS 2019: Variable layout'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2019/llcp_varlayout_19_onecolumn.html
+  path: data/raw/2019/llcp_varlayout_19_onecolumn.html
+  releases:
+  - '2019'
+  documents:
+  - '2019'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 114944
+  sha256: 330ce7fac41b8ff7dc1afbc08d2d563789e2fc3fe2a8a47ed925e87901118878
+- id: brfss-2019-sasout
+  title: 'BRFSS 2019: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2019/files/SASOUT19_LLCP.SAS
+  path: data/raw/2019/SASOUT19_LLCP.SAS
+  releases:
+  - '2019'
+  documents:
+  - '2019'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 33566
+  sha256: db36afc9bce3472c2c033842000b3e254f6be0b474d72a8363349e44b612fefc
+- id: brfss-2019-formas
+  title: 'BRFSS 2019: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2019/files/Formas19.sas
+  path: data/raw/2019/Formas19.sas
+  releases:
+  - '2019'
+  documents:
+  - '2019'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 61871
+  sha256: d39902b012dc814999cf107bd352df976dd11967c3818ea18f0fc0eedac30b89
+- id: brfss-2020-overview
+  title: 'BRFSS 2020: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2020/pdf/overview-2020-508.pdf
+  path: data/raw/2020/overview-2020-508.pdf
+  releases:
+  - '2020'
+  documents:
+  - '2020'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 123179
+  sha256: 52506ce55e69a8e4e6933e758bc1df15871f5cc95e71108e09e5de00cdd61b20
+- id: brfss-2020-codebook
+  title: 'BRFSS 2020: Codebook'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2020/pdf/codebook20_llcp-v2-508.pdf
+  path: data/raw/2020/codebook20_llcp-v2-508.pdf
+  releases:
+  - '2020'
+  documents:
+  - '2020'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 1603108
+  sha256: a1ec0976674d077fd0f431a9a2dfe5f1b7c0b4ec2e61a971d79c85de21547dcc
+- id: brfss-2020-calculated
+  title: 'BRFSS 2020: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2020/pdf/2020-calculated-variables-version4-508.pdf
+  path: data/raw/2020/2020-calculated-variables-version4-508.pdf
+  releases:
+  - '2020'
+  documents:
+  - '2020'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 384912
+  sha256: 6996959b8e119f9b079b23e5e6ecfcee51d443824604e75e75014e07e9a9194a
+- id: brfss-2020-comparability
+  title: 'BRFSS 2020: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2020/pdf/compare-2020-508.pdf
+  path: data/raw/2020/compare-2020-508.pdf
+  releases:
+  - '2020'
+  documents:
+  - '2020'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 171290
+  sha256: f3e4830b6d75558ba1a6fac81057bca704d88d17546ee23179a32c9c56b07d3c
+- id: brfss-2020-modules
+  title: 'BRFSS 2020: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2020.htm
+  path: data/raw/2020/state2020.htm
+  releases:
+  - '2020'
+  documents:
+  - '2020'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 108191
+  sha256: 7477783eaa2ac19e04652ebcc7fa53e10788a8d557a2b28ede391d0b7ba2d6bf
+- id: brfss-2020-data
+  title: 'BRFSS 2020: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2020/files/LLCP2020XPT.zip
+  path: data/raw/2020/LLCP2020XPT.zip
+  releases:
+  - '2020'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 67497017
+  sha256: 132269948a09506392c417c4042c052f088c86334ee3bc34c2776501f240b4b6
+- id: brfss-2020-layout
+  title: 'BRFSS 2020: Variable layout'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2020/llcp_varlayout_20_onecolumn.html
+  path: data/raw/2020/llcp_varlayout_20_onecolumn.html
+  releases:
+  - '2020'
+  documents:
+  - '2020'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 108741
+  sha256: eb75421334ae8d104a610a036cbbbdd1b99dc1c8b161acefb4327932d75cdbbc
+- id: brfss-2020-sasout
+  title: 'BRFSS 2020: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2020/files/SASOUT20_LLCP.SAS
+  path: data/raw/2020/SASOUT20_LLCP.SAS
+  releases:
+  - '2020'
+  documents:
+  - '2020'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 28748
+  sha256: 3a47b9a91e1a869eaaa444e915b6558cad52160dcfd88f30f9df541aee934bb4
+- id: brfss-2020-formas
+  title: 'BRFSS 2020: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2020/files/FORMAS20.sas
+  path: data/raw/2020/FORMAS20.sas
+  releases:
+  - '2020'
+  documents:
+  - '2020'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 55357
+  sha256: 6a6a8d55d8eb38c967d5922d8ba622d13b7673d0774b6012afb26237faa4cfbd
+- id: brfss-2021-overview
+  title: 'BRFSS 2021: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2021/pdf/Overview_2021-508.pdf
+  path: data/raw/2021/Overview_2021-508.pdf
+  releases:
+  - '2021'
+  documents:
+  - '2021'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 294581
+  sha256: 10fe84993161e0e66990246c485732588a8262e4702e1d287020a6a5e31aa797
+- id: brfss-2021-codebook
+  title: 'BRFSS 2021: Codebook'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2021/pdf/codebook21_llcp-v2-508.pdf
+  path: data/raw/2021/codebook21_llcp-v2-508.pdf
+  releases:
+  - '2021'
+  documents:
+  - '2021'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 3739258
+  sha256: e32494346442ed357072947a8cc75ec77d48262a0e3932ed3baca90e6499c8bc
+- id: brfss-2021-calculated
+  title: 'BRFSS 2021: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2021/pdf/2021-calculated-variables-version4-508.pdf
+  path: data/raw/2021/2021-calculated-variables-version4-508.pdf
+  releases:
+  - '2021'
+  documents:
+  - '2021'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 883592
+  sha256: 288b8f9735ac0105be9e434f676b1686a74e33db75bdcef2401cc10a8bc12ef6
+- id: brfss-2021-comparability
+  title: 'BRFSS 2021: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2021/pdf/Compare_2021-508.pdf
+  path: data/raw/2021/Compare_2021-508.pdf
+  releases:
+  - '2021'
+  documents:
+  - '2021'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 247504
+  sha256: cd89c6ac4fc6afea4a1327581b7f4a3444e4a568d5e29155e37f6e9b6a2902e7
+- id: brfss-2021-modules
+  title: 'BRFSS 2021: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2021.htm
+  path: data/raw/2021/state2021.htm
+  releases:
+  - '2021'
+  documents:
+  - '2021'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 107041
+  sha256: 98a1ded1c694c377d89b51a430e519d0272ac0de550bf28ff37c84086f4bc8a4
+- id: brfss-2021-data
+  title: 'BRFSS 2021: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2021/files/LLCP2021XPT.zip
+  path: data/raw/2021/LLCP2021XPT.zip
+  releases:
+  - '2021'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 81597005
+  sha256: e8a6e290cdcb6bff82d8f37dff6c3f3e435d428191eb529a716cf9f5316aa621
+- id: brfss-2021-layout
+  title: 'BRFSS 2021: Variable layout'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2021/llcp_varlayout_21_onecolumn.html
+  path: data/raw/2021/llcp_varlayout_21_onecolumn.html
+  releases:
+  - '2021'
+  documents:
+  - '2021'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 111317
+  sha256: ee998fd10a6ffce9960ee1e3071739a6d675ba15fc952cf20d438dffc94484e9
+- id: brfss-2021-sasout
+  title: 'BRFSS 2021: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2021/files/SASOUT21_LLCP.SAS
+  path: data/raw/2021/SASOUT21_LLCP.SAS
+  releases:
+  - '2021'
+  documents:
+  - '2021'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 29963
+  sha256: 95d15169002e998a721c9697e69f52268e47e57198ed292fecf569dd325dae44
+- id: brfss-2021-formas
+  title: 'BRFSS 2021: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2021/files/FORMAS21.sas
+  path: data/raw/2021/FORMAS21.sas
+  releases:
+  - '2021'
+  documents:
+  - '2021'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 59297
+  sha256: 6e89970b4b0811d013d4253d86f696e1b4e95791d85c12ff9bc4d58995e8ec0c
+- id: brfss-2022-overview
+  title: 'BRFSS 2022: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2022/pdf/Overview_2022-508.pdf
+  path: data/raw/2022/Overview_2022-508.pdf
+  releases:
+  - '2022'
+  documents:
+  - '2022'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 201923
+  sha256: acf340f22d77083945cacb9bc4d825aad902c486c04036c21bdaa2f45dcc5db5
+- id: brfss-2022-codebook
+  title: 'BRFSS 2022: Codebook'
+  kind: codebook
+  format: zip
+  url: https://www.cdc.gov/brfss/annual_data/2022/zip/codebook22_llcp-v2-508.zip
+  path: data/raw/2022/codebook22_llcp-v2-508.zip
+  releases:
+  - '2022'
+  documents:
+  - '2022'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 89270
+  sha256: a2b6852972131929e9dc6d1a161a48a24429b61917e7e678e6d1239477796250
+- id: brfss-2022-calculated
+  title: 'BRFSS 2022: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2022/pdf/2022-calculated-variables-version4-508.pdf
+  path: data/raw/2022/2022-calculated-variables-version4-508.pdf
+  releases:
+  - '2022'
+  documents:
+  - '2022'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 634413
+  sha256: 294d42df74c54ec926afddf1a58b9f308f3477e7c814538ffa2cb4139fe571a1
+- id: brfss-2022-comparability
+  title: 'BRFSS 2022: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2022/pdf/Compare_2022-508.pdf
+  path: data/raw/2022/Compare_2022-508.pdf
+  releases:
+  - '2022'
+  documents:
+  - '2022'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 249241
+  sha256: 4a5373f20cbdaf5a461a17319985aa663b20363f2211f21abfb4da7fa9dac737
+- id: brfss-2022-modules
+  title: 'BRFSS 2022: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2022.htm
+  path: data/raw/2022/state2022.htm
+  releases:
+  - '2022'
+  documents:
+  - '2022'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 113221
+  sha256: f31024f05be08cfa10a3fe1efe370e8acc298bb467c2fae4f8fb8b417c3c4987
+- id: brfss-2022-data
+  title: 'BRFSS 2022: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2022/files/LLCP2022XPT.zip
+  path: data/raw/2022/LLCP2022XPT.zip
+  releases:
+  - '2022'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 84614105
+  sha256: b6319c949b7289f8020fc903c3c2d38fe7e0b28ad703dcd81547f5cd0c0dcfeb
+- id: brfss-2022-layout
+  title: 'BRFSS 2022: Variable layout'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2022/llcp_varlayout_22_onecolumn.html
+  path: data/raw/2022/llcp_varlayout_22_onecolumn.html
+  releases:
+  - '2022'
+  documents:
+  - '2022'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 113605
+  sha256: 5d3c4bf4f61d7df9045fa79442d525b62c6242ac1bcc4dac60bac208466b7997
+- id: brfss-2022-sasout
+  title: 'BRFSS 2022: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2022/files/SASOUT22_LLCP.SAS
+  path: data/raw/2022/SASOUT22_LLCP.SAS
+  releases:
+  - '2022'
+  documents:
+  - '2022'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 33052
+  sha256: f5e1176524ebb8712939b22ee951777045b8e5ea5231c2bdb580edebde4c81c5
+- id: brfss-2022-formas
+  title: 'BRFSS 2022: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2022/files/FORMAS22.sas
+  path: data/raw/2022/FORMAS22.sas
+  releases:
+  - '2022'
+  documents:
+  - '2022'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 63842
+  sha256: 92b0ebb4d7587e187708bb39dcaa0185ca289483c7afc147cf5f4b7ffd0e8f09
+- id: brfss-2023-overview
+  title: 'BRFSS 2023: Overview'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2023/pdf/Overview_2023-508.pdf
+  path: data/raw/2023/Overview_2023-508.pdf
+  releases:
+  - '2023'
+  documents:
+  - '2023'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 398375
+  sha256: c1e90ec31aa2d1b0de60a00d11af48697eb392fb2cb5023578a61a5e37a01104
+- id: brfss-2023-codebook
+  title: 'BRFSS 2023: Codebook'
+  kind: codebook
+  format: zip
+  url: https://www.cdc.gov/brfss/annual_data/2023/zip/codebook23_llcp-v2-508.zip
+  path: data/raw/2023/codebook23_llcp-v2-508.zip
+  releases:
+  - '2023'
+  documents:
+  - '2023'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 85594
+  sha256: 948cb7cd58bddde96eab61ab11a93e69ef4440ff3b62f9382895a7403407df4a
+- id: brfss-2023-calculated
+  title: 'BRFSS 2023: Calculated Variables in Data Files'
+  kind: codebook
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2023/pdf/2023-calculated-variables-version4-508.pdf
+  path: data/raw/2023/2023-calculated-variables-version4-508.pdf
+  releases:
+  - '2023'
+  documents:
+  - '2023'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 1221083
+  sha256: f2756dd4a38365e5e3adcb2ade949ff791f69b36a355b306c6101ead3c6c69e9
+- id: brfss-2023-comparability
+  title: 'BRFSS 2023: Comparability of Data'
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/annual_data/2023/pdf/Compare_2023-508.pdf
+  path: data/raw/2023/Compare_2023-508.pdf
+  releases:
+  - '2023'
+  documents:
+  - '2023'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 398037
+  sha256: 1a6c6a780bc85cfc52cd73048417106dfb38ccb6470cd632840b8fc83017fccf
+- id: brfss-2023-modules
+  title: 'BRFSS 2023: BRFSS modules used by state'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/questionnaires/modules/state2023.htm
+  path: data/raw/2023/state2023.htm
+  releases:
+  - '2023'
+  documents:
+  - '2023'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 104754
+  sha256: 53270bf137d2c5983ac1271007625370f8f4507615ba34fce557e735480022af
+- id: brfss-2023-data
+  title: 'BRFSS 2023: Data, SAS transport file (zipped)'
+  kind: data
+  format: sas-xpt
+  url: https://www.cdc.gov/brfss/annual_data/2023/files/LLCP2023XPT.zip
+  path: data/raw/2023/LLCP2023XPT.zip
+  releases:
+  - '2023'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 93237818
+  sha256: d1ab80e4806a1d07bd3e40ec78c971ad9ff920f3ea5f6049780aeaa41ff31f43
+- id: brfss-2023-layout
+  title: 'BRFSS 2023: Variable layout'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/2023/llcp_varlayout_23_onecolumn.html
+  path: data/raw/2023/llcp_varlayout_23_onecolumn.html
+  releases:
+  - '2023'
+  documents:
+  - '2023'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 112794
+  sha256: 941e7184be112b2f73fb24ef2a84f6552bc474d23c69c5f3df608a24ede8a29b
+- id: brfss-2023-formats
+  title: 'BRFSS 2023: SAS formats'
+  kind: other
+  format: zip
+  url: https://www.cdc.gov/brfss/annual_data/2023/files/FORMAT23.zip
+  path: data/raw/2023/FORMAT23.zip
+  releases:
+  - '2023'
+  documents:
+  - '2023'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 21955
+  sha256: 6df1dbaba951556145665716bc13e3246f81a9056fc2ee81b70dcca9dc7a2253
+- id: brfss-2023-sasout
+  title: 'BRFSS 2023: SAS input program (SASOUT)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2023/files/SASOUT23_LLCP.zip
+  path: data/raw/2023/SASOUT23_LLCP.zip
+  releases:
+  - '2023'
+  documents:
+  - '2023'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 11119
+  sha256: 7cc0d015b0cbb58dd33cd882baea6d974b5111ee1e8ac3a2dce19b4fde302ccf
+- id: brfss-2023-formas
+  title: 'BRFSS 2023: SAS format assignments (FORMAS)'
+  kind: other
+  format: sas
+  url: https://www.cdc.gov/brfss/annual_data/2023/files/FORMAS23.zip
+  path: data/raw/2023/FORMAS23.zip
+  releases:
+  - '2023'
+  documents:
+  - '2023'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 3053
+  sha256: b8752ed3c18952de2585b244bce5ad84c42cd50c8f92951d52ce398a6bbfd84f
+- id: cdc-agency-materials
+  title: CDC, Use of Agency Materials (the terms that apply to BRFSS)
+  kind: other
+  format: html
+  url: https://www.cdc.gov/other/agencymaterials.html
+  path: data/raw/terms/agencymaterials.html
+  releases:
+  - '2011'
+  - '2012'
+  - '2013'
+  - '2014'
+  - '2015'
+  - '2016'
+  - '2017'
+  - '2018'
+  - '2019'
+  - '2020'
+  - '2021'
+  - '2022'
+  - '2023'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 84067
+  sha256: ce4947eeeef60392ec42e43ee160d0ca628d9296717cdc3539820c95a4020f23
+- id: brfss-user-guide-2013
+  title: The BRFSS Data User Guide (June 2013)
+  kind: other
+  format: pdf
+  url: https://www.cdc.gov/brfss/data_documentation/pdf/UserguideJune2013.pdf
+  path: data/raw/terms/UserguideJune2013.pdf
+  releases:
+  - '2011'
+  - '2012'
+  - '2013'
+  - '2014'
+  - '2015'
+  - '2016'
+  - '2017'
+  - '2018'
+  - '2019'
+  - '2020'
+  - '2021'
+  - '2022'
+  - '2023'
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-19'
+  bytes: 618835
+  sha256: 6684288e850c1e00c0f7c53aed3085b2363df7ca6c1f4105d3f02c5037a289da

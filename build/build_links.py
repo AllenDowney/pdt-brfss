@@ -1,0 +1,203 @@
+"""Build metadata/links.jsonl for the BRFSS slice: continuity across years and derivations.
+
+Usage:
+    python build/build_links.py      (after build/build_records.py)
+
+Three kinds of link (STANDARD.md §5.2), each written only when both ends have records:
+
+1. Renames the publisher states. Each year's "Calculated Variables in Data Files" lists
+   "X changed to Y due to A changing to B": X (previous year) -> Y (this year), and A -> B.
+   origin publisher, with the page. Relations: renamed, plus codes_changed, labels_changed
+   or wording_changed where the two years' records differ (rule brfss_compare_records 0.1).
+2. The same name in the next release that has it, with identical documentation: label,
+   question text or description, codes with labels and kinds, and valid range. same_item,
+   origin rule brfss_identical_documentation 0.1. A same-name pair whose documentation
+   differs gets no link; it's listed in build/links_report.md with what differs.
+3. derived_from, within a release: a calculated variable -> each variable its codebook notes
+   name ("Notes: SMOKE100 = 1 and SMOKEDAY = 1"). origin publisher (the codebook), the names
+   taken from the notes by rule brfss_notes_inputs 0.1. NAME_FIXES maps names the notes print
+   that aren't in the data.
+
+Renames CDC doesn't state (SEX -> SEX1 -> SEXVAR, ADDEPEV2 -> ADDEPEV3, _RACEGR2 -> _RACEGR3,
+_RACEGR4 -> _RACEGR3) get no link; build/links_report.md lists them.
+"""
+
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+META, RAW = ROOT / "metadata", ROOT / "data" / "raw"
+RULE_VERSION = "0.1"
+
+# Names printed in the codebook's notes that aren't variables in the data (origin: hand).
+NAME_FIXES = {
+    "SMOKEDAY": {"name": "SMOKDAY2",
+                 "note": "The _SMOKER3 notes print SMOKEDAY in every year 2011-2023; no year's data has "
+                         "SMOKEDAY, and SMOKDAY2 is 'Do you now smoke cigarettes every day, some days, or "
+                         "not at all?', whose codes 1-3 and 9 the notes use (origin hand: Claude (PublicDataToolkit Task 30), 2026-11-19)."},
+}
+
+RENAME = re.compile(r"(\S+?)\s+(?:was\s+)?changed\s+to\s+(\S+?)[\s.,;]+(?:due\s+to|because)\s+(.+?)(?=\s+\S+\s+(?:was\s+)?changed\s+to\s|$)", re.S)
+CHANGING = re.compile(r"(\S+?)\s+changing\s+(?:back\s+)?to\s+(\S+?)[\s.,;]")
+
+
+def load_records():
+    recs = {}
+    for path in sorted((META / "releases").glob("*/variables.jsonl")):
+        for line in path.read_text().splitlines():
+            r = json.loads(line)
+            recs[(r["release"], r["name"])] = r
+    return recs
+
+
+def calculated_pages(year):
+    """[(page, text)] of the year's calculated-variables PDF."""
+    pdf = next(p for p in (RAW / str(year)).iterdir() if re.search(r"calculated", p.name, re.I))
+    text = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], check=True, capture_output=True,
+                          text=True).stdout
+    return [(i + 1, re.sub(r"\s+", " ", page)) for i, page in enumerate(text.split("\f"))]
+
+
+def stated_renames(year):
+    """[(old, new, page, sentence)] the year's calculated-variables document states."""
+    out = []
+    for page, text in calculated_pages(year):
+        for m in RENAME.finditer(text):
+            sentence = m.group(0).strip()
+            old, new = m.group(1).strip(".,"), m.group(2).strip(".,")
+            out.append((old, new, page, sentence))
+            for a, b in CHANGING.findall(m.group(3) + " "):
+                out.append((a.strip(".,"), b.strip(".,"), page, sentence))
+    return out
+
+
+SKIP = re.compile(r"\s*(?:\u2014|\u2013|--)\s*(?:go to|if|skip)\b.*$", re.I)
+
+
+def documentation(r):
+    """What brfss_identical_documentation compares. Not compared, because they're layout rather
+    than the item: skip instructions in value labels ("Refused\u2014Go to Section 07.05"), whose
+    section numbers move every year; and the BLANK row ("Not asked or Missing", code "."), which
+    the codebook prints only in years when it occurs."""
+    return {
+        "label": r.get("label"),
+        "text": [q.get("text") for q in r.get("questions", [])] or r.get("description"),
+        "values": [(v["code"], SKIP.sub("", v.get("label") or ""), v["kind"], tuple(v.get("missing_types", [])))
+                   for v in r.get("values", []) if v["kind"] != "unresolved" and v["code"] != "."],
+        "range": (r.get("valid_range", {}).get("min"), r.get("valid_range", {}).get("max")),
+    }
+
+
+def differences(a, b):
+    da, db = documentation(a), documentation(b)
+    rel = []
+    if da["text"] != db["text"]:
+        rel.append("wording_changed")
+    codes_a = {(v[0], v[2]) for v in da["values"]}
+    codes_b = {(v[0], v[2]) for v in db["values"]}
+    if codes_a != codes_b or da["range"] != db["range"]:
+        rel.append("codes_changed")
+    elif da["values"] != db["values"] or da["label"] != db["label"]:
+        rel.append("labels_changed")
+    return rel
+
+
+def main():
+    recs = load_records()
+    releases = sorted({r for r, _ in recs}, key=int)
+    links, report, unlinked = [], [], []
+    renamed_pairs = set()
+
+    # 1. renames the publisher states
+    for year in releases:
+        prev = str(int(year) - 1)
+        for old, new, page, sentence in stated_renames(int(year)):
+            a, b = recs.get((prev, old)), recs.get((year, new))
+            if not (a and b) or (prev, old, year, new) in renamed_pairs:
+                continue
+            renamed_pairs.add((prev, old, year, new))
+            rel = ["renamed"] + differences(a, b)
+            links.append({"from": {"release": prev, "name": old}, "to": {"release": year, "name": new},
+                          "relations": rel,
+                          "origin": {"origin": "publisher", "source": f"brfss-{year}-calculated",
+                                     "location": f"p. {page}"},
+                          "note": f"CDC: \"{sentence[:300]}\". Relations other than renamed by rule "
+                                  f"brfss_compare_records {RULE_VERSION}, comparing the two years' records."})
+            report.append(f"- {prev}/{old} → {year}/{new}: {', '.join(rel)} (p. {page})")
+
+    # 2. same name, identical documentation
+    by_name = {}
+    for (rel_, name) in recs:
+        by_name.setdefault(name, []).append(rel_)
+    same, differ = 0, []
+    for name, rels in sorted(by_name.items()):
+        rels = sorted(rels, key=int)
+        for a, b in zip(rels, rels[1:]):
+            d = differences(recs[(a, name)], recs[(b, name)])
+            if d:
+                differ.append(f"- `{name}` {a} → {b}: {', '.join(d)}")
+                continue
+            same += 1
+            links.append({"from": {"release": a, "name": name}, "to": {"release": b, "name": name},
+                          "relations": ["same_item"],
+                          "origin": {"origin": "rule", "rule": "brfss_identical_documentation",
+                                     "rule_version": RULE_VERSION, "source": f"brfss-{b}-codebook"},
+                          "note": "Same name in the next release that has it, and the two codebooks give the "
+                                  "same label, question text, codes, value labels and range."})
+
+    # 3. derived_from, within a release, from the codebook's notes
+    derived = []
+    for (rel_, name), r in sorted(recs.items()):
+        if r.get("variable_type") != "computed" or "notes" not in r:
+            continue
+        notes = r["notes"].split("calculated: ", 1)[-1]
+        mentioned = set(re.findall(r"\b(_?[A-Z][A-Z0-9_]{2,})\b", notes))
+        targets = {}
+        for m in mentioned:
+            fixed = NAME_FIXES.get(m, {}).get("name", m)
+            if fixed != name and (rel_, fixed) in recs:
+                targets[fixed] = m
+        for t, printed in sorted(targets.items()):
+            note = (f"{name}'s codebook notes name {printed}; names taken from the notes by rule "
+                    f"brfss_notes_inputs {RULE_VERSION}.")
+            if printed != t:
+                note += f" The notes print {printed}: {NAME_FIXES[printed]['note']}"
+            links.append({"from": {"release": rel_, "name": name}, "to": {"release": rel_, "name": t},
+                          "relations": ["derived_from"],
+                          "origin": {"origin": "publisher", "source": f"brfss-{rel_}-codebook"},
+                          "note": note})
+            derived.append(f"{rel_}/{name} → {t}")
+
+    with open(META / "links.jsonl", "w") as f:
+        for l in links:
+            f.write(json.dumps(l, ensure_ascii=False) + "\n")
+
+    # Concepts that change name without a stated rename
+    sys.path.insert(0, str(ROOT / "build"))
+    import yaml
+    from build_records import name_in
+    spec = yaml.safe_load((ROOT / "build" / "slice.yaml").read_text())
+    for cid, c in spec["concepts"].items():
+        names = [(str(y), name_in(c, y)) for y in range(spec["years"][0], spec["years"][1] + 1)]
+        names = [(y, n) for y, n in names if n and (y, n) in recs]
+        for (ya, na), (yb, nb) in zip(names, names[1:]):
+            if na != nb and (ya, na, yb, nb) not in renamed_pairs:
+                unlinked.append(f"- `{cid}`: {ya}/{na} → {yb}/{nb}, no rename stated in the {yb} "
+                                "calculated-variables document")
+
+    lines = ["# Links report: BRFSS slice", "", "Generated by `build/build_links.py`. Do not edit.", "",
+             f"- Links: {len(links)}: {len(report)} renames CDC states, {same} same name with identical "
+             f"documentation (rule), {len(derived)} derived_from from the codebook's notes", "",
+             "## Renames CDC states (calculated-variables documents)", ""] + (report or ["None."]) + [
+             "", "## Name changes with no stated rename (not linked)", ""] + (unlinked or ["None."]) + [
+             "", "## Same name, documentation differs (not linked)", ""] + (differ or ["None."]) + [
+             "", "## derived_from", ""] + [f"- {d}" for d in derived]
+    (ROOT / "build" / "links_report.md").write_text("\n".join(lines) + "\n")
+    print(f"{len(links)} links", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

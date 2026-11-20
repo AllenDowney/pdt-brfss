@@ -1,0 +1,9324 @@
+{
+ "pdt_version": "0.1.0",
+ "inputs_sha256": "1d91a5f7adfdd056a13e2a209f092fc60532c2d013dd279b7e4ad337661a0b12",
+ "dataset": "brfss",
+ "max_tokens": 20000,
+ "shards": [
+  {
+   "kind": "table",
+   "title": "Release 2011",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2011/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2011"
+   },
+   "releases": [
+    "2011"
+   ],
+   "n_in_scope": 23,
+   "rule_versions": {},
+   "notes": [],
+   "count": 23,
+   "files": [
+    {
+     "path": "shards/table/2011.jsonl",
+     "form": "jsonl",
+     "variables": 23,
+     "tokens": 8231
+    },
+    {
+     "path": "shards/table/2011.txt",
+     "form": "txt",
+     "variables": 23,
+     "tokens": 951
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Release 2012",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2012/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2012"
+   },
+   "releases": [
+    "2012"
+   ],
+   "n_in_scope": 23,
+   "rule_versions": {},
+   "notes": [],
+   "count": 23,
+   "files": [
+    {
+     "path": "shards/table/2012.jsonl",
+     "form": "jsonl",
+     "variables": 23,
+     "tokens": 8230
+    },
+    {
+     "path": "shards/table/2012.txt",
+     "form": "txt",
+     "variables": 23,
+     "tokens": 951
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Release 2013",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2013/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2013"
+   },
+   "releases": [
+    "2013"
+   ],
+   "n_in_scope": 23,
+   "rule_versions": {},
+   "notes": [],
+   "count": 23,
+   "files": [
+    {
+     "path": "shards/table/2013.jsonl",
+     "form": "jsonl",
+     "variables": 23,
+     "tokens": 8338
+    },
+    {
+     "path": "shards/table/2013.txt",
+     "form": "txt",
+     "variables": 23,
+     "tokens": 951
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Release 2014",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2014/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2014"
+   },
+   "releases": [
+    "2014"
+   ],
+   "n_in_scope": 23,
+   "rule_versions": {},
+   "notes": [],
+   "count": 23,
+   "files": [
+    {
+     "path": "shards/table/2014.jsonl",
+     "form": "jsonl",
+     "variables": 23,
+     "tokens": 8338
+    },
+    {
+     "path": "shards/table/2014.txt",
+     "form": "txt",
+     "variables": 23,
+     "tokens": 951
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Release 2015",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2015/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2015"
+   },
+   "releases": [
+    "2015"
+   ],
+   "n_in_scope": 23,
+   "rule_versions": {},
+   "notes": [],
+   "count": 23,
+   "files": [
+    {
+     "path": "shards/table/2015.jsonl",
+     "form": "jsonl",
+     "variables": 23,
+     "tokens": 8224
+    },
+    {
+     "path": "shards/table/2015.txt",
+     "form": "txt",
+     "variables": 23,
+     "tokens": 951
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Release 2016",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2016/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2016"
+   },
+   "releases": [
+    "2016"
+   ],
+   "n_in_scope": 23,
+   "rule_versions": {},
+   "notes": [],
+   "count": 23,
+   "files": [
+    {
+     "path": "shards/table/2016.jsonl",
+     "form": "jsonl",
+     "variables": 23,
+     "tokens": 8350
+    },
+    {
+     "path": "shards/table/2016.txt",
+     "form": "txt",
+     "variables": 23,
+     "tokens": 954
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Release 2017",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2017"
+   },
+   "releases": [
+    "2017"
+   ],
+   "n_in_scope": 23,
+   "rule_versions": {},
+   "notes": [],
+   "count": 23,
+   "files": [
+    {
+     "path": "shards/table/2017.jsonl",
+     "form": "jsonl",
+     "variables": 23,
+     "tokens": 8438
+    },
+    {
+     "path": "shards/table/2017.txt",
+     "form": "txt",
+     "variables": 23,
+     "tokens": 958
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Release 2018",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2018"
+   },
+   "releases": [
+    "2018"
+   ],
+   "n_in_scope": 22,
+   "rule_versions": {},
+   "notes": [],
+   "count": 22,
+   "files": [
+    {
+     "path": "shards/table/2018.jsonl",
+     "form": "jsonl",
+     "variables": 22,
+     "tokens": 8127
+    },
+    {
+     "path": "shards/table/2018.txt",
+     "form": "txt",
+     "variables": 22,
+     "tokens": 934
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Release 2019",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2019/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2019"
+   },
+   "releases": [
+    "2019"
+   ],
+   "n_in_scope": 22,
+   "rule_versions": {},
+   "notes": [],
+   "count": 22,
+   "files": [
+    {
+     "path": "shards/table/2019.jsonl",
+     "form": "jsonl",
+     "variables": 22,
+     "tokens": 7931
+    },
+    {
+     "path": "shards/table/2019.txt",
+     "form": "txt",
+     "variables": 22,
+     "tokens": 926
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Release 2020",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2020/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2020"
+   },
+   "releases": [
+    "2020"
+   ],
+   "n_in_scope": 22,
+   "rule_versions": {},
+   "notes": [],
+   "count": 22,
+   "files": [
+    {
+     "path": "shards/table/2020.jsonl",
+     "form": "jsonl",
+     "variables": 22,
+     "tokens": 8013
+    },
+    {
+     "path": "shards/table/2020.txt",
+     "form": "txt",
+     "variables": 22,
+     "tokens": 926
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Release 2021",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2021/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2021"
+   },
+   "releases": [
+    "2021"
+   ],
+   "n_in_scope": 22,
+   "rule_versions": {},
+   "notes": [],
+   "count": 22,
+   "files": [
+    {
+     "path": "shards/table/2021.jsonl",
+     "form": "jsonl",
+     "variables": 22,
+     "tokens": 8026
+    },
+    {
+     "path": "shards/table/2021.txt",
+     "form": "txt",
+     "variables": 22,
+     "tokens": 926
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Release 2022",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2022"
+   },
+   "releases": [
+    "2022"
+   ],
+   "n_in_scope": 23,
+   "rule_versions": {},
+   "notes": [],
+   "count": 23,
+   "files": [
+    {
+     "path": "shards/table/2022.jsonl",
+     "form": "jsonl",
+     "variables": 23,
+     "tokens": 8555
+    },
+    {
+     "path": "shards/table/2022.txt",
+     "form": "txt",
+     "variables": 23,
+     "tokens": 1049
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Release 2023",
+   "basis": "every variable in the release",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": "2023"
+   },
+   "releases": [
+    "2023"
+   ],
+   "n_in_scope": 23,
+   "rule_versions": {},
+   "notes": [],
+   "count": 23,
+   "files": [
+    {
+     "path": "shards/table/2023.jsonl",
+     "form": "jsonl",
+     "variables": 23,
+     "tokens": 8471
+    },
+    {
+     "path": "shards/table/2023.txt",
+     "form": "txt",
+     "variables": 23,
+     "tokens": 1063
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2011)",
+   "basis": "members of group 2011-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2011/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2011-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2011-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1519
+    },
+    {
+     "path": "shards/group/2011-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Weighting Variables (2011)",
+   "basis": "members of group 2011-section-weighting-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2011/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2011-section-weighting-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2011-section-weighting-variables.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 695
+    },
+    {
+     "path": "shards/group/2011-section-weighting-variables.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 313
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2011)",
+   "basis": "members of group 2011-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2011/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2011-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2011-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1274
+    },
+    {
+     "path": "shards/group/2011-section-demographics.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 282
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Calculated Variables (2011)",
+   "basis": "members of group 2011-section-calculated-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2011/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2011-section-calculated-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 5,
+   "files": [
+    {
+     "path": "shards/group/2011-section-calculated-variables.jsonl",
+     "form": "jsonl",
+     "variables": 5,
+     "tokens": 2069
+    },
+    {
+     "path": "shards/group/2011-section-calculated-variables.txt",
+     "form": "txt",
+     "variables": 5,
+     "tokens": 380
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Calculated Race Variables (2011)",
+   "basis": "members of group 2011-section-calculated-race-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2011/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2011-section-calculated-race-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2011-section-calculated-race-variables.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 579
+    },
+    {
+     "path": "shards/group/2011-section-calculated-race-variables.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 242
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2011)",
+   "basis": "members of group 2011-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2011/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2011-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2011-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 537
+    },
+    {
+     "path": "shards/group/2011-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days - Health-Related Quality of Life (2011)",
+   "basis": "members of group 2011-section-healthy-days-health-related-quality-of-life (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2011/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2011-section-healthy-days-health-related-quality-of-life"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2011-section-healthy-days-health-related-quality-of-life.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 924
+    },
+    {
+     "path": "shards/group/2011-section-healthy-days-health-related-quality-of-life.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 344
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2011)",
+   "basis": "members of group 2011-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2011/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2011-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2011-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 541
+    },
+    {
+     "path": "shards/group/2011-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 260
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Emotional Support and Life Satisfaction (2011)",
+   "basis": "members of group 2011-section-emotional-support-and-life-satisfaction (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2011/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2011-section-emotional-support-and-life-satisfaction"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2011-section-emotional-support-and-life-satisfaction.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 466
+    },
+    {
+     "path": "shards/group/2011-section-emotional-support-and-life-satisfaction.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 247
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2011)",
+   "basis": "members of group 2011-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2011/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2011-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2011-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2011-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 319
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2011)",
+   "basis": "members of group 2011-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2011/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2011-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2011-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 845
+    },
+    {
+     "path": "shards/group/2011-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2012)",
+   "basis": "members of group 2012-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2012/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2012-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2012-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1525
+    },
+    {
+     "path": "shards/group/2012-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Weighting Variables (2012)",
+   "basis": "members of group 2012-section-weighting-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2012/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2012-section-weighting-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2012-section-weighting-variables.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 695
+    },
+    {
+     "path": "shards/group/2012-section-weighting-variables.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 313
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2012)",
+   "basis": "members of group 2012-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2012/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2012-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2012-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1252
+    },
+    {
+     "path": "shards/group/2012-section-demographics.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 282
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Calculated Variables (2012)",
+   "basis": "members of group 2012-section-calculated-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2012/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2012-section-calculated-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 5,
+   "files": [
+    {
+     "path": "shards/group/2012-section-calculated-variables.jsonl",
+     "form": "jsonl",
+     "variables": 5,
+     "tokens": 2054
+    },
+    {
+     "path": "shards/group/2012-section-calculated-variables.txt",
+     "form": "txt",
+     "variables": 5,
+     "tokens": 380
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Calculated Race Variables (2012)",
+   "basis": "members of group 2012-section-calculated-race-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2012/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2012-section-calculated-race-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2012-section-calculated-race-variables.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 579
+    },
+    {
+     "path": "shards/group/2012-section-calculated-race-variables.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 242
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2012)",
+   "basis": "members of group 2012-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2012/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2012-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2012-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 537
+    },
+    {
+     "path": "shards/group/2012-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days - Health-Related Quality of Life (2012)",
+   "basis": "members of group 2012-section-healthy-days-health-related-quality-of-life (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2012/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2012-section-healthy-days-health-related-quality-of-life"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2012-section-healthy-days-health-related-quality-of-life.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 924
+    },
+    {
+     "path": "shards/group/2012-section-healthy-days-health-related-quality-of-life.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 344
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2012)",
+   "basis": "members of group 2012-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2012/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2012-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2012-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 541
+    },
+    {
+     "path": "shards/group/2012-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 260
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Emotional Support and Life Satisfaction (2012)",
+   "basis": "members of group 2012-section-emotional-support-and-life-satisfaction (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2012/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2012-section-emotional-support-and-life-satisfaction"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2012-section-emotional-support-and-life-satisfaction.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 466
+    },
+    {
+     "path": "shards/group/2012-section-emotional-support-and-life-satisfaction.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 247
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2012)",
+   "basis": "members of group 2012-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2012/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2012-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2012-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2012-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 319
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2012)",
+   "basis": "members of group 2012-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2012/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2012-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2012-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 873
+    },
+    {
+     "path": "shards/group/2012-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2013)",
+   "basis": "members of group 2013-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2013/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2013-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2013-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1525
+    },
+    {
+     "path": "shards/group/2013-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Weighting Variables (2013)",
+   "basis": "members of group 2013-section-weighting-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2013/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2013-section-weighting-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2013-section-weighting-variables.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 695
+    },
+    {
+     "path": "shards/group/2013-section-weighting-variables.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 313
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2013)",
+   "basis": "members of group 2013-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2013/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2013-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2013-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1274
+    },
+    {
+     "path": "shards/group/2013-section-demographics.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 282
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Calculated Variables (2013)",
+   "basis": "members of group 2013-section-calculated-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2013/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2013-section-calculated-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 5,
+   "files": [
+    {
+     "path": "shards/group/2013-section-calculated-variables.jsonl",
+     "form": "jsonl",
+     "variables": 5,
+     "tokens": 2069
+    },
+    {
+     "path": "shards/group/2013-section-calculated-variables.txt",
+     "form": "txt",
+     "variables": 5,
+     "tokens": 380
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Calculated Race Variables (2013)",
+   "basis": "members of group 2013-section-calculated-race-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2013/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2013-section-calculated-race-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2013-section-calculated-race-variables.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 549
+    },
+    {
+     "path": "shards/group/2013-section-calculated-race-variables.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 242
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2013)",
+   "basis": "members of group 2013-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2013/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2013-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2013-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 537
+    },
+    {
+     "path": "shards/group/2013-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days - Health-Related Quality of Life (2013)",
+   "basis": "members of group 2013-section-healthy-days-health-related-quality-of-life (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2013/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2013-section-healthy-days-health-related-quality-of-life"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2013-section-healthy-days-health-related-quality-of-life.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2013-section-healthy-days-health-related-quality-of-life.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 344
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2013)",
+   "basis": "members of group 2013-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2013/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2013-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2013-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 513
+    },
+    {
+     "path": "shards/group/2013-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 260
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Emotional Support and Life Satisfaction (2013)",
+   "basis": "members of group 2013-section-emotional-support-and-life-satisfaction (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2013/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2013-section-emotional-support-and-life-satisfaction"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2013-section-emotional-support-and-life-satisfaction.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 568
+    },
+    {
+     "path": "shards/group/2013-section-emotional-support-and-life-satisfaction.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 248
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2013)",
+   "basis": "members of group 2013-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2013/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2013-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2013-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2013-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 319
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2013)",
+   "basis": "members of group 2013-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2013/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2013-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2013-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 873
+    },
+    {
+     "path": "shards/group/2013-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2014)",
+   "basis": "members of group 2014-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2014/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2014-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2014-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1525
+    },
+    {
+     "path": "shards/group/2014-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Weighting Variables (2014)",
+   "basis": "members of group 2014-section-weighting-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2014/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2014-section-weighting-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2014-section-weighting-variables.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 695
+    },
+    {
+     "path": "shards/group/2014-section-weighting-variables.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 313
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2014)",
+   "basis": "members of group 2014-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2014/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2014-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2014-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1260
+    },
+    {
+     "path": "shards/group/2014-section-demographics.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 282
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Calculated Variables (2014)",
+   "basis": "members of group 2014-section-calculated-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2014/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2014-section-calculated-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 5,
+   "files": [
+    {
+     "path": "shards/group/2014-section-calculated-variables.jsonl",
+     "form": "jsonl",
+     "variables": 5,
+     "tokens": 2054
+    },
+    {
+     "path": "shards/group/2014-section-calculated-variables.txt",
+     "form": "txt",
+     "variables": 5,
+     "tokens": 380
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Calculated Race Variables (2014)",
+   "basis": "members of group 2014-section-calculated-race-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2014/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2014-section-calculated-race-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2014-section-calculated-race-variables.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 549
+    },
+    {
+     "path": "shards/group/2014-section-calculated-race-variables.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 242
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2014)",
+   "basis": "members of group 2014-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2014/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2014-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2014-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 537
+    },
+    {
+     "path": "shards/group/2014-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days — Health Related Quality of Life (2014)",
+   "basis": "members of group 2014-section-healthy-days-health-related-quality-of-life (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2014/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2014-section-healthy-days-health-related-quality-of-life"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2014-section-healthy-days-health-related-quality-of-life.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2014-section-healthy-days-health-related-quality-of-life.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 344
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2014)",
+   "basis": "members of group 2014-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2014/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2014-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2014-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 541
+    },
+    {
+     "path": "shards/group/2014-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 260
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Emotional Support and Life Satisfaction (2014)",
+   "basis": "members of group 2014-section-emotional-support-and-life-satisfaction (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2014/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2014-section-emotional-support-and-life-satisfaction"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2014-section-emotional-support-and-life-satisfaction.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 568
+    },
+    {
+     "path": "shards/group/2014-section-emotional-support-and-life-satisfaction.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 248
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2014)",
+   "basis": "members of group 2014-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2014/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2014-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2014-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2014-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 319
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2014)",
+   "basis": "members of group 2014-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2014/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2014-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2014-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 873
+    },
+    {
+     "path": "shards/group/2014-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2015)",
+   "basis": "members of group 2015-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2015/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2015-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2015-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1525
+    },
+    {
+     "path": "shards/group/2015-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Weighting Variables (2015)",
+   "basis": "members of group 2015-section-weighting-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2015/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2015-section-weighting-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2015-section-weighting-variables.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 695
+    },
+    {
+     "path": "shards/group/2015-section-weighting-variables.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 313
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2015)",
+   "basis": "members of group 2015-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2015/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2015-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2015-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1224
+    },
+    {
+     "path": "shards/group/2015-section-demographics.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 282
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Calculated Variables (2015)",
+   "basis": "members of group 2015-section-calculated-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2015/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2015-section-calculated-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 5,
+   "files": [
+    {
+     "path": "shards/group/2015-section-calculated-variables.jsonl",
+     "form": "jsonl",
+     "variables": 5,
+     "tokens": 2054
+    },
+    {
+     "path": "shards/group/2015-section-calculated-variables.txt",
+     "form": "txt",
+     "variables": 5,
+     "tokens": 380
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Calculated Race Variables (2015)",
+   "basis": "members of group 2015-section-calculated-race-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2015/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2015-section-calculated-race-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2015-section-calculated-race-variables.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 528
+    },
+    {
+     "path": "shards/group/2015-section-calculated-race-variables.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 242
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2015)",
+   "basis": "members of group 2015-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2015/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2015-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2015-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 537
+    },
+    {
+     "path": "shards/group/2015-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days — Health Related Quality of Life (2015)",
+   "basis": "members of group 2015-section-healthy-days-health-related-quality-of-life (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2015/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2015-section-healthy-days-health-related-quality-of-life"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2015-section-healthy-days-health-related-quality-of-life.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 924
+    },
+    {
+     "path": "shards/group/2015-section-healthy-days-health-related-quality-of-life.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 344
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2015)",
+   "basis": "members of group 2015-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2015/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2015-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2015-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 513
+    },
+    {
+     "path": "shards/group/2015-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 260
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Emotional Support and Life Satisfaction (2015)",
+   "basis": "members of group 2015-section-emotional-support-and-life-satisfaction (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2015/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2015-section-emotional-support-and-life-satisfaction"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2015-section-emotional-support-and-life-satisfaction.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 568
+    },
+    {
+     "path": "shards/group/2015-section-emotional-support-and-life-satisfaction.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 248
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2015)",
+   "basis": "members of group 2015-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2015/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2015-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2015-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2015-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 319
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2015)",
+   "basis": "members of group 2015-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2015/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2015-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2015-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 874
+    },
+    {
+     "path": "shards/group/2015-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2016)",
+   "basis": "members of group 2016-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2016/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2016-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2016-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1533
+    },
+    {
+     "path": "shards/group/2016-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Weighting Variables (2016)",
+   "basis": "members of group 2016-section-weighting-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2016/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2016-section-weighting-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2016-section-weighting-variables.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 701
+    },
+    {
+     "path": "shards/group/2016-section-weighting-variables.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 316
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2016)",
+   "basis": "members of group 2016-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2016/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2016-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2016-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1284
+    },
+    {
+     "path": "shards/group/2016-section-demographics.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 282
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Calculated Variables (2016)",
+   "basis": "members of group 2016-section-calculated-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2016/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2016-section-calculated-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 5,
+   "files": [
+    {
+     "path": "shards/group/2016-section-calculated-variables.jsonl",
+     "form": "jsonl",
+     "variables": 5,
+     "tokens": 2050
+    },
+    {
+     "path": "shards/group/2016-section-calculated-variables.txt",
+     "form": "txt",
+     "variables": 5,
+     "tokens": 380
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Calculated Race Variables (2016)",
+   "basis": "members of group 2016-section-calculated-race-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2016/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2016-section-calculated-race-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2016-section-calculated-race-variables.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 528
+    },
+    {
+     "path": "shards/group/2016-section-calculated-race-variables.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 242
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2016)",
+   "basis": "members of group 2016-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2016/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2016-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2016-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 537
+    },
+    {
+     "path": "shards/group/2016-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days — Health Related Quality of Life (2016)",
+   "basis": "members of group 2016-section-healthy-days-health-related-quality-of-life (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2016/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2016-section-healthy-days-health-related-quality-of-life"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2016-section-healthy-days-health-related-quality-of-life.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2016-section-healthy-days-health-related-quality-of-life.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 344
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2016)",
+   "basis": "members of group 2016-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2016/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2016-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2016-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 541
+    },
+    {
+     "path": "shards/group/2016-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 260
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Emotional Support and Life Satisfaction (2016)",
+   "basis": "members of group 2016-section-emotional-support-and-life-satisfaction (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2016/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2016-section-emotional-support-and-life-satisfaction"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2016-section-emotional-support-and-life-satisfaction.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 568
+    },
+    {
+     "path": "shards/group/2016-section-emotional-support-and-life-satisfaction.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 248
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2016)",
+   "basis": "members of group 2016-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2016/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2016-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2016-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2016-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 319
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2016)",
+   "basis": "members of group 2016-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2016/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2016-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2016-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 873
+    },
+    {
+     "path": "shards/group/2016-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2017)",
+   "basis": "members of group 2017-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2017-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1519
+    },
+    {
+     "path": "shards/group/2017-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Weighting Variables Module Section Number: 1 (2017)",
+   "basis": "members of group 2017-module-weighting-variables-module-section-number-1 (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-module-weighting-variables-module-section-number-1"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2017-module-weighting-variables-module-section-number-1.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 734
+    },
+    {
+     "path": "shards/group/2017-module-weighting-variables-module-section-number-1.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 333
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2017)",
+   "basis": "members of group 2017-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2017-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1284
+    },
+    {
+     "path": "shards/group/2017-section-demographics.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 282
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Variables Module Section Number: 8 (2017)",
+   "basis": "members of group 2017-module-calculated-variables-module-section-number-8 (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-module-calculated-variables-module-section-number-8"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2017-module-calculated-variables-module-section-number-8.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1401
+    },
+    {
+     "path": "shards/group/2017-module-calculated-variables-module-section-number-8.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 310
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Race Variables Module Section Number: 8 (2017)",
+   "basis": "members of group 2017-module-calculated-race-variables-module-section-number-8 (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-module-calculated-race-variables-module-section-number-8"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2017-module-calculated-race-variables-module-section-number-8.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 557
+    },
+    {
+     "path": "shards/group/2017-module-calculated-race-variables-module-section-number-8.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 260
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2017)",
+   "basis": "members of group 2017-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2017-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 537
+    },
+    {
+     "path": "shards/group/2017-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days — Health Related Quality of Life (2017)",
+   "basis": "members of group 2017-section-healthy-days-health-related-quality-of-life (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-section-healthy-days-health-related-quality-of-life"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2017-section-healthy-days-health-related-quality-of-life.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2017-section-healthy-days-health-related-quality-of-life.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 344
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2017)",
+   "basis": "members of group 2017-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2017-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 539
+    },
+    {
+     "path": "shards/group/2017-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 258
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Emotional Support and Life Satisfaction Module Section Number: 23 (2017)",
+   "basis": "members of group 2017-module-emotional-support-and-life-satisfaction-module-section-number-23 (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-module-emotional-support-and-life-satisfaction-module-section-number-23"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2017-module-emotional-support-and-life-satisfaction-module-section-number-23.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 601
+    },
+    {
+     "path": "shards/group/2017-module-emotional-support-and-life-satisfaction-module-section-number-23.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2017)",
+   "basis": "members of group 2017-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2017-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 951
+    },
+    {
+     "path": "shards/group/2017-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 319
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Variables Module Section Number: 11 (2017)",
+   "basis": "members of group 2017-module-calculated-variables-module-section-number-11 (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-module-calculated-variables-module-section-number-11"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2017-module-calculated-variables-module-section-number-11.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 568
+    },
+    {
+     "path": "shards/group/2017-module-calculated-variables-module-section-number-11.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 275
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2017)",
+   "basis": "members of group 2017-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2017-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 873
+    },
+    {
+     "path": "shards/group/2017-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Variables Module Section Number: 9 (2017)",
+   "basis": "members of group 2017-module-calculated-variables-module-section-number-9 (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2017/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2017-module-calculated-variables-module-section-number-9"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2017-module-calculated-variables-module-section-number-9.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 608
+    },
+    {
+     "path": "shards/group/2017-module-calculated-variables-module-section-number-9.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2018)",
+   "basis": "members of group 2018-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2018-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2018-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1519
+    },
+    {
+     "path": "shards/group/2018-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Weighting Variables Module Section Number: 1 (2018)",
+   "basis": "members of group 2018-module-weighting-variables-module-section-number-1 (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2018-module-weighting-variables-module-section-number-1"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2018-module-weighting-variables-module-section-number-1.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 734
+    },
+    {
+     "path": "shards/group/2018-module-weighting-variables-module-section-number-1.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 333
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2018)",
+   "basis": "members of group 2018-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2018-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2018-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1314
+    },
+    {
+     "path": "shards/group/2018-section-demographics.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 290
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Variables Module Section Number: 8 (2018)",
+   "basis": "members of group 2018-module-calculated-variables-module-section-number-8 (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2018-module-calculated-variables-module-section-number-8"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2018-module-calculated-variables-module-section-number-8.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1401
+    },
+    {
+     "path": "shards/group/2018-module-calculated-variables-module-section-number-8.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 310
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Race Variables Module Section Number: 8 (2018)",
+   "basis": "members of group 2018-module-calculated-race-variables-module-section-number-8 (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2018-module-calculated-race-variables-module-section-number-8"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2018-module-calculated-race-variables-module-section-number-8.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 579
+    },
+    {
+     "path": "shards/group/2018-module-calculated-race-variables-module-section-number-8.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 260
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2018)",
+   "basis": "members of group 2018-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2018-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2018-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 537
+    },
+    {
+     "path": "shards/group/2018-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days — Health Related Quality of Life (2018)",
+   "basis": "members of group 2018-section-healthy-days-health-related-quality-of-life (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2018-section-healthy-days-health-related-quality-of-life"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2018-section-healthy-days-health-related-quality-of-life.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2018-section-healthy-days-health-related-quality-of-life.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 344
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2018)",
+   "basis": "members of group 2018-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2018-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2018-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 539
+    },
+    {
+     "path": "shards/group/2018-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 258
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2018)",
+   "basis": "members of group 2018-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2018-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2018-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2018-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 319
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Variables Module Section Number: 10 (2018)",
+   "basis": "members of group 2018-module-calculated-variables-module-section-number-10 (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2018-module-calculated-variables-module-section-number-10"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2018-module-calculated-variables-module-section-number-10.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 568
+    },
+    {
+     "path": "shards/group/2018-module-calculated-variables-module-section-number-10.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 275
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2018)",
+   "basis": "members of group 2018-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2018-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2018-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 873
+    },
+    {
+     "path": "shards/group/2018-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Variables Module Section Number: 9 (2018)",
+   "basis": "members of group 2018-module-calculated-variables-module-section-number-9 (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2018/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2018-module-calculated-variables-module-section-number-9"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2018-module-calculated-variables-module-section-number-9.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 608
+    },
+    {
+     "path": "shards/group/2018-module-calculated-variables-module-section-number-9.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2019)",
+   "basis": "members of group 2019-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2019/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2019-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2019-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1497
+    },
+    {
+     "path": "shards/group/2019-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Weighting Variables (2019)",
+   "basis": "members of group 2019-module-weighting-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2019/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2019-module-weighting-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2019-module-weighting-variables.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 705
+    },
+    {
+     "path": "shards/group/2019-module-weighting-variables.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 315
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Respondent Sex (2019)",
+   "basis": "members of group 2019-section-respondent-sex (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2019/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2019-section-respondent-sex"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2019-section-respondent-sex.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 432
+    },
+    {
+     "path": "shards/group/2019-section-respondent-sex.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 219
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Variables (2019)",
+   "basis": "members of group 2019-module-calculated-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2019/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2019-module-calculated-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 5,
+   "files": [
+    {
+     "path": "shards/group/2019-module-calculated-variables.jsonl",
+     "form": "jsonl",
+     "variables": 5,
+     "tokens": 2064
+    },
+    {
+     "path": "shards/group/2019-module-calculated-variables.txt",
+     "form": "txt",
+     "variables": 5,
+     "tokens": 379
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Race Variables (2019)",
+   "basis": "members of group 2019-module-calculated-race-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2019/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2019-module-calculated-race-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2019-module-calculated-race-variables.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 550
+    },
+    {
+     "path": "shards/group/2019-module-calculated-race-variables.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 242
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2019)",
+   "basis": "members of group 2019-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2019/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2019-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2019-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 1034
+    },
+    {
+     "path": "shards/group/2019-section-demographics.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 265
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2019)",
+   "basis": "members of group 2019-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2019/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2019-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2019-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 534
+    },
+    {
+     "path": "shards/group/2019-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days (2019)",
+   "basis": "members of group 2019-section-healthy-days (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2019/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2019-section-healthy-days"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2019-section-healthy-days.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 890
+    },
+    {
+     "path": "shards/group/2019-section-healthy-days.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 321
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2019)",
+   "basis": "members of group 2019-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2019/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2019-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2019-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 536
+    },
+    {
+     "path": "shards/group/2019-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 259
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2019)",
+   "basis": "members of group 2019-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2019/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2019-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2019-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 946
+    },
+    {
+     "path": "shards/group/2019-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 319
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2019)",
+   "basis": "members of group 2019-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2019/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2019-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2019-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 867
+    },
+    {
+     "path": "shards/group/2019-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2020)",
+   "basis": "members of group 2020-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2020/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2020-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2020-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1519
+    },
+    {
+     "path": "shards/group/2020-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Weighting Variables (2020)",
+   "basis": "members of group 2020-module-weighting-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2020/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2020-module-weighting-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2020-module-weighting-variables.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 712
+    },
+    {
+     "path": "shards/group/2020-module-weighting-variables.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 315
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Respondent Sex (2020)",
+   "basis": "members of group 2020-section-respondent-sex (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2020/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2020-section-respondent-sex"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2020-section-respondent-sex.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 435
+    },
+    {
+     "path": "shards/group/2020-section-respondent-sex.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 219
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Variables (2020)",
+   "basis": "members of group 2020-module-calculated-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2020/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2020-module-calculated-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 5,
+   "files": [
+    {
+     "path": "shards/group/2020-module-calculated-variables.jsonl",
+     "form": "jsonl",
+     "variables": 5,
+     "tokens": 2080
+    },
+    {
+     "path": "shards/group/2020-module-calculated-variables.txt",
+     "form": "txt",
+     "variables": 5,
+     "tokens": 379
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Race Variables (2020)",
+   "basis": "members of group 2020-module-calculated-race-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2020/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2020-module-calculated-race-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2020-module-calculated-race-variables.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 554
+    },
+    {
+     "path": "shards/group/2020-module-calculated-race-variables.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 242
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2020)",
+   "basis": "members of group 2020-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2020/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2020-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2020-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 1040
+    },
+    {
+     "path": "shards/group/2020-section-demographics.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 265
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2020)",
+   "basis": "members of group 2020-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2020/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2020-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2020-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 537
+    },
+    {
+     "path": "shards/group/2020-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days (2020)",
+   "basis": "members of group 2020-section-healthy-days (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2020/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2020-section-healthy-days"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2020-section-healthy-days.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 896
+    },
+    {
+     "path": "shards/group/2020-section-healthy-days.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 321
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2020)",
+   "basis": "members of group 2020-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2020/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2020-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2020-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 540
+    },
+    {
+     "path": "shards/group/2020-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 259
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2020)",
+   "basis": "members of group 2020-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2020/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2020-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2020-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2020-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 319
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2020)",
+   "basis": "members of group 2020-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2020/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2020-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2020-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 873
+    },
+    {
+     "path": "shards/group/2020-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2021)",
+   "basis": "members of group 2021-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2021/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2021-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2021-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1520
+    },
+    {
+     "path": "shards/group/2021-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Weighting Variables (2021)",
+   "basis": "members of group 2021-module-weighting-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2021/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2021-module-weighting-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2021-module-weighting-variables.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 712
+    },
+    {
+     "path": "shards/group/2021-module-weighting-variables.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 315
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Respondent Sex (2021)",
+   "basis": "members of group 2021-section-respondent-sex (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2021/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2021-section-respondent-sex"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2021-section-respondent-sex.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 435
+    },
+    {
+     "path": "shards/group/2021-section-respondent-sex.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 219
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Variables (2021)",
+   "basis": "members of group 2021-module-calculated-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2021/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2021-module-calculated-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 5,
+   "files": [
+    {
+     "path": "shards/group/2021-module-calculated-variables.jsonl",
+     "form": "jsonl",
+     "variables": 5,
+     "tokens": 2080
+    },
+    {
+     "path": "shards/group/2021-module-calculated-variables.txt",
+     "form": "txt",
+     "variables": 5,
+     "tokens": 379
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Race Variables (2021)",
+   "basis": "members of group 2021-module-calculated-race-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2021/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2021-module-calculated-race-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2021-module-calculated-race-variables.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 532
+    },
+    {
+     "path": "shards/group/2021-module-calculated-race-variables.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 242
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2021)",
+   "basis": "members of group 2021-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2021/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2021-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2021-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 1094
+    },
+    {
+     "path": "shards/group/2021-section-demographics.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 265
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2021)",
+   "basis": "members of group 2021-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2021/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2021-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2021-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 537
+    },
+    {
+     "path": "shards/group/2021-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days (2021)",
+   "basis": "members of group 2021-section-healthy-days (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2021/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2021-section-healthy-days"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2021-section-healthy-days.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 896
+    },
+    {
+     "path": "shards/group/2021-section-healthy-days.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 321
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2021)",
+   "basis": "members of group 2021-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2021/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2021-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2021-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 539
+    },
+    {
+     "path": "shards/group/2021-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 259
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2021)",
+   "basis": "members of group 2021-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2021/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2021-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2021-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 952
+    },
+    {
+     "path": "shards/group/2021-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 319
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2021)",
+   "basis": "members of group 2021-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2021/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2021-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2021-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 852
+    },
+    {
+     "path": "shards/group/2021-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2022)",
+   "basis": "members of group 2022-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2022-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2022-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1525
+    },
+    {
+     "path": "shards/group/2022-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Weighting Variables (2022)",
+   "basis": "members of group 2022-module-weighting-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2022-module-weighting-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2022-module-weighting-variables.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 705
+    },
+    {
+     "path": "shards/group/2022-module-weighting-variables.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 315
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Respondent Sex (2022)",
+   "basis": "members of group 2022-section-respondent-sex (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2022-section-respondent-sex"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2022-section-respondent-sex.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 434
+    },
+    {
+     "path": "shards/group/2022-section-respondent-sex.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 219
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Variables (2022)",
+   "basis": "members of group 2022-module-calculated-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2022-module-calculated-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 5,
+   "files": [
+    {
+     "path": "shards/group/2022-module-calculated-variables.jsonl",
+     "form": "jsonl",
+     "variables": 5,
+     "tokens": 2061
+    },
+    {
+     "path": "shards/group/2022-module-calculated-variables.txt",
+     "form": "txt",
+     "variables": 5,
+     "tokens": 379
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Race Variables (2022)",
+   "basis": "members of group 2022-module-calculated-race-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2022-module-calculated-race-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2022-module-calculated-race-variables.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 586
+    },
+    {
+     "path": "shards/group/2022-module-calculated-race-variables.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 242
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2022)",
+   "basis": "members of group 2022-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2022-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2022-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 1088
+    },
+    {
+     "path": "shards/group/2022-section-demographics.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 265
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2022)",
+   "basis": "members of group 2022-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2022-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2022-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 534
+    },
+    {
+     "path": "shards/group/2022-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days (2022)",
+   "basis": "members of group 2022-section-healthy-days (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2022-section-healthy-days"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2022-section-healthy-days.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 890
+    },
+    {
+     "path": "shards/group/2022-section-healthy-days.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 321
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2022)",
+   "basis": "members of group 2022-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2022-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2022-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 536
+    },
+    {
+     "path": "shards/group/2022-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 259
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Social Determinants and Health Equity (2022)",
+   "basis": "members of group 2022-module-social-determinants-and-health-equity (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2022-module-social-determinants-and-health-equity"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2022-module-social-determinants-and-health-equity.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 756
+    },
+    {
+     "path": "shards/group/2022-module-social-determinants-and-health-equity.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 355
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2022)",
+   "basis": "members of group 2022-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2022-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2022-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 935
+    },
+    {
+     "path": "shards/group/2022-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 307
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2022)",
+   "basis": "members of group 2022-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2022/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2022-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2022-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 846
+    },
+    {
+     "path": "shards/group/2022-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Record Identification (2023)",
+   "basis": "members of group 2023-section-record-identification (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2023-section-record-identification"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 3,
+   "files": [
+    {
+     "path": "shards/group/2023-section-record-identification.jsonl",
+     "form": "jsonl",
+     "variables": 3,
+     "tokens": 1498
+    },
+    {
+     "path": "shards/group/2023-section-record-identification.txt",
+     "form": "txt",
+     "variables": 3,
+     "tokens": 263
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Weighting Variables (2023)",
+   "basis": "members of group 2023-module-weighting-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2023-module-weighting-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2023-module-weighting-variables.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 705
+    },
+    {
+     "path": "shards/group/2023-module-weighting-variables.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 315
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Respondent Sex (2023)",
+   "basis": "members of group 2023-section-respondent-sex (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2023-section-respondent-sex"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2023-section-respondent-sex.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 428
+    },
+    {
+     "path": "shards/group/2023-section-respondent-sex.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 219
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Variables (2023)",
+   "basis": "members of group 2023-module-calculated-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2023-module-calculated-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 5,
+   "files": [
+    {
+     "path": "shards/group/2023-module-calculated-variables.jsonl",
+     "form": "jsonl",
+     "variables": 5,
+     "tokens": 2061
+    },
+    {
+     "path": "shards/group/2023-module-calculated-variables.txt",
+     "form": "txt",
+     "variables": 5,
+     "tokens": 379
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Calculated Race Variables (2023)",
+   "basis": "members of group 2023-module-calculated-race-variables (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2023-module-calculated-race-variables"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2023-module-calculated-race-variables.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 550
+    },
+    {
+     "path": "shards/group/2023-module-calculated-race-variables.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 242
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Demographics (2023)",
+   "basis": "members of group 2023-section-demographics (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2023-section-demographics"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2023-section-demographics.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 1086
+    },
+    {
+     "path": "shards/group/2023-section-demographics.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 265
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Health Status (2023)",
+   "basis": "members of group 2023-section-health-status (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2023-section-health-status"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2023-section-health-status.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 534
+    },
+    {
+     "path": "shards/group/2023-section-health-status.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 225
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Healthy Days (2023)",
+   "basis": "members of group 2023-section-healthy-days (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2023-section-healthy-days"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2023-section-healthy-days.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 890
+    },
+    {
+     "path": "shards/group/2023-section-healthy-days.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 321
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Chronic Health Conditions (2023)",
+   "basis": "members of group 2023-section-chronic-health-conditions (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2023-section-chronic-health-conditions"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2023-section-chronic-health-conditions.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 536
+    },
+    {
+     "path": "shards/group/2023-section-chronic-health-conditions.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 259
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "module: Social Determinants (2023)",
+   "basis": "members of group 2023-module-social-determinants (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2023-module-social-determinants"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 1,
+   "files": [
+    {
+     "path": "shards/group/2023-module-social-determinants.jsonl",
+     "form": "jsonl",
+     "variables": 1,
+     "tokens": 723
+    },
+    {
+     "path": "shards/group/2023-module-social-determinants.txt",
+     "form": "txt",
+     "variables": 1,
+     "tokens": 335
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Alcohol Consumption (2023)",
+   "basis": "members of group 2023-section-alcohol-consumption (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2023-section-alcohol-consumption"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2023-section-alcohol-consumption.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 947
+    },
+    {
+     "path": "shards/group/2023-section-alcohol-consumption.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 327
+    }
+   ]
+  },
+  {
+   "kind": "group",
+   "title": "section: Tobacco Use (2023)",
+   "basis": "members of group 2023-section-tobacco-use (origin publisher) in the current release (2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)",
+   "full_records": [
+    "metadata/releases/2023/variables.jsonl"
+   ],
+   "completeness": "complete",
+   "filter": {
+    "release": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "group": "2023-section-tobacco-use"
+   },
+   "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "n_in_scope": 295,
+   "rule_versions": {},
+   "notes": [],
+   "count": 2,
+   "files": [
+    {
+     "path": "shards/group/2023-section-tobacco-use.jsonl",
+     "form": "jsonl",
+     "variables": 2,
+     "tokens": 840
+    },
+    {
+     "path": "shards/group/2023-section-tobacco-use.txt",
+     "form": "txt",
+     "variables": 2,
+     "tokens": 271
+    }
+   ]
+  }
+ ],
+ "across_releases": [
+  {
+   "path": "variables.txt",
+   "variables": 62,
+   "tokens": 1999
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+# Changes here will be overwritten by Copier; do not edit by hand.
+_commit: v0.1.0
+_src_path: /home/downey/PublicDataToolkit
+citation: ''
+dataset_id: brfss
+dataset_url: https://www.cdc.gov/brfss/
+description: An annual telephone survey of US adults about health-related risk behaviors,
+    chronic health conditions and use of preventive services, run by state health
+    departments with the CDC since 1984.
+form_label: ''
+publisher_name: Centers for Disease Control and Prevention (CDC), Division of Population
+    Health
+publisher_url: https://www.cdc.gov/
+release_id: '2023'
+release_label: BRFSS 2023 (landline and cell phone)
+source_format: sas-xpt
+source_id: brfss-data
+source_kind: data
+source_url: https://www.cdc.gov/brfss/annual_data/2023/files/LLCP2023XPT.zip
+standard_version: '0.1'
+terms_url: https://www.cdc.gov/brfss/annual_data/annual_data.htm
+title: Behavioral Risk Factor Surveillance System
+wave_label: year
