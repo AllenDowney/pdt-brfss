@@ -28,6 +28,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from pdt.ranges import valid_ranges
+
 ROOT = Path(__file__).resolve().parents[1]
 META, RAW = ROOT / "metadata", ROOT / "data" / "raw"
 RULE_VERSION = "0.1"
@@ -87,7 +89,7 @@ def documentation(r):
         "text": [q.get("text") for q in r.get("questions", [])] or r.get("description"),
         "values": [(v["code"], SKIP.sub("", v.get("label") or ""), v["kind"], tuple(v.get("missing_types", [])))
                    for v in r.get("values", []) if v["kind"] != "unresolved" and v["code"] != "."],
-        "range": (r.get("valid_range", {}).get("min"), r.get("valid_range", {}).get("max")),
+        "range": [(x.get("min"), x.get("max"), x.get("label")) for x in valid_ranges(r)],
     }
 
 
@@ -151,9 +153,13 @@ def main():
     # 3. derived_from, within a release, from the codebook's notes
     derived = []
     for (rel_, name), r in sorted(recs.items()):
-        if r.get("variable_type") != "computed" or "notes" not in r:
+        if r.get("variable_type") != "computed":
             continue
-        notes = r["notes"].split("calculated: ", 1)[-1]
+        rngs = r.get("valid_range") or []
+        notes = " ".join([v["note"] for v in r.get("values", []) if v.get("note")]
+                         + [x["note"] for x in (rngs if isinstance(rngs, list) else [rngs]) if x.get("note")])
+        if not notes:
+            continue
         mentioned = set(re.findall(r"\b(_?[A-Z][A-Z0-9_]{2,})\b", notes))
         targets = {}
         for m in mentioned:

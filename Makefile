@@ -1,6 +1,8 @@
 PYTHON ?= python
 # A PublicDataToolkit checkout. Or `pip install -e $(PDT)` and run `pdt check`.
 PDT ?= ../PublicDataToolkit
+# Data jobs run under a memory cap (PublicDataToolkit's board, working rules).
+CAP ?= systemd-run --user --scope -p MemoryMax=6G -p MemorySwapMax=0 --quiet
 
 .PHONY: download data build views check
 
@@ -10,12 +12,14 @@ download:
 
 ## Write the common-format parquet files in data/processed (the data release)
 data:
-	PYTHONPATH=$(PDT)/lib $(PYTHON) scripts/build_data.py
+	$(CAP) env PYTHONPATH=$(PDT)/lib $(PYTHON) scripts/build_data.py
 
-## Build records and links from data/raw (build/report.md, build/links_report.md)
+## Build records, links, histories and series from data/raw (build/report.md, build/links_report.md)
 build:
-	PYTHONPATH=$(PDT)/lib $(PYTHON) build/build_records.py
+	$(CAP) env PYTHONPATH=$(PDT)/lib $(PYTHON) build/build_records.py
 	PYTHONPATH=$(PDT)/lib $(PYTHON) build/build_links.py
+	PYTHONPATH=$(PDT)/lib $(PYTHON) build/build_histories.py
+	PYTHONPATH=$(PDT)/lib $(PYTHON) build/build_series.py
 
 ## Generate agent/, docs/ and export/ from the records (pdt views)
 views:
@@ -23,4 +27,4 @@ views:
 
 ## Check the repo against the PublicDataToolkit standard (pdt check)
 check:
-	PYTHONPATH=$(PDT)/lib $(PYTHON) -m pdt check .
+	$(CAP) env PYTHONPATH=$(PDT)/lib $(PYTHON) -m pdt check .

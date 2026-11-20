@@ -5,12 +5,13 @@ Usage:
 
 Reads build/slice.yaml, each year's codebook (data/raw/<year>/, PDF or HTML; the 2022 and
 2023 HTML come zipped) and each year's data (data/raw/<year>/LLCP<year>XPT.zip, read with
-build/xport.py, only the slice's columns). Writes metadata/releases/<year>/variables.jsonl,
+pdt.xport, only the slice's columns). Writes metadata/releases/<year>/variables.jsonl,
 metadata/groups.jsonl (the codebook's sections and modules, per release) and build/report.md.
 
 Where each field comes from:
 - label, question text (and prologue), description of a calculated variable, codes and
-  value labels, the derivation notes of calculated variables, section: the codebook
+  value labels, each code's notes (values[].note: how a calculated variable's code is
+  derived), section: the codebook
 - which codes occur, availability (year, and state for items not asked everywhere), n,
   storage type: the data file
 - measure: build/slice.yaml (hand)
@@ -31,8 +32,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "build"))
 from codebook import parse  # noqa: E402
-from xport import read_xport  # noqa: E402
 from pdt.data import Code  # noqa: E402
+from pdt.xport import read_sas_xport, xport_variables  # noqa: E402
 
 RAW, INTERIM, META = ROOT / "data" / "raw", ROOT / "data" / "interim", ROOT / "metadata"
 DATASET = "brfss"
@@ -156,7 +157,8 @@ def is_module(entry):
 
 def read_year(year, names):
     cols = list(dict.fromkeys(["_STATE"] + names))
-    return read_xport(data_path(year), cols)
+    labels = {v["name"].upper(): v["label"] for v in xport_variables(data_path(year))}
+    return read_sas_xport(data_path(year), cols), {c: labels.get(c.upper()) for c in cols}
 
 
 def key(v):
@@ -195,14 +197,13 @@ def build_variable(year, name, concept, entry, frame, data_label):
     col = frame[name]
     is_text = any(isinstance(v, str) and not isinstance(v, Code) for v in col)
     seen = collections.Counter(key(v) for v in col)
-    values, ranges, derivation, hidden_note = [], [], [], None
+    values, ranges, hidden_note = [], [], None
     for row in (entry["rows"] if entry else []):
         v = row["value"]
-        if vtype == "computed":         # a calculated variable's notes say how each code is derived
-            derivation += [f"{v}: {n}" for n in row["notes"]]
+        note = " ".join(row["notes"])   # the codebook's "Notes:" under a code, verbatim
         m = RANGE.match(v)
         if m:
-            ranges.append((code_of(m.group(1)), code_of(m.group(2)), f"'{v}' ({row['label']})"))
+            ranges.append((code_of(m.group(1)), code_of(m.group(2)), v, row["label"], note))
             continue
         if v == "HIDDEN":       # "Data not displayed": the codebook hides the distribution (strata, weights)
             hidden_note = f"The codebook doesn't print this variable's values: \"{row['label']}\"."
@@ -211,6 +212,7 @@ def build_variable(year, name, concept, entry, frame, data_label):
             # _RACEGR2 2011-12: a BLANK row with a count and no label. The percentages leave it
             # out, but the codebook doesn't say what it is, so it stays unresolved (STANDARD.md §4.2).
             values.append({"code": ".", "kind": "unresolved",
+                           **({"note": note} if note else {}),
                            "origin": {"origin": "publisher", "source": cb_source,
                                       "note": (f"The {year} codebook lists BLANK with frequency "
                                                f"{row['frequency']:,} and no label or percentages. "
@@ -221,22 +223,24 @@ def build_variable(year, name, concept, entry, frame, data_label):
         val = {"code": code_of(v, is_text), "kind": "missing" if types else "valid"}
         if row["label"]:
             val["label"] = row["label"]
+        if note:
+            val["note"] = note
         if types:
             val["missing_types"] = types
         values.append(val)
     documented = {v["code"] for v in values}
-    # One range is valid_range. Several (ALCDAY5: 101-199 days per week, 201-299 days in the past
-    # 30 days) can't be said exactly in the standard yet: valid_range spans them and its note
-    # quotes each (proposal in PublicDataToolkit task-30.md).
+    # One range is valid_range. Several with different meanings (ALCDAY5: 101-107 days per
+    # week, 201-230 days in the past 30) are a list, each with the codebook's label (STANDARD.md §4.1).
     rng = None
-    if ranges:
-        rng = {"min": min(r[0] for r in ranges), "max": max(r[1] for r in ranges),
-               "note": ("The codebook's row " if len(ranges) == 1 else
-                        "Spans the codebook's separate ranges, which are the only valid values: ")
-                       + "; ".join(r[2] for r in ranges) + "."}
+    if len(ranges) == 1:
+        lo, hi, text, label, note = ranges[0]
+        rng = {"min": lo, "max": hi, "note": f"The codebook's row '{text}' ({label})." + (f" Notes: {note}" if note else "")}
+    elif ranges:
+        rng = [{"min": lo, "max": hi, "label": label, **({"note": note} if note else {})}
+               for lo, hi, _, label, note in ranges]
 
     def in_range(c):
-        return isinstance(c, (int, float)) and any(lo <= c <= hi for lo, hi, _ in ranges)
+        return isinstance(c, (int, float)) and any(lo <= c <= hi for lo, hi, *_ in ranges)
     # Codes in the data that the codebook doesn't list: whole numbers outside the documented
     # range, and SAS missing values. Non-integer values belong to a range (BMI, weights).
     hidden = any(r["value"] == "HIDDEN" for r in (entry["rows"] if entry else []))
@@ -268,28 +272,24 @@ def build_variable(year, name, concept, entry, frame, data_label):
         rec["availability"] = []         # in the file and the codebook, but no state asked it
     elif entry and is_module(entry) and asked_states != all_states:
         by_state = collections.Counter(states[valid])
-        rec["availability"] = [{"wave": str(year), "sample": str(s), "n": int(by_state.get(s, 0))}
+        rec["availability"] = [{"wave": str(year), "geography": str(s), "n": int(by_state.get(s, 0))}
                                for s in sorted(asked_states)]
     else:
         rec["availability"] = [{"wave": str(year), "n": int(valid.sum())}]
-    notes = []
     if hidden_note:
-        notes.append(hidden_note)
-    if derivation:
-        notes.append("Codebook notes on how each code is calculated: " + "; ".join(derivation))
-    if notes:
-        rec["notes"] = " ".join(notes)
+        rec["notes"] = hidden_note
     loc = {"source": cb_source, "anchor": name}
     if entry and entry.get("page"):
         loc["page"] = entry["page"]
     rec["source_location"] = loc
     fields.update({
         "values": {"origin": "publisher", "source": cb_source,
-                   "note": "Codes and labels from the codebook's value table; which are missing by rule."},
+                   "note": "Codes, labels and each code's notes from the codebook's value table; "
+                           "which are missing by rule."},
         "availability": {"origin": "data_file", "source": data_source,
                          "note": "Counted in the data; n is the number of valid answers. An item in an "
                                  "optional module that some states didn't use lists each state that asked "
-                                 "it, by FIPS code (_STATE), as `sample`."},
+                                 "it, by FIPS code (_STATE), as `geography`."},
         "storage_type": {"origin": "rule", "rule": "storage_type_from_values", "rule_version": RULE_VERSION,
                          "source": data_source},
         "variable_type": {"origin": "rule", "rule": "brfss_variable_type", "rule_version": RULE_VERSION},
@@ -363,7 +363,7 @@ def main():
             records.append(rec)
         write_jsonl(META / "releases" / str(year) / "variables.jsonl", records)
         all_groups += section_groups(year, entries, list(names.values()))
-        by_state = [r["name"] for r in records if any("sample" in a for a in r["availability"])]
+        by_state = [r["name"] for r in records if any("geography" in a for a in r["availability"])]
         summary.append(f"| {year} | {len(entries)} | {len(records)} | {len(frame):,} | "
                        f"{len(set(frame['_STATE']))} | {', '.join(by_state) or '-'} |")
         print(year, len(records), "records,", len(frame), "rows", file=sys.stderr)

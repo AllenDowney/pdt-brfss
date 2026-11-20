@@ -63,12 +63,12 @@ dimensions:
     note: >
       The year of the annual file. Interviews for a year's file continue into the first months
       of the next year, so IYEAR (the interview year) isn't the wave; the data has no wave column.
-  sample:
+  geography:
     label: "state"
     note: >
       Used only for items in optional modules, which each state chooses to field: an
-      availability entry with a sample is the state with that FIPS code (_STATE) asking the
-      item that year. Core items are asked in every state and have no sample.
+      availability entry with a geography is the state with that FIPS code (_STATE) asking the
+      item that year. Core items are asked in every state and have no geography.
 releases:
   - {id: "2011", label: "BRFSS 2011 (landline and cell phone)", status: current, sources: [brfss-2011-data, brfss-2011-codebook, brfss-2011-calculated]}
   - {id: "2012", label: "BRFSS 2012 (landline and cell phone)", status: current, sources: [brfss-2012-data, brfss-2012-codebook, brfss-2012-calculated]}

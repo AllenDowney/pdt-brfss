@@ -1,6 +1,6 @@
 {
  "pdt_version": "0.1.0",
- "inputs_sha256": "c5f0bd5af216c9d55c57b5adfb90b12ff8975de5a46f2ee3e603bc670d405d70",
+ "inputs_sha256": "2b04c1434ef25447de21dcf8c5dbe3b4a3bdfdae7408ecfdeefbf1b3afe63298",
  "dataset": "brfss",
  "spec": "0.1.0",
  "files": [
@@ -29,8 +29,10 @@
    "untyped": 3,
    "open_ranges": 1,
    "missing_codes": 34,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   },
   "2012": {
@@ -42,8 +44,10 @@
    "untyped": 3,
    "open_ranges": 1,
    "missing_codes": 35,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   },
   "2013": {
@@ -55,8 +59,10 @@
    "untyped": 2,
    "open_ranges": 1,
    "missing_codes": 37,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   },
   "2014": {
@@ -68,8 +74,10 @@
    "untyped": 2,
    "open_ranges": 1,
    "missing_codes": 38,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   },
   "2015": {
@@ -81,8 +89,10 @@
    "untyped": 2,
    "open_ranges": 1,
    "missing_codes": 34,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   },
   "2016": {
@@ -94,8 +104,10 @@
    "untyped": 2,
    "open_ranges": 1,
    "missing_codes": 38,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   },
   "2017": {
@@ -107,8 +119,10 @@
    "untyped": 2,
    "open_ranges": 1,
    "missing_codes": 38,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   },
   "2018": {
@@ -120,8 +134,10 @@
    "untyped": 2,
    "open_ranges": 1,
    "missing_codes": 37,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   },
   "2019": {
@@ -133,8 +149,10 @@
    "untyped": 2,
    "open_ranges": 1,
    "missing_codes": 35,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   },
   "2020": {
@@ -146,8 +164,10 @@
    "untyped": 2,
    "open_ranges": 1,
    "missing_codes": 35,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   },
   "2021": {
@@ -159,8 +179,10 @@
    "untyped": 2,
    "open_ranges": 1,
    "missing_codes": 34,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   },
   "2022": {
@@ -172,8 +194,10 @@
    "untyped": 2,
    "open_ranges": 1,
    "missing_codes": 38,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   },
   "2023": {
@@ -185,8 +209,10 @@
    "untyped": 2,
    "open_ranges": 1,
    "missing_codes": 35,
+   "several_ranges": 1,
    "groups": 148,
    "links": 300,
+   "annotations": 26,
    "histories": 24
   }
  }
