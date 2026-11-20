@@ -1,10 +1,11 @@
 {
  "pdt_version": "0.1.0",
  "inputs_sha256": "2b04c1434ef25447de21dcf8c5dbe3b4a3bdfdae7408ecfdeefbf1b3afe63298",
- "generator_sha256": "9ccfde4fa108cb2b4d7e1cdf675082febafe78bc8e89a2be78db6a98e3a26059",
+ "generator_sha256": "feed02ead6fb62dd3ce5164d7c62ab1bc77fefdf83e06a7164b95afa87aba2cf",
  "dataset": "brfss",
  "files": [
   ".nojekyll",
+  "about.html",
   "changes/2011--2012.html",
   "changes/2012--2013.html",
   "changes/2013--2014.html",
@@ -181,6 +182,7 @@
   "releases/2023.html",
   "search-index.js",
   "style.css",
+  "using.html",
   "variables/ADDEPEV2%402016.html",
   "variables/ADDEPEV2.html",
   "variables/ADDEPEV3.html",
