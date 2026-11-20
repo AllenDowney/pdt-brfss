@@ -11,7 +11,7 @@ question text, codes and missing codes, and see which waves and forms asked them
    `available` filter gives an exact, labeled list without reading any shard. Add `--names`
    when a result may be long.
 2. Read `index.md` for the shards, their sizes and the labels they support.
-   **It is about 12,652 tokens here,** so read it in parts (its first lines
+   **It is about 12,478 tokens here,** so read it in parts (its first lines
    list the shards by kind), or search first and read only what you need.
 3. Pick the shard that matches the question: a publisher subject, a group (battery, section),
    a scale signature, or the release/table shard for everything. Read its `.txt` form first.

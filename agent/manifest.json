@@ -1,435 +1,65 @@
 {
  "pdt_version": "0.1.0",
  "inputs_sha256": "2b04c1434ef25447de21dcf8c5dbe3b4a3bdfdae7408ecfdeefbf1b3afe63298",
+ "generator_sha256": "9ccfde4fa108cb2b4d7e1cdf675082febafe78bc8e89a2be78db6a98e3a26059",
  "dataset": "brfss",
  "max_tokens": 20000,
  "shards": [
   {
    "kind": "table",
-   "title": "Release 2011",
-   "basis": "every variable in the release",
+   "title": "Every release",
+   "basis": "every variable in the table across every release, one line per variable: its runs of releases with the same meaning and the links that change it (pdt.chains)",
    "full_records": [
-    "metadata/releases/2011/variables.jsonl"
-   ],
-   "completeness": "complete",
-   "filter": {
-    "release": "2011"
-   },
-   "releases": [
-    "2011"
-   ],
-   "n_in_scope": 23,
-   "rule_versions": {},
-   "notes": [],
-   "count": 23,
-   "files": [
-    {
-     "path": "shards/table/2011.jsonl",
-     "form": "jsonl",
-     "variables": 23,
-     "tokens": 8360
-    },
-    {
-     "path": "shards/table/2011.txt",
-     "form": "txt",
-     "variables": 23,
-     "tokens": 951
-    }
-   ]
-  },
-  {
-   "kind": "table",
-   "title": "Release 2012",
-   "basis": "every variable in the release",
-   "full_records": [
-    "metadata/releases/2012/variables.jsonl"
-   ],
-   "completeness": "complete",
-   "filter": {
-    "release": "2012"
-   },
-   "releases": [
-    "2012"
-   ],
-   "n_in_scope": 23,
-   "rule_versions": {},
-   "notes": [],
-   "count": 23,
-   "files": [
-    {
-     "path": "shards/table/2012.jsonl",
-     "form": "jsonl",
-     "variables": 23,
-     "tokens": 8357
-    },
-    {
-     "path": "shards/table/2012.txt",
-     "form": "txt",
-     "variables": 23,
-     "tokens": 951
-    }
-   ]
-  },
-  {
-   "kind": "table",
-   "title": "Release 2013",
-   "basis": "every variable in the release",
-   "full_records": [
-    "metadata/releases/2013/variables.jsonl"
-   ],
-   "completeness": "complete",
-   "filter": {
-    "release": "2013"
-   },
-   "releases": [
-    "2013"
-   ],
-   "n_in_scope": 23,
-   "rule_versions": {},
-   "notes": [],
-   "count": 23,
-   "files": [
-    {
-     "path": "shards/table/2013.jsonl",
-     "form": "jsonl",
-     "variables": 23,
-     "tokens": 8424
-    },
-    {
-     "path": "shards/table/2013.txt",
-     "form": "txt",
-     "variables": 23,
-     "tokens": 951
-    }
-   ]
-  },
-  {
-   "kind": "table",
-   "title": "Release 2014",
-   "basis": "every variable in the release",
-   "full_records": [
-    "metadata/releases/2014/variables.jsonl"
-   ],
-   "completeness": "complete",
-   "filter": {
-    "release": "2014"
-   },
-   "releases": [
-    "2014"
-   ],
-   "n_in_scope": 23,
-   "rule_versions": {},
-   "notes": [],
-   "count": 23,
-   "files": [
-    {
-     "path": "shards/table/2014.jsonl",
-     "form": "jsonl",
-     "variables": 23,
-     "tokens": 8416
-    },
-    {
-     "path": "shards/table/2014.txt",
-     "form": "txt",
-     "variables": 23,
-     "tokens": 951
-    }
-   ]
-  },
-  {
-   "kind": "table",
-   "title": "Release 2015",
-   "basis": "every variable in the release",
-   "full_records": [
-    "metadata/releases/2015/variables.jsonl"
-   ],
-   "completeness": "complete",
-   "filter": {
-    "release": "2015"
-   },
-   "releases": [
-    "2015"
-   ],
-   "n_in_scope": 23,
-   "rule_versions": {},
-   "notes": [],
-   "count": 23,
-   "files": [
-    {
-     "path": "shards/table/2015.jsonl",
-     "form": "jsonl",
-     "variables": 23,
-     "tokens": 8303
-    },
-    {
-     "path": "shards/table/2015.txt",
-     "form": "txt",
-     "variables": 23,
-     "tokens": 951
-    }
-   ]
-  },
-  {
-   "kind": "table",
-   "title": "Release 2016",
-   "basis": "every variable in the release",
-   "full_records": [
-    "metadata/releases/2016/variables.jsonl"
-   ],
-   "completeness": "complete",
-   "filter": {
-    "release": "2016"
-   },
-   "releases": [
-    "2016"
-   ],
-   "n_in_scope": 23,
-   "rule_versions": {},
-   "notes": [],
-   "count": 23,
-   "files": [
-    {
-     "path": "shards/table/2016.jsonl",
-     "form": "jsonl",
-     "variables": 23,
-     "tokens": 8428
-    },
-    {
-     "path": "shards/table/2016.txt",
-     "form": "txt",
-     "variables": 23,
-     "tokens": 954
-    }
-   ]
-  },
-  {
-   "kind": "table",
-   "title": "Release 2017",
-   "basis": "every variable in the release",
-   "full_records": [
-    "metadata/releases/2017/variables.jsonl"
-   ],
-   "completeness": "complete",
-   "filter": {
-    "release": "2017"
-   },
-   "releases": [
-    "2017"
-   ],
-   "n_in_scope": 23,
-   "rule_versions": {},
-   "notes": [],
-   "count": 23,
-   "files": [
-    {
-     "path": "shards/table/2017.jsonl",
-     "form": "jsonl",
-     "variables": 23,
-     "tokens": 8518
-    },
-    {
-     "path": "shards/table/2017.txt",
-     "form": "txt",
-     "variables": 23,
-     "tokens": 959
-    }
-   ]
-  },
-  {
-   "kind": "table",
-   "title": "Release 2018",
-   "basis": "every variable in the release",
-   "full_records": [
-    "metadata/releases/2018/variables.jsonl"
-   ],
-   "completeness": "complete",
-   "filter": {
-    "release": "2018"
-   },
-   "releases": [
-    "2018"
-   ],
-   "n_in_scope": 22,
-   "rule_versions": {},
-   "notes": [],
-   "count": 22,
-   "files": [
-    {
-     "path": "shards/table/2018.jsonl",
-     "form": "jsonl",
-     "variables": 22,
-     "tokens": 8206
-    },
-    {
-     "path": "shards/table/2018.txt",
-     "form": "txt",
-     "variables": 22,
-     "tokens": 934
-    }
-   ]
-  },
-  {
-   "kind": "table",
-   "title": "Release 2019",
-   "basis": "every variable in the release",
-   "full_records": [
-    "metadata/releases/2019/variables.jsonl"
-   ],
-   "completeness": "complete",
-   "filter": {
-    "release": "2019"
-   },
-   "releases": [
-    "2019"
-   ],
-   "n_in_scope": 22,
-   "rule_versions": {},
-   "notes": [],
-   "count": 22,
-   "files": [
-    {
-     "path": "shards/table/2019.jsonl",
-     "form": "jsonl",
-     "variables": 22,
-     "tokens": 8010
-    },
-    {
-     "path": "shards/table/2019.txt",
-     "form": "txt",
-     "variables": 22,
-     "tokens": 926
-    }
-   ]
-  },
-  {
-   "kind": "table",
-   "title": "Release 2020",
-   "basis": "every variable in the release",
-   "full_records": [
-    "metadata/releases/2020/variables.jsonl"
-   ],
-   "completeness": "complete",
-   "filter": {
-    "release": "2020"
-   },
-   "releases": [
-    "2020"
-   ],
-   "n_in_scope": 22,
-   "rule_versions": {},
-   "notes": [],
-   "count": 22,
-   "files": [
-    {
-     "path": "shards/table/2020.jsonl",
-     "form": "jsonl",
-     "variables": 22,
-     "tokens": 8092
-    },
-    {
-     "path": "shards/table/2020.txt",
-     "form": "txt",
-     "variables": 22,
-     "tokens": 926
-    }
-   ]
-  },
-  {
-   "kind": "table",
-   "title": "Release 2021",
-   "basis": "every variable in the release",
-   "full_records": [
-    "metadata/releases/2021/variables.jsonl"
-   ],
-   "completeness": "complete",
-   "filter": {
-    "release": "2021"
-   },
-   "releases": [
-    "2021"
-   ],
-   "n_in_scope": 22,
-   "rule_versions": {},
-   "notes": [],
-   "count": 22,
-   "files": [
-    {
-     "path": "shards/table/2021.jsonl",
-     "form": "jsonl",
-     "variables": 22,
-     "tokens": 8038
-    },
-    {
-     "path": "shards/table/2021.txt",
-     "form": "txt",
-     "variables": 22,
-     "tokens": 926
-    }
-   ]
-  },
-  {
-   "kind": "table",
-   "title": "Release 2022",
-   "basis": "every variable in the release",
-   "full_records": [
-    "metadata/releases/2022/variables.jsonl"
-   ],
-   "completeness": "complete",
-   "filter": {
-    "release": "2022"
-   },
-   "releases": [
-    "2022"
-   ],
-   "n_in_scope": 23,
-   "rule_versions": {},
-   "notes": [],
-   "count": 23,
-   "files": [
-    {
-     "path": "shards/table/2022.jsonl",
-     "form": "jsonl",
-     "variables": 23,
-     "tokens": 8591
-    },
-    {
-     "path": "shards/table/2022.txt",
-     "form": "txt",
-     "variables": 23,
-     "tokens": 1077
-    }
-   ]
-  },
-  {
-   "kind": "table",
-   "title": "Release 2023",
-   "basis": "every variable in the release",
-   "full_records": [
+    "metadata/releases/2011/variables.jsonl",
+    "metadata/releases/2012/variables.jsonl",
+    "metadata/releases/2013/variables.jsonl",
+    "metadata/releases/2014/variables.jsonl",
+    "metadata/releases/2015/variables.jsonl",
+    "metadata/releases/2016/variables.jsonl",
+    "metadata/releases/2017/variables.jsonl",
+    "metadata/releases/2018/variables.jsonl",
+    "metadata/releases/2019/variables.jsonl",
+    "metadata/releases/2020/variables.jsonl",
+    "metadata/releases/2021/variables.jsonl",
+    "metadata/releases/2022/variables.jsonl",
     "metadata/releases/2023/variables.jsonl"
    ],
    "completeness": "complete",
    "filter": {
-    "release": "2023"
+    "table": null,
+    "release": "all"
    },
    "releases": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
     "2023"
    ],
-   "n_in_scope": 23,
+   "n_in_scope": 295,
    "rule_versions": {},
    "notes": [],
-   "count": 23,
+   "count": 60,
    "files": [
     {
-     "path": "shards/table/2023.jsonl",
+     "path": "shards/table/all.jsonl",
      "form": "jsonl",
-     "variables": 23,
-     "tokens": 8512
+     "variables": 60,
+     "tokens": 4080
     },
     {
-     "path": "shards/table/2023.txt",
+     "path": "shards/table/all.txt",
      "form": "txt",
-     "variables": 23,
-     "tokens": 1089
+     "variables": 60,
+     "tokens": 1765
     }
    ]
   },
@@ -9314,6 +8944,7 @@
    ]
   }
  ],
+ "release_shards": 12,
  "across_releases": [
   {
    "path": "variables.txt",

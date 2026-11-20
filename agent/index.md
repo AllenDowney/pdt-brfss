@@ -37,25 +37,15 @@ The JSONL records are compact: `availability` maps each form (or `all`) to runs 
 
 Line form: `name | waves by form | scale signature | label | question text`. A run like `1972-1978` means every wave of the release in that span. `1972-1985,1987-2024 (not 1986)` means the release has a 1986 wave and the variable wasn't in it. `all 1972-1987; form A,C 1988-2024` means everyone was asked through 1987 and only forms A and C from 1988. The release's waves are: `2011`: 2011; `2012`: 2012; `2013`: 2013; `2014`: 2014; `2015`: 2015; `2016`: 2016; `2017`: 2017; `2018`: 2018; `2019`: 2019; `2020`: 2020; `2021`: 2021; `2022`: 2022; `2023`: 2023. A trailing `*` on a name means a field was corrected.
 
+This dataset has 13 releases, more than 12 (the views option `--release-shards`), so its table shards cover every release: one line per variable, giving its runs of releases with the same meaning and, between runs, the link that changed it (`week01–week33: ANXIOUS → [wording_changed] week34–cycle09: ANXIOUS`). To read one release, filter the full records (`metadata/releases/<release>/`), or regenerate the views with a larger `--release-shards`.
+
 `SKILL.md` says how to label an answer drawn from these files.
 
 ## By release and table
 
 | Shard | Variables | Completeness | Tokens (txt / jsonl) | Basis |
 |---|---|---|---|---|
-| [Release 2011](shards/table/2011.txt) | 23 | `complete` | 951 / 8,360 | every variable in the release |
-| [Release 2012](shards/table/2012.txt) | 23 | `complete` | 951 / 8,357 | every variable in the release |
-| [Release 2013](shards/table/2013.txt) | 23 | `complete` | 951 / 8,424 | every variable in the release |
-| [Release 2014](shards/table/2014.txt) | 23 | `complete` | 951 / 8,416 | every variable in the release |
-| [Release 2015](shards/table/2015.txt) | 23 | `complete` | 951 / 8,303 | every variable in the release |
-| [Release 2016](shards/table/2016.txt) | 23 | `complete` | 954 / 8,428 | every variable in the release |
-| [Release 2017](shards/table/2017.txt) | 23 | `complete` | 959 / 8,518 | every variable in the release |
-| [Release 2018](shards/table/2018.txt) | 22 | `complete` | 934 / 8,206 | every variable in the release |
-| [Release 2019](shards/table/2019.txt) | 22 | `complete` | 926 / 8,010 | every variable in the release |
-| [Release 2020](shards/table/2020.txt) | 22 | `complete` | 926 / 8,092 | every variable in the release |
-| [Release 2021](shards/table/2021.txt) | 22 | `complete` | 926 / 8,038 | every variable in the release |
-| [Release 2022](shards/table/2022.txt) | 23 | `complete` | 1,077 / 8,591 | every variable in the release |
-| [Release 2023](shards/table/2023.txt) | 23 | `complete` | 1,089 / 8,512 | every variable in the release |
+| [Every release](shards/table/all.txt) | 60 | `complete` | 1,765 / 4,080 | every variable in the table across every release, one line per variable: its runs of releases with the same meaning and the links that change it (pdt.chains) |
 
 ## By group
 
