@@ -314,6 +314,10 @@ def build_variable(year, name, concept, entry, frame, data_label):
         fields["measure"] = {"origin": "hand", "author": AUTHOR, "date": DATE,
                              "note": "The kind of quantity the valid values are, chosen when the slice was defined "
                                      "(build/slice.yaml), from the codebook's codes and ranges."}
+        if concept.get("measure_judgment"):
+            j = concept["measure_judgment"]
+            fields["measure"] = {"origin": "hand", "author": "Claude (PublicDataToolkit Task 81)",
+                                 "date": j["date"], "note": " ".join(j["note"].split())}
     rec["provenance"] = {
         "record": ({"origin": "publisher", "source": cb_source} if entry else
                    {"origin": "data_file", "source": data_source,

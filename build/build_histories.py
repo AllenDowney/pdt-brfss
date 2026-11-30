@@ -5,7 +5,7 @@ Usage:
 
 The BRFSS has no matrix of codes by year like the FARS manual's (STANDARD.md §5.4): each
 year's codebook documents that year. So these histories are assembled by rule,
-brfss_histories_from_codebooks 0.1, from the records, which come from the codebooks:
+brfss_histories_from_codebooks 0.2, from the records, which come from the codebooks:
 
 - One history per chain of names the links connect across consecutive years: the same name,
   or a rename CDC states (links with origin publisher and relation renamed). A name change
@@ -26,12 +26,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 META = ROOT / "metadata"
-RULE = {"origin": "rule", "rule": "brfss_histories_from_codebooks", "rule_version": "0.1"}
-SKIP = re.compile(r"\s*(?:—|–|--)\s*(?:go to|if|skip)\b.*$", re.I)
+RULE = {"origin": "rule", "rule": "brfss_histories_from_codebooks", "rule_version": "0.2"}
+# "Refused—Go to Section 07.05" (2011-2022) and "Refused - Go to Section 13.01" (2023)
+SKIP = re.compile(r"(?:\s*(?:—|–|--)\s*|\s+-\s+)(?:go to|if|skip)\b.*$", re.I)
 
 
 def norm(label):
-    return re.sub(r"\s+", " ", SKIP.sub("", label or "").replace("’", "'")).strip().lower()
+    return re.sub(r"\s+", " ", SKIP.sub("", label or "").replace("’", "'").replace("´", "'")).strip().lower()
 
 
 def load():
@@ -53,15 +54,9 @@ def chains(recs, links):
             continue                      # derived_from, within a release
         if l["origin"]["origin"] == "publisher" or a[1] == b[1]:
             nxt[a] = b
-    # same name in consecutive years also joins when the documentation differs (no link was
-    # written, but the name continues in the publisher's files)
-    by_name = collections.defaultdict(list)
-    for rel, name in recs:
-        by_name[name].append(rel)
-    for name, rels in by_name.items():
-        rels = sorted(rels, key=int)
-        for a, b in zip(rels, rels[1:]):
-            nxt.setdefault((a, name), (b, name))
+    # Only links join years (0.2): a same-name pair with no link (ALCDAY4 2022 and 2023, whose
+    # question wording differs) starts a new history, so the page's history never shows more
+    # continuity than its links.
     has_prev = set(nxt.values())
     out = []
     for start in sorted(recs, key=lambda k: (k[1], int(k[0]))):
