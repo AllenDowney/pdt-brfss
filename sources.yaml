@@ -1824,3 +1824,17 @@ sources:
   bytes: 99745
   sha256: 19195aa152220ff03baef427879e33165a6bfc4c0fb849d08d9b832bb4069bc8
   note: Quoted in dataset.yaml's terms summary and used for the citation.
+- id: brfss-2023-data-page
+  title: 'BRFSS 2023 Survey Data and Documentation (CDC''s annual data page)'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/annual_data/annual_2023.html
+  path: data/raw/terms/annual_2023.html
+  releases: ['2023']
+  documents: ['2023']
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-29'
+  bytes: 96388
+  sha256: 2fdaace1107ed580251c7a2e71c7fd556f01c82404c8037f1f208b5e291fd5de
+  note: Says the 2023 file was modified to comply with executive orders; quoted in dataset.yaml's description.

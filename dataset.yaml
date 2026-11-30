@@ -19,12 +19,16 @@ description: >
   in every state, optional modules that each state chooses, and questions a state adds itself.
   A few states are missing from some years' files, because, CDC says, they couldn't collect
   enough data that year: New Jersey in 2019, Florida in 2021, and Kentucky and Pennsylvania in 2023.
+  CDC's 2023 data page says the 2023 file "has been modified to comply with President Trump's
+  executive orders", and that some missing values "may appear to be inconsistencies in the data
+  based on a respondents' answers to questions that were removed"; pdt-brfss's 2023 file is that
+  version (February 2025).
 citation: "Centers for Disease Control and Prevention (CDC). Behavioral Risk Factor Surveillance System Survey Data. Atlanta, Georgia: U.S. Department of Health and Human Services, Centers for Disease Control and Prevention, [year of the data]."
 # Terms are decided by a person, never by an agent or this template (STANDARD.md §8).
 terms:
   url: "https://www.cdc.gov/other/agencymaterials.html"
   summary: >
-    The BRFSS public files have no data use agreement. CDC's BRFSS FAQ (question 14) says:
+    CDC's BRFSS FAQ (question 14) says:
     "Generally, data and materials produced by federal agencies are in the public domain and
     may be reproduced without permission. However, we do ask that any published material
     derived from the data acknowledge CDC's BRFSS as the original source." CDC's policy on the
@@ -66,10 +70,11 @@ design:
     themselves (no implied decimals). A state may use up to three split versions of its
     questionnaire, whose optional modules can differ (CDC's annual overview); CDC publishes
     files for the split versions separately, and pdt-brfss covers only the combined
-    landline and cell-phone file. Facts for pooling years, checked in the files (2026-11-29):
-    _LLCPWT sums to each year's adult population (about 238 to 265 million); _PSU values
-    begin with the year (2023000001), so no PSU appears in two years; _STSTR values do recur
-    (2,024 of 2023's 2,146 strata are also in 2022). How to combine years is yours to decide.
+    landline and cell-phone file. Facts for pooling years, counted in the files on 2026-11-29:
+    _LLCPWT sums to between 238 and 265 million in each year 2011-2023, the adults of the states
+    and territories in that year's file; in 2022 and 2023, _PSU values begin with the year
+    (2023000001), so no PSU is in both years, while 2,024 of 2023's 2,146 _STSTR values are also
+    in 2022. How to combine years is yours to decide.
 dimensions:
   wave:
     label: "survey year"
