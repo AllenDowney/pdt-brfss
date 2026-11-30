@@ -10,9 +10,9 @@ publisher:
   short_name: CDC
   url: "https://www.cdc.gov/"
 url: "https://www.cdc.gov/brfss/"
-scope: "chosen for research on health behaviors and outcomes: the survey design and weight, demographics, general and mental health, depression, life satisfaction (not asked in 2018-2021), drinking, smoking and body mass index"
+scope: "chosen for research on health behaviors and outcomes: the survey design and weight, demographics, general and mental health, depression, life satisfaction (not in the 2018-2021 files), drinking, smoking and body mass index"
 description: >
-  An annual telephone survey of US adults about health-related risk behaviors, chronic
+  An annual telephone survey of adults in the US states, the District of Columbia and some US territories about health-related risk behaviors, chronic
   health conditions and use of preventive services, run by the state health departments
   with CDC since 1984. Since 2011 it samples cell phones as well as landlines, and its
   weights are raked rather than post-stratified. Each year has a core questionnaire asked
@@ -66,7 +66,10 @@ design:
     themselves (no implied decimals). A state may use up to three split versions of its
     questionnaire, whose optional modules can differ (CDC's annual overview); CDC publishes
     files for the split versions separately, and pdt-brfss covers only the combined
-    landline and cell-phone file.
+    landline and cell-phone file. Facts for pooling years, checked in the files (2026-11-29):
+    _LLCPWT sums to each year's adult population (about 238 to 265 million); _PSU values
+    begin with the year (2023000001), so no PSU appears in two years; _STSTR values do recur
+    (2,024 of 2023's 2,146 strata are also in 2022). How to combine years is yours to decide.
 dimensions:
   wave:
     label: "survey year"

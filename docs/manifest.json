@@ -1,6 +1,6 @@
 {
  "pdt_version": "0.2.6",
- "inputs_sha256": "9cf247de2316b393854d3e940512aea039376d3ff74d1209d30a625d174dfb7f",
+ "inputs_sha256": "aaf6d65680d6ec7a4ccdb8d01cfde7f21a08b2da77166f7e8224942c4e1338a8",
  "generator_sha256": "2fcd048f45b3dea8a69792e087e403eaa4d25e6b00d13b71730d62c9c9357e63",
  "dataset": "brfss",
  "files": [
@@ -220,11 +220,9 @@
   "variables/SEXVAR@2021.html",
   "variables/SEXVAR@2022.html",
   "variables/SMOKDAY2.html",
-  "variables/SMOKDAY2@2022.html",
   "variables/SMOKE100.html",
   "variables/SMOKE100@2014.html",
   "variables/SMOKE100@2015.html",
-  "variables/SMOKE100@2022.html",
   "variables/_AGEG5YR.html",
   "variables/_BMI5.html",
   "variables/_BMI5CAT.html",

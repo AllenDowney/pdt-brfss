@@ -32,7 +32,7 @@ from pdt.ranges import valid_ranges
 
 ROOT = Path(__file__).resolve().parents[1]
 META, RAW = ROOT / "metadata", ROOT / "data" / "raw"
-RULE_VERSION = "0.1"
+RULE_VERSION = "0.2"   # 0.2 (2026-11-29): the 2023 " - Go to" skips and "\u00b4" compare as the earlier forms
 
 # Names printed in the codebook's notes that aren't variables in the data (origin: hand).
 NAME_FIXES = {
@@ -76,18 +76,25 @@ def stated_renames(year):
     return out
 
 
-SKIP = re.compile(r"\s*(?:\u2014|\u2013|--)\s*(?:go to|if|skip)\b.*$", re.I)
+# A skip instruction: "Refused\u2014Go to Section 07.05" (2011-2022), "Refused - Go to Section 13.01" (2023).
+SKIP = re.compile(r"(?:\s*(?:\u2014|\u2013|--)\s*|\s+-\s+)(?:go to|if|skip)\b.*$", re.I)
+
+
+def plain(label):
+    """A value label without its skip instruction, with CDC's acute accent ("Don\u00b4t") as an apostrophe."""
+    return SKIP.sub("", label or "").replace("\u00b4", "'").replace("\u2019", "'")
 
 
 def documentation(r):
     """What brfss_identical_documentation compares. Not compared, because they're layout rather
     than the item: skip instructions in value labels ("Refused\u2014Go to Section 07.05"), whose
-    section numbers move every year; and the BLANK row ("Not asked or Missing", code "."), which
+    section numbers move every year, and the acute accent CDC's codebooks print for an apostrophe
+    until 2022 ("Don\u00b4t"); and the BLANK row ("Not asked or Missing", code "."), which
     the codebook prints only in years when it occurs."""
     return {
         "label": r.get("label"),
         "text": [q.get("text") for q in r.get("questions", [])] or r.get("description"),
-        "values": [(v["code"], SKIP.sub("", v.get("label") or ""), v["kind"], tuple(v.get("missing_types", [])))
+        "values": [(v["code"], plain(v.get("label")), v["kind"], tuple(v.get("missing_types", [])))
                    for v in r.get("values", []) if v["kind"] != "unresolved" and v["code"] != "."],
         "range": [(x.get("min"), x.get("max"), x.get("label")) for x in valid_ranges(r)],
     }

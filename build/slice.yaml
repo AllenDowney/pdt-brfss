@@ -14,8 +14,8 @@ concepts:
   # design
   state:        {names: {all: _STATE},   measure: categorical}
   iyear:        {names: {all: IYEAR},    measure: categorical}
-  stratum:      {names: {all: _STSTR},   measure: identifier}
-  psu:          {names: {all: _PSU},     measure: identifier}
+  stratum:      {names: {all: _STSTR},   measure: categorical}
+  psu:          {names: {all: _PSU},     measure: categorical}
   weight:       {names: {all: _LLCPWT},  measure: weight}
   # demographics
   sex:          {names: {2011-2017: SEX, 2018: SEX1, 2019-2023: SEXVAR}, measure: categorical}

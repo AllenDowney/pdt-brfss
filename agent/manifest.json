@@ -1,6 +1,6 @@
 {
  "pdt_version": "0.2.6",
- "inputs_sha256": "9cf247de2316b393854d3e940512aea039376d3ff74d1209d30a625d174dfb7f",
+ "inputs_sha256": "aaf6d65680d6ec7a4ccdb8d01cfde7f21a08b2da77166f7e8224942c4e1338a8",
  "generator_sha256": "2fcd048f45b3dea8a69792e087e403eaa4d25e6b00d13b71730d62c9c9357e63",
  "dataset": "brfss",
  "max_tokens": 20000,
@@ -47,19 +47,19 @@
    "n_in_scope": 295,
    "rule_versions": {},
    "notes": [],
-   "count": 60,
+   "count": 58,
    "files": [
     {
      "path": "shards/table/all.jsonl",
      "form": "jsonl",
-     "variables": 60,
-     "tokens": 3869
+     "variables": 58,
+     "tokens": 3737
     },
     {
      "path": "shards/table/all.txt",
      "form": "txt",
-     "variables": 60,
-     "tokens": 1590
+     "variables": 58,
+     "tokens": 1520
     }
    ]
   },
@@ -173,7 +173,7 @@
      "path": "shards/group/2011-section-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 681
+     "tokens": 682
     },
     {
      "path": "shards/group/2011-section-weighting-variables.txt",
@@ -833,7 +833,7 @@
      "path": "shards/group/2012-section-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 681
+     "tokens": 682
     },
     {
      "path": "shards/group/2012-section-weighting-variables.txt",
@@ -2813,7 +2813,7 @@
      "path": "shards/group/2015-section-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 681
+     "tokens": 682
     },
     {
      "path": "shards/group/2015-section-weighting-variables.txt",
@@ -6293,7 +6293,7 @@
      "path": "shards/group/2020-module-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 697
+     "tokens": 698
     },
     {
      "path": "shards/group/2020-module-weighting-variables.txt",
@@ -6953,7 +6953,7 @@
      "path": "shards/group/2021-module-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 697
+     "tokens": 698
     },
     {
      "path": "shards/group/2021-module-weighting-variables.txt",
@@ -8948,8 +8948,8 @@
  "across_releases": [
   {
    "path": "variables.txt",
-   "variables": 62,
-   "tokens": 2080
+   "variables": 60,
+   "tokens": 2014
   }
  ]
 }

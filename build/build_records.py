@@ -311,7 +311,9 @@ def build_variable(year, name, concept, entry, frame, data_label):
         "variable_type": {"origin": "rule", "rule": "brfss_variable_type", "rule_version": RULE_VERSION},
     })
     if concept.get("measure"):
-        fields["measure"] = {"origin": "hand", "author": AUTHOR, "date": DATE}
+        fields["measure"] = {"origin": "hand", "author": AUTHOR, "date": DATE,
+                             "note": "The kind of quantity the valid values are, chosen when the slice was defined "
+                                     "(build/slice.yaml), from the codebook's codes and ranges."}
     rec["provenance"] = {
         "record": ({"origin": "publisher", "source": cb_source} if entry else
                    {"origin": "data_file", "source": data_source,
