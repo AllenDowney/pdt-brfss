@@ -1,7 +1,7 @@
 {
- "pdt_version": "0.2.2",
- "inputs_sha256": "2b04c1434ef25447de21dcf8c5dbe3b4a3bdfdae7408ecfdeefbf1b3afe63298",
- "generator_sha256": "6708a578169493f69fc6f399572ef26b8ef504c92cfe881d96369c48f83bc0cd",
+ "pdt_version": "0.2.6",
+ "inputs_sha256": "9cf247de2316b393854d3e940512aea039376d3ff74d1209d30a625d174dfb7f",
+ "generator_sha256": "2fcd048f45b3dea8a69792e087e403eaa4d25e6b00d13b71730d62c9c9357e63",
  "dataset": "brfss",
  "files": [
   ".nojekyll",
@@ -18,6 +18,7 @@
   "changes/2020--2021.html",
   "changes/2021--2022.html",
   "changes/2022--2023.html",
+  "groups.html",
   "groups/2011-section-alcohol-consumption.html",
   "groups/2011-section-calculated-race-variables.html",
   "groups/2011-section-calculated-variables.html",

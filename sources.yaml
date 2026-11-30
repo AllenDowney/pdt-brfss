@@ -1811,3 +1811,16 @@ sources:
   fetched_on: '2026-11-19'
   bytes: 618835
   sha256: 6684288e850c1e00c0f7c53aed3085b2363df7ca6c1f4105d3f02c5037a289da
+- id: brfss-faq
+  title: 'BRFSS Frequently Asked Questions (question 14: permission to use, suggested citations)'
+  kind: other
+  format: html
+  url: https://www.cdc.gov/brfss/about/brfss_faq.htm
+  path: data/raw/terms/brfss_faq.html
+  releases: ['2011', '2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023']
+  redistribution: ship
+  acquisition: automated
+  fetched_on: '2026-11-29'
+  bytes: 99745
+  sha256: 19195aa152220ff03baef427879e33165a6bfc4c0fb849d08d9b832bb4069bc8
+  note: Quoted in dataset.yaml's terms summary and used for the citation.

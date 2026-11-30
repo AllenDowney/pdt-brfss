@@ -1,7 +1,7 @@
 {
- "pdt_version": "0.2.2",
- "inputs_sha256": "2b04c1434ef25447de21dcf8c5dbe3b4a3bdfdae7408ecfdeefbf1b3afe63298",
- "generator_sha256": "6708a578169493f69fc6f399572ef26b8ef504c92cfe881d96369c48f83bc0cd",
+ "pdt_version": "0.2.6",
+ "inputs_sha256": "9cf247de2316b393854d3e940512aea039376d3ff74d1209d30a625d174dfb7f",
+ "generator_sha256": "2fcd048f45b3dea8a69792e087e403eaa4d25e6b00d13b71730d62c9c9357e63",
  "dataset": "brfss",
  "max_tokens": 20000,
  "shards": [
@@ -53,13 +53,13 @@
      "path": "shards/table/all.jsonl",
      "form": "jsonl",
      "variables": 60,
-     "tokens": 4080
+     "tokens": 3869
     },
     {
      "path": "shards/table/all.txt",
      "form": "txt",
      "variables": 60,
-     "tokens": 1765
+     "tokens": 1590
     }
    ]
   },
@@ -113,13 +113,13 @@
      "path": "shards/group/2011-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1519
+     "tokens": 1498
     },
     {
      "path": "shards/group/2011-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -173,13 +173,13 @@
      "path": "shards/group/2011-section-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 695
+     "tokens": 681
     },
     {
      "path": "shards/group/2011-section-weighting-variables.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 313
+     "tokens": 319
     }
    ]
   },
@@ -293,7 +293,7 @@
      "path": "shards/group/2011-section-calculated-variables.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2041
+     "tokens": 2079
     },
     {
      "path": "shards/group/2011-section-calculated-variables.txt",
@@ -473,7 +473,7 @@
      "path": "shards/group/2011-section-healthy-days-health-related-quality-of-life.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 937
+     "tokens": 1079
     },
     {
      "path": "shards/group/2011-section-healthy-days-health-related-quality-of-life.txt",
@@ -653,7 +653,7 @@
      "path": "shards/group/2011-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 969
+     "tokens": 1140
     },
     {
      "path": "shards/group/2011-section-alcohol-consumption.txt",
@@ -713,7 +713,7 @@
      "path": "shards/group/2011-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 862
+     "tokens": 868
     },
     {
      "path": "shards/group/2011-section-tobacco-use.txt",
@@ -773,13 +773,13 @@
      "path": "shards/group/2012-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1525
+     "tokens": 1505
     },
     {
      "path": "shards/group/2012-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -833,13 +833,13 @@
      "path": "shards/group/2012-section-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 695
+     "tokens": 681
     },
     {
      "path": "shards/group/2012-section-weighting-variables.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 313
+     "tokens": 319
     }
    ]
   },
@@ -953,7 +953,7 @@
      "path": "shards/group/2012-section-calculated-variables.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2027
+     "tokens": 2065
     },
     {
      "path": "shards/group/2012-section-calculated-variables.txt",
@@ -1133,7 +1133,7 @@
      "path": "shards/group/2012-section-healthy-days-health-related-quality-of-life.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 930
+     "tokens": 1072
     },
     {
      "path": "shards/group/2012-section-healthy-days-health-related-quality-of-life.txt",
@@ -1313,7 +1313,7 @@
      "path": "shards/group/2012-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 969
+     "tokens": 1141
     },
     {
      "path": "shards/group/2012-section-alcohol-consumption.txt",
@@ -1373,7 +1373,7 @@
      "path": "shards/group/2012-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 890
+     "tokens": 896
     },
     {
      "path": "shards/group/2012-section-tobacco-use.txt",
@@ -1433,13 +1433,13 @@
      "path": "shards/group/2013-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1525
+     "tokens": 1505
     },
     {
      "path": "shards/group/2013-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -1493,13 +1493,13 @@
      "path": "shards/group/2013-section-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 695
+     "tokens": 681
     },
     {
      "path": "shards/group/2013-section-weighting-variables.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 313
+     "tokens": 319
     }
    ]
   },
@@ -1613,7 +1613,7 @@
      "path": "shards/group/2013-section-calculated-variables.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2041
+     "tokens": 2079
     },
     {
      "path": "shards/group/2013-section-calculated-variables.txt",
@@ -1793,7 +1793,7 @@
      "path": "shards/group/2013-section-healthy-days-health-related-quality-of-life.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 965
+     "tokens": 1107
     },
     {
      "path": "shards/group/2013-section-healthy-days-health-related-quality-of-life.txt",
@@ -1973,7 +1973,7 @@
      "path": "shards/group/2013-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 969
+     "tokens": 1141
     },
     {
      "path": "shards/group/2013-section-alcohol-consumption.txt",
@@ -2033,7 +2033,7 @@
      "path": "shards/group/2013-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 890
+     "tokens": 896
     },
     {
      "path": "shards/group/2013-section-tobacco-use.txt",
@@ -2093,13 +2093,13 @@
      "path": "shards/group/2014-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1525
+     "tokens": 1505
     },
     {
      "path": "shards/group/2014-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -2153,13 +2153,13 @@
      "path": "shards/group/2014-section-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 695
+     "tokens": 681
     },
     {
      "path": "shards/group/2014-section-weighting-variables.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 313
+     "tokens": 319
     }
    ]
   },
@@ -2273,7 +2273,7 @@
      "path": "shards/group/2014-section-calculated-variables.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2027
+     "tokens": 2065
     },
     {
      "path": "shards/group/2014-section-calculated-variables.txt",
@@ -2453,7 +2453,7 @@
      "path": "shards/group/2014-section-healthy-days-health-related-quality-of-life.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 958
+     "tokens": 1100
     },
     {
      "path": "shards/group/2014-section-healthy-days-health-related-quality-of-life.txt",
@@ -2633,7 +2633,7 @@
      "path": "shards/group/2014-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 969
+     "tokens": 1141
     },
     {
      "path": "shards/group/2014-section-alcohol-consumption.txt",
@@ -2693,7 +2693,7 @@
      "path": "shards/group/2014-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 890
+     "tokens": 896
     },
     {
      "path": "shards/group/2014-section-tobacco-use.txt",
@@ -2753,13 +2753,13 @@
      "path": "shards/group/2015-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1525
+     "tokens": 1505
     },
     {
      "path": "shards/group/2015-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -2813,13 +2813,13 @@
      "path": "shards/group/2015-section-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 695
+     "tokens": 681
     },
     {
      "path": "shards/group/2015-section-weighting-variables.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 313
+     "tokens": 319
     }
    ]
   },
@@ -2933,7 +2933,7 @@
      "path": "shards/group/2015-section-calculated-variables.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2027
+     "tokens": 2065
     },
     {
      "path": "shards/group/2015-section-calculated-variables.txt",
@@ -3113,7 +3113,7 @@
      "path": "shards/group/2015-section-healthy-days-health-related-quality-of-life.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 930
+     "tokens": 1072
     },
     {
      "path": "shards/group/2015-section-healthy-days-health-related-quality-of-life.txt",
@@ -3293,7 +3293,7 @@
      "path": "shards/group/2015-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 969
+     "tokens": 1140
     },
     {
      "path": "shards/group/2015-section-alcohol-consumption.txt",
@@ -3353,7 +3353,7 @@
      "path": "shards/group/2015-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 890
+     "tokens": 897
     },
     {
      "path": "shards/group/2015-section-tobacco-use.txt",
@@ -3413,13 +3413,13 @@
      "path": "shards/group/2016-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1533
+     "tokens": 1513
     },
     {
      "path": "shards/group/2016-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -3473,13 +3473,13 @@
      "path": "shards/group/2016-section-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 701
+     "tokens": 688
     },
     {
      "path": "shards/group/2016-section-weighting-variables.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 316
+     "tokens": 319
     }
    ]
   },
@@ -3593,7 +3593,7 @@
      "path": "shards/group/2016-section-calculated-variables.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2022
+     "tokens": 2060
     },
     {
      "path": "shards/group/2016-section-calculated-variables.txt",
@@ -3773,7 +3773,7 @@
      "path": "shards/group/2016-section-healthy-days-health-related-quality-of-life.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 958
+     "tokens": 1100
     },
     {
      "path": "shards/group/2016-section-healthy-days-health-related-quality-of-life.txt",
@@ -3953,7 +3953,7 @@
      "path": "shards/group/2016-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 969
+     "tokens": 1141
     },
     {
      "path": "shards/group/2016-section-alcohol-consumption.txt",
@@ -4013,7 +4013,7 @@
      "path": "shards/group/2016-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 889
+     "tokens": 896
     },
     {
      "path": "shards/group/2016-section-tobacco-use.txt",
@@ -4073,13 +4073,13 @@
      "path": "shards/group/2017-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1519
+     "tokens": 1498
     },
     {
      "path": "shards/group/2017-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -4133,13 +4133,13 @@
      "path": "shards/group/2017-module-weighting-variables-module-section-number-1.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 734
+     "tokens": 729
     },
     {
      "path": "shards/group/2017-module-weighting-variables-module-section-number-1.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 333
+     "tokens": 337
     }
    ]
   },
@@ -4253,7 +4253,7 @@
      "path": "shards/group/2017-module-calculated-variables-module-section-number-8.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1388
+     "tokens": 1426
     },
     {
      "path": "shards/group/2017-module-calculated-variables-module-section-number-8.txt",
@@ -4433,7 +4433,7 @@
      "path": "shards/group/2017-section-healthy-days-health-related-quality-of-life.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 958
+     "tokens": 1100
     },
     {
      "path": "shards/group/2017-section-healthy-days-health-related-quality-of-life.txt",
@@ -4613,7 +4613,7 @@
      "path": "shards/group/2017-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 968
+     "tokens": 1139
     },
     {
      "path": "shards/group/2017-section-alcohol-consumption.txt",
@@ -4733,7 +4733,7 @@
      "path": "shards/group/2017-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 889
+     "tokens": 896
     },
     {
      "path": "shards/group/2017-section-tobacco-use.txt",
@@ -4853,13 +4853,13 @@
      "path": "shards/group/2018-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1519
+     "tokens": 1498
     },
     {
      "path": "shards/group/2018-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -4913,13 +4913,13 @@
      "path": "shards/group/2018-module-weighting-variables-module-section-number-1.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 734
+     "tokens": 729
     },
     {
      "path": "shards/group/2018-module-weighting-variables-module-section-number-1.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 333
+     "tokens": 337
     }
    ]
   },
@@ -5033,7 +5033,7 @@
      "path": "shards/group/2018-module-calculated-variables-module-section-number-8.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1388
+     "tokens": 1426
     },
     {
      "path": "shards/group/2018-module-calculated-variables-module-section-number-8.txt",
@@ -5213,7 +5213,7 @@
      "path": "shards/group/2018-section-healthy-days-health-related-quality-of-life.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 958
+     "tokens": 1100
     },
     {
      "path": "shards/group/2018-section-healthy-days-health-related-quality-of-life.txt",
@@ -5333,7 +5333,7 @@
      "path": "shards/group/2018-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 969
+     "tokens": 1141
     },
     {
      "path": "shards/group/2018-section-alcohol-consumption.txt",
@@ -5453,7 +5453,7 @@
      "path": "shards/group/2018-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 889
+     "tokens": 896
     },
     {
      "path": "shards/group/2018-section-tobacco-use.txt",
@@ -5573,13 +5573,13 @@
      "path": "shards/group/2019-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1497
+     "tokens": 1476
     },
     {
      "path": "shards/group/2019-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -5633,13 +5633,13 @@
      "path": "shards/group/2019-module-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 705
+     "tokens": 691
     },
     {
      "path": "shards/group/2019-module-weighting-variables.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 315
+     "tokens": 318
     }
    ]
   },
@@ -5753,7 +5753,7 @@
      "path": "shards/group/2019-module-calculated-variables.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2036
+     "tokens": 2074
     },
     {
      "path": "shards/group/2019-module-calculated-variables.txt",
@@ -5993,7 +5993,7 @@
      "path": "shards/group/2019-section-healthy-days.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 896
+     "tokens": 1038
     },
     {
      "path": "shards/group/2019-section-healthy-days.txt",
@@ -6113,7 +6113,7 @@
      "path": "shards/group/2019-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 963
+     "tokens": 1135
     },
     {
      "path": "shards/group/2019-section-alcohol-consumption.txt",
@@ -6173,7 +6173,7 @@
      "path": "shards/group/2019-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 883
+     "tokens": 890
     },
     {
      "path": "shards/group/2019-section-tobacco-use.txt",
@@ -6233,13 +6233,13 @@
      "path": "shards/group/2020-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1519
+     "tokens": 1498
     },
     {
      "path": "shards/group/2020-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -6293,13 +6293,13 @@
      "path": "shards/group/2020-module-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 712
+     "tokens": 697
     },
     {
      "path": "shards/group/2020-module-weighting-variables.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 315
+     "tokens": 318
     }
    ]
   },
@@ -6413,7 +6413,7 @@
      "path": "shards/group/2020-module-calculated-variables.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2052
+     "tokens": 2090
     },
     {
      "path": "shards/group/2020-module-calculated-variables.txt",
@@ -6653,7 +6653,7 @@
      "path": "shards/group/2020-section-healthy-days.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 902
+     "tokens": 1044
     },
     {
      "path": "shards/group/2020-section-healthy-days.txt",
@@ -6773,7 +6773,7 @@
      "path": "shards/group/2020-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 969
+     "tokens": 1141
     },
     {
      "path": "shards/group/2020-section-alcohol-consumption.txt",
@@ -6833,7 +6833,7 @@
      "path": "shards/group/2020-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 890
+     "tokens": 896
     },
     {
      "path": "shards/group/2020-section-tobacco-use.txt",
@@ -6893,13 +6893,13 @@
      "path": "shards/group/2021-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1520
+     "tokens": 1500
     },
     {
      "path": "shards/group/2021-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -6953,13 +6953,13 @@
      "path": "shards/group/2021-module-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 712
+     "tokens": 697
     },
     {
      "path": "shards/group/2021-module-weighting-variables.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 315
+     "tokens": 318
     }
    ]
   },
@@ -7073,7 +7073,7 @@
      "path": "shards/group/2021-module-calculated-variables.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2052
+     "tokens": 2090
     },
     {
      "path": "shards/group/2021-module-calculated-variables.txt",
@@ -7313,7 +7313,7 @@
      "path": "shards/group/2021-section-healthy-days.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 902
+     "tokens": 1044
     },
     {
      "path": "shards/group/2021-section-healthy-days.txt",
@@ -7433,7 +7433,7 @@
      "path": "shards/group/2021-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 969
+     "tokens": 1141
     },
     {
      "path": "shards/group/2021-section-alcohol-consumption.txt",
@@ -7493,7 +7493,7 @@
      "path": "shards/group/2021-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 868
+     "tokens": 875
     },
     {
      "path": "shards/group/2021-section-tobacco-use.txt",
@@ -7553,13 +7553,13 @@
      "path": "shards/group/2022-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1525
+     "tokens": 1504
     },
     {
      "path": "shards/group/2022-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -7613,13 +7613,13 @@
      "path": "shards/group/2022-module-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 705
+     "tokens": 691
     },
     {
      "path": "shards/group/2022-module-weighting-variables.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 315
+     "tokens": 318
     }
    ]
   },
@@ -7733,7 +7733,7 @@
      "path": "shards/group/2022-module-calculated-variables.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2033
+     "tokens": 2071
     },
     {
      "path": "shards/group/2022-module-calculated-variables.txt",
@@ -7973,7 +7973,7 @@
      "path": "shards/group/2022-section-healthy-days.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 896
+     "tokens": 1038
     },
     {
      "path": "shards/group/2022-section-healthy-days.txt",
@@ -8153,7 +8153,7 @@
      "path": "shards/group/2022-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 952
+     "tokens": 1123
     },
     {
      "path": "shards/group/2022-section-alcohol-consumption.txt",
@@ -8213,7 +8213,7 @@
      "path": "shards/group/2022-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 862
+     "tokens": 869
     },
     {
      "path": "shards/group/2022-section-tobacco-use.txt",
@@ -8273,13 +8273,13 @@
      "path": "shards/group/2023-section-record-identification.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1498
+     "tokens": 1477
     },
     {
      "path": "shards/group/2023-section-record-identification.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 274
     }
    ]
   },
@@ -8333,13 +8333,13 @@
      "path": "shards/group/2023-module-weighting-variables.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 705
+     "tokens": 691
     },
     {
      "path": "shards/group/2023-module-weighting-variables.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 315
+     "tokens": 318
     }
    ]
   },
@@ -8453,7 +8453,7 @@
      "path": "shards/group/2023-module-calculated-variables.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2033
+     "tokens": 2071
     },
     {
      "path": "shards/group/2023-module-calculated-variables.txt",
@@ -8693,7 +8693,7 @@
      "path": "shards/group/2023-section-healthy-days.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 896
+     "tokens": 1038
     },
     {
      "path": "shards/group/2023-section-healthy-days.txt",
@@ -8873,7 +8873,7 @@
      "path": "shards/group/2023-section-alcohol-consumption.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 966
+     "tokens": 1153
     },
     {
      "path": "shards/group/2023-section-alcohol-consumption.txt",
@@ -8933,7 +8933,7 @@
      "path": "shards/group/2023-section-tobacco-use.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 856
+     "tokens": 871
     },
     {
      "path": "shards/group/2023-section-tobacco-use.txt",
@@ -8949,7 +8949,7 @@
   {
    "path": "variables.txt",
    "variables": 62,
-   "tokens": 1999
+   "tokens": 2080
   }
  ]
 }

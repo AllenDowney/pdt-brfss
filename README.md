@@ -2,7 +2,7 @@
 
 Metadata for the [Behavioral Risk Factor Surveillance System](https://www.cdc.gov/brfss/) (BRFSS), built to the [PublicDataToolkit](https://github.com/AllenDowney/PublicDataToolkit) standard.
 
-**Status:** preliminary. A slice of 23 variables in each annual file from 2011 to 2023: design variables, demographics, and outcomes used in Twenge's *Generations* (general health, days of poor physical and mental health, depression, life satisfaction, drinking, smoking, BMI).
+**Status:** preliminary. A slice of 23 variables in each annual file from 2011 to 2023: design variables, demographics, and health outcomes (general health, days of poor physical and mental health, depression, life satisfaction, drinking, smoking, BMI).
 
 ## What the dataset is
 
@@ -10,7 +10,7 @@ The BRFSS is an annual telephone survey of US adults, run by the state health de
 
 ## Terms of use
 
-The BRFSS data and documentation are CDC materials, in the public domain under CDC's [Use of Agency Materials](https://www.cdc.gov/other/agencymaterials.html), which asks for attribution, a disclaimer, unchanged content, and a note that the material is free on CDC's site. The terms as reviewed are in [`dataset.yaml`](dataset.yaml). Notice:
+CDC's [BRFSS FAQ](https://www.cdc.gov/brfss/about/brfss_faq.htm) (question 14) says data and materials produced by federal agencies are in the public domain and may be reproduced without permission, and asks that published material derived from the data acknowledge CDC's BRFSS as the source. CDC's [policy on the use of its materials](https://www.cdc.gov/other/agencymaterials.html) asks for attribution, no implied endorsement, unchanged content, and a note that the material is free on CDC's site. The terms as reviewed are in [`dataset.yaml`](dataset.yaml). Notice:
 
 > Source: CDC, Behavioral Risk Factor Surveillance System (BRFSS). The BRFSS data and documentation were developed by the Centers for Disease Control and Prevention and are available at no charge on the CDC website, https://www.cdc.gov/brfss/. This use of the material, including any links to the CDC website, does not imply endorsement by CDC, HHS or the United States Government.
 
@@ -28,7 +28,7 @@ The files are on the CDC's annual-data pages, listed in [`sources.yaml`](sources
 
 ## How to cite
 
-Centers for Disease Control and Prevention (CDC). Behavioral Risk Factor Surveillance System Survey Data. Atlanta, Georgia: U.S. Department of Health and Human Services, Centers for Disease Control and Prevention, [year]. Cite this repository by its URL and the commit you used.
+Centers for Disease Control and Prevention (CDC). Behavioral Risk Factor Surveillance System Survey Data. Atlanta, Georgia: U.S. Department of Health and Human Services, Centers for Disease Control and Prevention, [year of the data]. This is CDC's suggested citation (BRFSS FAQ, question 14). Cite this repository by its URL and the commit you used.
 
 ## How to rebuild
 

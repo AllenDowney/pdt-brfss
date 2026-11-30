@@ -125,9 +125,11 @@ def main():
             links.append({"from": {"release": prev, "name": old}, "to": {"release": year, "name": new},
                           "relations": rel,
                           "origin": {"origin": "publisher", "source": f"brfss-{year}-calculated",
-                                     "location": f"p. {page}"},
-                          "note": f"CDC: \"{sentence[:300]}\". Relations other than renamed by rule "
-                                  f"brfss_compare_records {RULE_VERSION}, comparing the two years' records."})
+                                     "location": f"p. {page}",
+                                     "note": f"CDC states the rename. The other relations come from comparing the "
+                                             f"two years' records (rule brfss_compare_records {RULE_VERSION})."},
+                          "evidence": [{"citation": f"BRFSS {year} calculated variables document, p. {page}",
+                                        "quote": sentence[:300]}]})
             report.append(f"- {prev}/{old} → {year}/{new}: {', '.join(rel)} (p. {page})")
 
     # 2. same name, identical documentation
@@ -146,9 +148,10 @@ def main():
             links.append({"from": {"release": a, "name": name}, "to": {"release": b, "name": name},
                           "relations": ["same_item"],
                           "origin": {"origin": "rule", "rule": "brfss_identical_documentation",
-                                     "rule_version": RULE_VERSION, "source": f"brfss-{b}-codebook"},
-                          "note": "Same name in the next release that has it, and the two codebooks give the "
-                                  "same label, question text, codes, value labels and range."})
+                                     "rule_version": RULE_VERSION, "source": f"brfss-{b}-codebook",
+                                     "note": "The same name in the next release that has it, and the two "
+                                             "codebooks give the same label, question text, codes, value "
+                                             "labels and range."}})
 
     # 3. derived_from, within a release, from the codebook's notes
     derived = []
@@ -167,14 +170,14 @@ def main():
             if fixed != name and (rel_, fixed) in recs:
                 targets[fixed] = m
         for t, printed in sorted(targets.items()):
-            note = (f"{name}'s codebook notes name {printed}; names taken from the notes by rule "
-                    f"brfss_notes_inputs {RULE_VERSION}.")
+            link = {"from": {"release": rel_, "name": name}, "to": {"release": rel_, "name": t},
+                    "relations": ["derived_from"],
+                    "origin": {"origin": "publisher", "source": f"brfss-{rel_}-codebook",
+                               "note": f"{name}'s codebook notes name {printed} (names read from the notes by "
+                                       f"rule brfss_notes_inputs {RULE_VERSION})."}}
             if printed != t:
-                note += f" The notes print {printed}: {NAME_FIXES[printed]['note']}"
-            links.append({"from": {"release": rel_, "name": name}, "to": {"release": rel_, "name": t},
-                          "relations": ["derived_from"],
-                          "origin": {"origin": "publisher", "source": f"brfss-{rel_}-codebook"},
-                          "note": note})
+                link["note"] = f"The notes print {printed}: {NAME_FIXES[printed]['note']}"
+            links.append(link)
             derived.append(f"{rel_}/{name} → {t}")
 
     with open(META / "links.jsonl", "w") as f:

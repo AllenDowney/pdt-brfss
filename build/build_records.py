@@ -38,7 +38,7 @@ from pdt.xport import read_sas_xport, xport_variables  # noqa: E402
 RAW, INTERIM, META = ROOT / "data" / "raw", ROOT / "data" / "interim", ROOT / "metadata"
 DATASET = "brfss"
 AUTHOR, DATE = "Claude (PublicDataToolkit Task 30)", "2026-11-19"
-RULE_VERSION = "0.1"
+RULE_VERSION = "0.2"   # 0.2 (2026-11-29): " - Go to" skips and "Don´t"; implied decimals; weights described, not asked
 
 
 # ---------------------------------------------------------------- inputs
@@ -96,12 +96,14 @@ MISSING_PARTS = {"don't know": ["dk"], "not sure": ["dk"], "dk": ["dk"], "ns": [
                  "refused": ["refused"], "missing": ["no_answer"]}
 
 
-SKIP = re.compile(r"\s*(?:—|–|--)\s*(?:go to|if|skip)\b.*$", re.I)
+# A skip instruction after the label: "Refused—Go to Section 07.05" (2011-2022) or
+# "Refused - Go to Section 13.01 FLUSHOT7" (2023).
+SKIP = re.compile(r"(?:\s*(?:—|–|--)\s*|\s+-\s+)(?:go to|if|skip)\b.*$", re.I)
 
 
 def missing_types(label):
     """Missing types for a label, ignoring a skip instruction ("Refused—Go to Section 07.05")."""
-    text = re.sub(r"\s+", " ", SKIP.sub("", label).strip().lower().replace("’", "'"))
+    text = re.sub(r"\s+", " ", SKIP.sub("", label).strip().lower().replace("’", "'").replace("´", "'"))
     if text == "not asked or missing":
         return ["not_asked", "no_answer"]
     parts = [p.strip() for p in re.split(r"/|\bor\b", text) if p.strip()]
@@ -183,7 +185,9 @@ def build_variable(year, name, concept, entry, frame, data_label):
         fields["label"] = {"origin": "data_file", "source": data_source}
     vtype = variable_type(name)
     if entry and entry.get("question"):
-        if vtype == "computed":
+        if vtype in ("computed", "design", "weight", "administrative"):
+            # Calculated, design and weight variables: the codebook's "Question" field describes the
+            # variable; nobody was asked it.
             rec["description"] = entry["question"]
         else:
             q = {"text": entry["question"]}
@@ -254,6 +258,14 @@ def build_variable(year, name, concept, entry, frame, data_label):
         rec["values"] = values
     if rng:
         rec["valid_range"] = rng
+    # The codebook's notes say when a number is stored without its decimal point: _BMI5
+    # "WTKG3/(HTM4*HTM4) (Has 2 implied decimal places)", stored 2345 for 23.45.
+    implied = re.search(r"has (\d) implied decimal", json.dumps(rng or "") + " " + " ".join(
+        row.get("label", "") + " " + " ".join(row["notes"]) for row in (entry["rows"] if entry else [])), re.I)
+    if implied:
+        rec["implied_decimals"] = int(implied.group(1))
+        fields["implied_decimals"] = {"origin": "publisher", "source": cb_source,
+                                      "note": f"The codebook's note: \"Has {implied.group(1)} implied decimal places\"."}
     nums = [v for v in col if isinstance(v, float)]
     if is_text:
         rec["storage_type"] = "string"
@@ -261,6 +273,10 @@ def build_variable(year, name, concept, entry, frame, data_label):
         rec["storage_type"] = "integer" if all(x.is_integer() for x in nums) else "float"
     if concept.get("measure"):
         rec["measure"] = concept["measure"]
+    if concept.get("description") and not rec.get("description"):
+        rec["description"] = concept["description"]
+        fields["description"] = {"origin": "hand", "author": "Claude (PublicDataToolkit Task 81)", "date": "2026-11-29",
+                                 "note": "How to read the codes, from the codebook's codes and valid range."}
     rec["variable_type"] = vtype
     # availability: the year, or the year by state when the item is in a module some states skipped
     not_valid = {v["code"] for v in values if v["kind"] != "valid"}
@@ -287,9 +303,9 @@ def build_variable(year, name, concept, entry, frame, data_label):
                    "note": "Codes, labels and each code's notes from the codebook's value table; "
                            "which are missing by rule."},
         "availability": {"origin": "data_file", "source": data_source,
-                         "note": "Counted in the data; n is the number of valid answers. An item in an "
-                                 "optional module that some states didn't use lists each state that asked "
-                                 "it, by FIPS code (_STATE), as `geography`."},
+                         "note": "Counted in the data: the number of values that aren't a missing-value code. "
+                                 "For an item in an optional module, which only some states asked, the count "
+                                 "is given for each state that asked it, by its FIPS code (_STATE)."},
         "storage_type": {"origin": "rule", "rule": "storage_type_from_values", "rule_version": RULE_VERSION,
                          "source": data_source},
         "variable_type": {"origin": "rule", "rule": "brfss_variable_type", "rule_version": RULE_VERSION},

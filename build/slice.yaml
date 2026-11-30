@@ -6,6 +6,9 @@
 # from the naming rule in build_links.py (STANDARD.md §5.2, rule 2).
 #
 # measure (origin: hand) is the kind of quantity the valid values are (STANDARD.md §4.1).
+# description (origin: hand, dated 2026-11-29) says how to read a count whose codes aren't all
+# numbers of days or times: a code for "none" outside the documented range, or codes that pack
+# a unit with a number. It's written only from the codebook's codes and ranges.
 years: [2011, 2023]
 concepts:
   # design
@@ -22,12 +25,16 @@ concepts:
   income:       {names: {2011-2020: INCOME2, 2021-2023: INCOME3}, measure: ordinal}
   # outcomes
   general_health: {names: {all: GENHLTH},  measure: ordinal}
-  physical_days:  {names: {all: PHYSHLTH}, measure: count}
-  mental_days:    {names: {all: MENTHLTH}, measure: count}
+  physical_days:  {names: {all: PHYSHLTH}, measure: count,
+                   description: "The number of days, 1-30, as the valid range shows. Code 88 means none (zero days): it is outside the range, so an analysis of the number of days needs to count it as 0. 77 and 99 are don't know and refused."}
+  mental_days:    {names: {all: MENTHLTH}, measure: count,
+                   description: "The number of days, 1-30, as the valid range shows. Code 88 means none (zero days): it is outside the range, so an analysis of the number of days needs to count it as 0. 77 and 99 are don't know and refused."}
   depression:     {names: {2011-2018: ADDEPEV2, 2019-2023: ADDEPEV3}, measure: categorical}
   life_satisfaction: {names: {2011-2017: LSATISFY, 2022-2023: LSATISFY}, measure: ordinal}
-  drink_days:     {names: {2011-2021: ALCDAY5, 2022-2023: ALCDAY4}, measure: count}
-  binge_count:    {names: {all: DRNK3GE5}, measure: count}
+  drink_days:     {names: {2011-2021: ALCDAY5, 2022-2023: ALCDAY4}, measure: count,
+                   description: "Each valid code packs a unit with a number: a code from 101 is days per week (101 is 1 day a week), a code from 201 is days in the past 30 (201 is 1 day). Code 888 means no drinks in the past 30 days. Converting days per week to days in the past 30 is a choice the codebook leaves to you. 777 and 999 are don't know and refused."}
+  binge_count:    {names: {all: DRNK3GE5}, measure: count,
+                   description: "The number of times, as the valid range shows. Code 88 means none (zero times): it is outside the range, so an analysis of the number of times needs to count it as 0. 77 and 99 are don't know and refused."}
   binge:          {names: {2011-2021: _RFBING5, 2022-2023: _RFBING6}, measure: categorical}
   smoked_100:     {names: {all: SMOKE100}, measure: categorical}
   smoking_now:    {names: {all: SMOKDAY2}, measure: categorical}

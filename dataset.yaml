@@ -4,34 +4,41 @@ standard_version: "0.1"
 id: brfss
 kind: survey
 title: "Behavioral Risk Factor Surveillance System"
+short_title: BRFSS
 publisher:
   name: "Centers for Disease Control and Prevention (CDC), Division of Population Health"
+  short_name: CDC
   url: "https://www.cdc.gov/"
 url: "https://www.cdc.gov/brfss/"
+scope: "chosen for research on health behaviors and outcomes: the survey design and weight, demographics, general and mental health, depression, life satisfaction (not asked in 2018-2021), drinking, smoking and body mass index"
 description: >
   An annual telephone survey of US adults about health-related risk behaviors, chronic
   health conditions and use of preventive services, run by the state health departments
-  with the CDC since 1984. Since 2011 it samples cell phones as well as landlines, and its
+  with CDC since 1984. Since 2011 it samples cell phones as well as landlines, and its
   weights are raked rather than post-stratified. Each year has a core questionnaire asked
   in every state, optional modules that each state chooses, and questions a state adds itself.
-citation: >
-  Centers for Disease Control and Prevention (CDC). Behavioral Risk Factor Surveillance
-  System Survey Data. Atlanta, Georgia: U.S. Department of Health and Human Services,
-  Centers for Disease Control and Prevention, [year].
+  A few states are missing from some years' files, because, CDC says, they couldn't collect
+  enough data that year: New Jersey in 2019, Florida in 2021, and Kentucky and Pennsylvania in 2023.
+citation: "Centers for Disease Control and Prevention (CDC). Behavioral Risk Factor Surveillance System Survey Data. Atlanta, Georgia: U.S. Department of Health and Human Services, Centers for Disease Control and Prevention, [year of the data]."
+# Terms are decided by a person, never by an agent or this template (STANDARD.md §8).
 terms:
   url: "https://www.cdc.gov/other/agencymaterials.html"
   summary: >
-    The BRFSS public files have no data use agreement; the annual data pages, the BRFSS Data
-    User Guide (2013) and the annual overviews say nothing about use or redistribution. CDC's
-    "Use of Agency Materials" applies: "Most of the information on the CDC and ATSDR websites
-    is not subject to copyright, is in the public domain, and may be freely used or
-    reproduced without obtaining copyright permission," provided that (1) the material is
-    attributed to CDC ("Source: CDC"); (2) a disclaimer says the use doesn't imply
-    endorsement by CDC, HHS or the US government; (3) the substantive content isn't changed;
-    and (4) the use says the material is available on the agency's website for no charge.
-    The publisher's files ship unchanged, the common format is a lossless re-encoding, and
-    corrections stay separate from the source records, so (3) holds. The README carries (1),
-    (2) and (4). Allen Downey decided these terms on 2026-11-19 (PublicDataToolkit Task 30).
+    The BRFSS public files have no data use agreement. CDC's BRFSS FAQ (question 14) says:
+    "Generally, data and materials produced by federal agencies are in the public domain and
+    may be reproduced without permission. However, we do ask that any published material
+    derived from the data acknowledge CDC's BRFSS as the original source." CDC's policy on the
+    use of its materials (https://www.cdc.gov/other/agencymaterials.html) says most material on
+    its websites is in the public domain and may be reproduced provided that (1) CDC is credited
+    ("Source: CDC"); (2) the use doesn't imply endorsement by CDC, HHS or the US government;
+    (3) the substantive content isn't changed; and (4) readers are told the material is
+    available free on the agency's website.
+  basis: >
+    The BRFSS data files and documentation are US government works, which CDC's FAQ says may be
+    reproduced without permission. pdt-brfss also meets the conditions of CDC's policy on its
+    materials: its pages credit CDC's BRFSS as the source and say CDC hasn't endorsed them; its
+    converted files keep CDC's values, and CDC's own files are kept unchanged; corrections are
+    kept apart from CDC's text; and the pages link to CDC's free copies of every file.
   notice: >
     Source: CDC, Behavioral Risk Factor Surveillance System (BRFSS). The BRFSS data and
     documentation were developed by the Centers for Disease Control and Prevention and are
@@ -54,21 +61,28 @@ design:
   strata: _STSTR
   psu: _PSU
   note: >
-    _LLCPWT is the final weight for the combined landline and cell-phone file. Optional
-    modules fielded on only some of a state's questionnaire versions have their own weights in
-    the version files, which this repo doesn't cover.
+    _LLCPWT is the final weight for the combined landline and cell-phone file, with _STSTR as
+    the variance stratum and _PSU as the primary sampling unit. Its values are the weights
+    themselves (no implied decimals). A state may use up to three split versions of its
+    questionnaire, whose optional modules can differ (CDC's annual overview); CDC publishes
+    files for the split versions separately, and pdt-brfss covers only the combined
+    landline and cell-phone file.
 dimensions:
   wave:
     label: "survey year"
     note: >
-      The year of the annual file. Interviews for a year's file continue into the first months
-      of the next year, so IYEAR (the interview year) isn't the wave; the data has no wave column.
+      Each release is one year's annual file, named by the survey year. Interviews for a year's
+      file continue into the first months of the next year, so IYEAR, the year of the interview,
+      can be the year after the file's.
   geography:
     label: "state"
     note: >
       Used only for items in optional modules, which each state chooses to field: an
       availability entry with a geography is the state with that FIPS code (_STATE) asking the
-      item that year. Core items are asked in every state and have no geography.
+      item that year. Core items are asked in every state and have no geography. The states
+      in a year's file vary: CDC's annual overviews say New Jersey (2019), Florida (2021), and
+      Kentucky and Pennsylvania (2023) couldn't collect enough data to meet the minimum for the
+      public file; the US Virgin Islands are in the 2016 and 2021-2023 files.
 releases:
   - {id: "2011", label: "BRFSS 2011 (landline and cell phone)", status: current, sources: [brfss-2011-data, brfss-2011-codebook, brfss-2011-calculated]}
   - {id: "2012", label: "BRFSS 2012 (landline and cell phone)", status: current, sources: [brfss-2012-data, brfss-2012-codebook, brfss-2012-calculated]}
@@ -78,8 +92,8 @@ releases:
   - {id: "2016", label: "BRFSS 2016 (landline and cell phone)", status: current, sources: [brfss-2016-data, brfss-2016-codebook, brfss-2016-calculated]}
   - {id: "2017", label: "BRFSS 2017 (landline and cell phone)", status: current, sources: [brfss-2017-data, brfss-2017-codebook, brfss-2017-calculated]}
   - {id: "2018", label: "BRFSS 2018 (landline and cell phone)", status: current, sources: [brfss-2018-data, brfss-2018-codebook, brfss-2018-calculated]}
-  - {id: "2019", label: "BRFSS 2019 (landline and cell phone)", status: current, sources: [brfss-2019-data, brfss-2019-codebook, brfss-2019-calculated]}
+  - {id: "2019", label: "BRFSS 2019 (landline and cell phone; no New Jersey)", status: current, sources: [brfss-2019-data, brfss-2019-codebook, brfss-2019-calculated]}
   - {id: "2020", label: "BRFSS 2020 (landline and cell phone)", status: current, sources: [brfss-2020-data, brfss-2020-codebook, brfss-2020-calculated]}
-  - {id: "2021", label: "BRFSS 2021 (landline and cell phone)", status: current, sources: [brfss-2021-data, brfss-2021-codebook, brfss-2021-calculated]}
+  - {id: "2021", label: "BRFSS 2021 (landline and cell phone; no Florida)", status: current, sources: [brfss-2021-data, brfss-2021-codebook, brfss-2021-calculated]}
   - {id: "2022", label: "BRFSS 2022 (landline and cell phone)", status: current, sources: [brfss-2022-data, brfss-2022-codebook, brfss-2022-calculated]}
-  - {id: "2023", label: "BRFSS 2023 (landline and cell phone)", status: current, sources: [brfss-2023-data, brfss-2023-codebook, brfss-2023-calculated]}
+  - {id: "2023", label: "BRFSS 2023 (landline and cell phone; no Kentucky or Pennsylvania)", status: current, sources: [brfss-2023-data, brfss-2023-codebook, brfss-2023-calculated]}
