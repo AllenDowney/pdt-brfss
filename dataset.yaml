@@ -42,7 +42,10 @@ terms:
     reproduced without permission. pdt-brfss also meets the conditions of CDC's policy on its
     materials: its pages credit CDC's BRFSS as the source and say CDC hasn't endorsed them; its
     converted files keep CDC's values, and CDC's own files are kept unchanged; corrections are
-    kept apart from CDC's text; and the pages link to CDC's free copies of every file.
+    kept apart from CDC's text; and the pages link to CDC's free copies of every file. A caveat
+    (2026-11-29): the state health departments collect the BRFSS data and CDC processes and
+    publishes the annual files, which pdt-brfss reads as CDC's publication; CDC's policy also
+    says that "works of state and local governments may be protected by copyright".
   notice: >
     Source: CDC, Behavioral Risk Factor Surveillance System (BRFSS). The BRFSS data and
     documentation were developed by the Centers for Disease Control and Prevention and are
@@ -54,7 +57,7 @@ terms:
   metadata: ship
   llm_processing: allowed
   reviewed_by: Allen Downey
-  reviewed_on: "2026-11-19"
+  reviewed_on: "2026-11-29"
 naming:
   case: upper
   note: >
