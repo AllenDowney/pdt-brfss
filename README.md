@@ -16,6 +16,8 @@ CDC's [BRFSS FAQ](https://www.cdc.gov/brfss/about/brfss_faq.htm) (question 14) s
 
 ## How to get the data
 
+Start with [`USING.md`](USING.md): install the shared library and `load` variables by name, every release stacked, with a report of where each column came from.
+
 The files are on the CDC's annual-data pages, listed in [`sources.yaml`](sources.yaml) with checksums: for each year, the data (SAS transport, zipped), the codebook, the calculated-variables document, the variable layout, and the modules each state used. `make download ARGS=--accept-terms` fetches them (about 1.2 GB). `make data` writes the slice's columns in the common format to `data/processed/`.
 
 ## How to use the metadata
