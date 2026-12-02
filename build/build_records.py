@@ -121,8 +121,7 @@ def missing_types(label):
 # _STSTR, _PSU and _LLCPWT (Task 82: it was typed design before).
 DESIGN = {"_STSTR": "design", "_PSU": "design", "_STATE": "administrative", "_LLCPWT": "weight",
           "IYEAR": "administrative"}
-# Rule brfss_role: the record's role (STANDARD §4.1) from its variable type. The role's provenance isn't recorded
-# per record: v0.4.0's schema has no provenance field for `role` (reported to main, Task 82).
+# Rule brfss_role: the record's role (STANDARD §4.1) from its variable type.
 ROLE_OF_TYPE = {"design": "design", "weight": "weight", "administrative": "administrative", "computed": "recode",
                 "response": "answer"}
 
@@ -316,6 +315,9 @@ def build_variable(year, name, concept, entry, frame, data_label):
         "storage_type": {"origin": "rule", "rule": "storage_type_from_values", "rule_version": RULE_VERSION,
                          "source": data_source},
         "variable_type": {"origin": "rule", "rule": "brfss_variable_type", "rule_version": RULE_VERSION},
+        "role": {"origin": "rule", "rule": "brfss_role", "rule_version": RULE_VERSION,
+                 "note": "From the variable type: design, weight and administrative as named; a calculated variable "
+                         "(a leading underscore) is a recode; a questionnaire item is an answer."},
     })
     if concept.get("measure"):
         fields["measure"] = {"origin": "hand", "author": AUTHOR, "date": DATE,
