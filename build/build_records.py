@@ -117,8 +117,14 @@ def missing_types(label):
 
 # Rule brfss_variable_type: "Calculated variables are identifiable by a preceding underscore"
 # (BRFSS Data User Guide, 2013, p. 10); design and weight variables by name.
-DESIGN = {"_STSTR": "design", "_PSU": "design", "_STATE": "design", "_LLCPWT": "weight",
+# _STATE is the state's FIPS code, in the codebook's record identification section; CDC's design variables are
+# _STSTR, _PSU and _LLCPWT (Task 82: it was typed design before).
+DESIGN = {"_STSTR": "design", "_PSU": "design", "_STATE": "administrative", "_LLCPWT": "weight",
           "IYEAR": "administrative"}
+# Rule brfss_role: the record's role (STANDARD §4.1) from its variable type. The role's provenance isn't recorded
+# per record: v0.4.0's schema has no provenance field for `role` (reported to main, Task 82).
+ROLE_OF_TYPE = {"design": "design", "weight": "weight", "administrative": "administrative", "computed": "recode",
+                "response": "answer"}
 
 
 def variable_type(name):
@@ -278,6 +284,7 @@ def build_variable(year, name, concept, entry, frame, data_label):
         fields["description"] = {"origin": "hand", "author": "Claude (PublicDataToolkit Task 81)", "date": "2026-11-29",
                                  "note": "How to read the codes, from the codebook's codes and valid range."}
     rec["variable_type"] = vtype
+    rec["role"] = ROLE_OF_TYPE[vtype]
     # availability: the year, or the year by state when the item is in a module some states skipped
     not_valid = {v["code"] for v in values if v["kind"] != "valid"}
     valid = col.map(lambda x: key(x) not in not_valid and not isinstance(x, Code))

@@ -96,16 +96,16 @@ dimensions:
       Kentucky and Pennsylvania (2023) couldn't collect enough data to meet the minimum for the
       public file; the US Virgin Islands are in the 2016 and 2021-2023 files.
 releases:
-  - {id: "2011", label: "BRFSS 2011 (landline and cell phone)", status: current, sources: [brfss-2011-data, brfss-2011-codebook, brfss-2011-calculated]}
-  - {id: "2012", label: "BRFSS 2012 (landline and cell phone)", status: current, sources: [brfss-2012-data, brfss-2012-codebook, brfss-2012-calculated]}
-  - {id: "2013", label: "BRFSS 2013 (landline and cell phone)", status: current, sources: [brfss-2013-data, brfss-2013-codebook, brfss-2013-calculated]}
-  - {id: "2014", label: "BRFSS 2014 (landline and cell phone)", status: current, sources: [brfss-2014-data, brfss-2014-codebook, brfss-2014-calculated]}
-  - {id: "2015", label: "BRFSS 2015 (landline and cell phone)", status: current, sources: [brfss-2015-data, brfss-2015-codebook, brfss-2015-calculated]}
-  - {id: "2016", label: "BRFSS 2016 (landline and cell phone)", status: current, sources: [brfss-2016-data, brfss-2016-codebook, brfss-2016-calculated]}
-  - {id: "2017", label: "BRFSS 2017 (landline and cell phone)", status: current, sources: [brfss-2017-data, brfss-2017-codebook, brfss-2017-calculated]}
-  - {id: "2018", label: "BRFSS 2018 (landline and cell phone)", status: current, sources: [brfss-2018-data, brfss-2018-codebook, brfss-2018-calculated]}
-  - {id: "2019", label: "BRFSS 2019 (landline and cell phone)", note: 'CDC''s 2019 overview: "New Jersey was unable to collect enough BRFSS data in 2019 to meet the minimum requirements for inclusion in the 2019 annual aggregate data set."', status: current, sources: [brfss-2019-data, brfss-2019-codebook, brfss-2019-calculated]}
-  - {id: "2020", label: "BRFSS 2020 (landline and cell phone)", status: current, sources: [brfss-2020-data, brfss-2020-codebook, brfss-2020-calculated]}
-  - {id: "2021", label: "BRFSS 2021 (landline and cell phone)", note: 'CDC''s 2021 overview: "Florida was unable to collect BRFSS data over enough months to meet the minimum requirements for inclusion in the 2021 annual aggregate data set."', status: current, sources: [brfss-2021-data, brfss-2021-codebook, brfss-2021-calculated]}
-  - {id: "2022", label: "BRFSS 2022 (landline and cell phone)", status: current, sources: [brfss-2022-data, brfss-2022-codebook, brfss-2022-calculated]}
-  - {id: "2023", label: "BRFSS 2023 (landline and cell phone)", note: 'CDC''s 2023 overview: "Kentucky and Pennsylvania were unable to collect enough data to meet the minimum requirements to be included in the 2023 public data set." CDC''s 2023 data page: "The data set has been modified to comply with President Trump''s executive orders. There are some missing values which may appear to be inconsistencies in the data based on a respondents'' answers to questions that were removed."', status: current, sources: [brfss-2023-data, brfss-2023-codebook, brfss-2023-calculated]}
+  - {id: "2011", kind: wave, label: "BRFSS 2011 (landline and cell phone)", status: current, sources: [brfss-2011-data, brfss-2011-codebook, brfss-2011-calculated]}
+  - {id: "2012", kind: wave, label: "BRFSS 2012 (landline and cell phone)", status: current, sources: [brfss-2012-data, brfss-2012-codebook, brfss-2012-calculated]}
+  - {id: "2013", kind: wave, label: "BRFSS 2013 (landline and cell phone)", status: current, sources: [brfss-2013-data, brfss-2013-codebook, brfss-2013-calculated]}
+  - {id: "2014", kind: wave, label: "BRFSS 2014 (landline and cell phone)", status: current, sources: [brfss-2014-data, brfss-2014-codebook, brfss-2014-calculated]}
+  - {id: "2015", kind: wave, label: "BRFSS 2015 (landline and cell phone)", status: current, sources: [brfss-2015-data, brfss-2015-codebook, brfss-2015-calculated]}
+  - {id: "2016", kind: wave, label: "BRFSS 2016 (landline and cell phone)", status: current, sources: [brfss-2016-data, brfss-2016-codebook, brfss-2016-calculated]}
+  - {id: "2017", kind: wave, label: "BRFSS 2017 (landline and cell phone)", status: current, sources: [brfss-2017-data, brfss-2017-codebook, brfss-2017-calculated]}
+  - {id: "2018", kind: wave, label: "BRFSS 2018 (landline and cell phone)", status: current, sources: [brfss-2018-data, brfss-2018-codebook, brfss-2018-calculated]}
+  - {id: "2019", kind: wave, label: "BRFSS 2019 (landline and cell phone)", note: 'CDC''s 2019 overview: "New Jersey was unable to collect enough BRFSS data in 2019 to meet the minimum requirements for inclusion in the 2019 annual aggregate data set."', status: current, sources: [brfss-2019-data, brfss-2019-codebook, brfss-2019-calculated]}
+  - {id: "2020", kind: wave, label: "BRFSS 2020 (landline and cell phone)", status: current, sources: [brfss-2020-data, brfss-2020-codebook, brfss-2020-calculated]}
+  - {id: "2021", kind: wave, label: "BRFSS 2021 (landline and cell phone)", note: 'CDC''s 2021 overview: "Florida was unable to collect BRFSS data over enough months to meet the minimum requirements for inclusion in the 2021 annual aggregate data set."', status: current, sources: [brfss-2021-data, brfss-2021-codebook, brfss-2021-calculated]}
+  - {id: "2022", kind: wave, label: "BRFSS 2022 (landline and cell phone)", status: current, sources: [brfss-2022-data, brfss-2022-codebook, brfss-2022-calculated]}
+  - {id: "2023", kind: wave, label: "BRFSS 2023 (landline and cell phone)", note: 'CDC''s 2023 overview: "Kentucky and Pennsylvania were unable to collect enough data to meet the minimum requirements to be included in the 2023 public data set." CDC''s 2023 data page: "The data set has been modified to comply with President Trump''s executive orders. There are some missing values which may appear to be inconsistencies in the data based on a respondents'' answers to questions that were removed."', status: current, sources: [brfss-2023-data, brfss-2023-codebook, brfss-2023-calculated]}

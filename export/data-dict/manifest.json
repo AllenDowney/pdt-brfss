@@ -1,7 +1,7 @@
 {
- "pdt_version": "0.3.2",
- "inputs_sha256": "5705935267c03ee82276d8a9c850b8134fdb43f48ff20e38d93c55bda196058e",
- "generator_sha256": "a960332552d78033c3b466d28999c233df687f01464ba183a6693141f561a91e",
+ "pdt_version": "0.4.0",
+ "inputs_sha256": "0ab955a2282f896b0c1ef231f4f3088189c7cac85ea3fb1a2f5b8ec71d9d603a",
+ "generator_sha256": "e843f153432dd2d3b1c42ea05ecdd7c6f08e2404597e69466196f25343d97250",
  "dataset": "brfss",
  "spec": "0.1.0",
  "files": [
