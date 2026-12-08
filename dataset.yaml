@@ -18,11 +18,13 @@ description: >
   weights are raked rather than post-stratified. Each year has a core questionnaire asked
   in every state, optional modules that each state chooses, and questions a state adds itself.
   A few states are missing from some years' files, because, CDC says, they couldn't collect
-  enough data that year: New Jersey in 2019, Florida in 2021, and Kentucky and Pennsylvania in 2023.
+  enough data that year: New Jersey in 2019, Florida in 2021, Kentucky and Pennsylvania in 2023,
+  Tennessee in 2024, and Mississippi and Nevada in 2025; California and the US Virgin Islands
+  didn't collect BRFSS data in 2025.
   CDC's 2023 data page says the 2023 file "has been modified to comply with President Trump's
   executive orders", and that some missing values "may appear to be inconsistencies in the data
   based on a respondents' answers to questions that were removed"; pdt-brfss's 2023 file is that
-  version (February 2025).
+  version (February 2025). CDC's 2024 data page says the same of the 2024 file.
 citation: "Centers for Disease Control and Prevention (CDC). Behavioral Risk Factor Surveillance System Survey Data. Atlanta, Georgia: U.S. Department of Health and Human Services, Centers for Disease Control and Prevention, [year of the data]."
 # Terms are decided by a person, never by an agent or this template (STANDARD.md §8).
 terms:
@@ -45,7 +47,9 @@ terms:
     kept apart from CDC's text; and the pages link to CDC's free copies of every file. A caveat
     (2026-11-29): the state health departments collect the BRFSS data and CDC processes and
     publishes the annual files, which pdt-brfss reads as CDC's publication; CDC's policy also
-    says that "works of state and local governments may be protected by copyright".
+    says that "works of state and local governments may be protected by copyright". Rechecked
+    2026-12-08 for the 2024 and 2025 files: CDC's FAQ and its policy on agency materials are
+    unchanged (the same SHA-256 as on 2026-11-29), and the 2024 and 2025 data pages add no terms.
   notice: >
     Source: CDC, Behavioral Risk Factor Surveillance System (BRFSS). The BRFSS data and
     documentation were developed by the Centers for Disease Control and Prevention and are
@@ -73,11 +77,13 @@ design:
     themselves (no implied decimals). A state may use up to three split versions of its
     questionnaire, whose optional modules can differ (CDC's annual overview); CDC publishes
     files for the split versions separately, and pdt-brfss covers only the combined
-    landline and cell-phone file. Facts for pooling years, counted in the files on 2026-11-29:
-    _LLCPWT sums to between 238 and 265 million in each year 2011-2023, the adults of the states
-    and territories in that year's file; in 2022 and 2023, _PSU values begin with the year
-    (2023000001), so no PSU is in both years, while 2,024 of 2023's 2,146 _STSTR values are also
-    in 2022. How to combine years is yours to decide.
+    landline and cell-phone file. Facts for pooling years, counted in the files on 2026-11-29
+    (2011-2023) and 2026-12-08 (2024-2025): _LLCPWT sums to between 238 and 265 million in each
+    year 2011-2024 and to 237.7 million in 2025, the adults of the states and territories in
+    that year's file (the 2025 file has no data from California, Mississippi, Nevada or the
+    US Virgin Islands); in every year _PSU values begin with the year (2023000001), so no PSU is
+    in two years, while 2,024 of 2023's 2,146 _STSTR values are also in 2022, 1,943 of 2024's
+    2,393 in 2023, and 1,929 of 2025's 2,090 in 2024. How to combine years is yours to decide.
 dimensions:
   wave:
     label: "survey year"
@@ -92,9 +98,11 @@ dimensions:
       Used only for items in optional modules, which each state chooses to field: an
       availability entry with a geography is the state with that FIPS code (_STATE) asking the
       item that year. Core items are asked in every state and have no geography. The states
-      in a year's file vary: CDC's annual overviews say New Jersey (2019), Florida (2021), and
-      Kentucky and Pennsylvania (2023) couldn't collect enough data to meet the minimum for the
-      public file; the US Virgin Islands are in the 2016 and 2021-2023 files.
+      in a year's file vary: CDC's annual overviews say New Jersey (2019), Florida (2021),
+      Kentucky and Pennsylvania (2023), Tennessee (2024), and Mississippi and Nevada (2025)
+      couldn't collect enough data to meet the minimum for the public file, and that California
+      and the US Virgin Islands didn't collect BRFSS data in 2025; the US Virgin Islands are in
+      the 2016 and 2021-2024 files.
 releases:
   - {id: "2011", kind: wave, label: "BRFSS 2011 (landline and cell phone)", status: current, sources: [brfss-2011-data, brfss-2011-codebook, brfss-2011-calculated]}
   - {id: "2012", kind: wave, label: "BRFSS 2012 (landline and cell phone)", status: current, sources: [brfss-2012-data, brfss-2012-codebook, brfss-2012-calculated]}
@@ -109,3 +117,5 @@ releases:
   - {id: "2021", kind: wave, label: "BRFSS 2021 (landline and cell phone)", note: 'CDC''s 2021 overview: "Florida was unable to collect BRFSS data over enough months to meet the minimum requirements for inclusion in the 2021 annual aggregate data set."', status: current, sources: [brfss-2021-data, brfss-2021-codebook, brfss-2021-calculated]}
   - {id: "2022", kind: wave, label: "BRFSS 2022 (landline and cell phone)", status: current, sources: [brfss-2022-data, brfss-2022-codebook, brfss-2022-calculated]}
   - {id: "2023", kind: wave, label: "BRFSS 2023 (landline and cell phone)", note: 'CDC''s 2023 overview: "Kentucky and Pennsylvania were unable to collect enough data to meet the minimum requirements to be included in the 2023 public data set." CDC''s 2023 data page: "The data set has been modified to comply with President Trump''s executive orders. There are some missing values which may appear to be inconsistencies in the data based on a respondents'' answers to questions that were removed."', status: current, sources: [brfss-2023-data, brfss-2023-codebook, brfss-2023-calculated]}
+  - {id: "2024", kind: wave, label: "BRFSS 2024 (landline and cell phone)", note: 'CDC''s 2024 overview: "During 2024, however, Tennessee was unable to collect enough data to meet the minimum requirements to be included in the 2024 public data set." CDC''s 2024 data page: "The data set has been modified to comply with President Trump''s executive orders. There are some missing values that may appear to be inconsistencies in the data, based on a respondent''s answers to questions that were removed."', status: current, sources: [brfss-2024-data, brfss-2024-codebook, brfss-2024-calculated]}
+  - {id: "2025", kind: wave, label: "BRFSS 2025 (landline and cell phone)", note: 'CDC''s 2025 overview: "During 2025, however, California and Virgin Islands did not collect BRFSS data. Mississippi and Nevada were unable to collect enough data to meet the minimum requirements to be included in the 2025 public dataset." CDC''s 2025 comparability document: "Thirty-four states started 2025 data collection in February with the 2024 BRFSS questionnaire content", and the 2025 questionnaire "was approved by OMB for use at the end of April."', status: current, sources: [brfss-2025-data, brfss-2025-codebook, brfss-2025-calculated]}
