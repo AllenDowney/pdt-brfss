@@ -1,6 +1,6 @@
 {
  "pdt_version": "0.5.0",
- "inputs_sha256": "e82b38a74c6798794e46d915cedc74a1cd5a8a0313b4ebc6c99fa0dd3f7e26ef",
+ "inputs_sha256": "3542b314397c5ea2e9a8b336ad4841d3a2ab57bd9547111148610052dff0dad5",
  "generator_sha256": "276a2da125e2647666ed14e612f61b59be0d6f81dacd0925714bc994e39c11ca",
  "dataset": "brfss",
  "spec": "0.1.0",
@@ -18,6 +18,8 @@
   "2021.yaml",
   "2022.yaml",
   "2023.yaml",
+  "2024.yaml",
+  "2025.yaml",
   "LOSSES.md"
  ],
  "losses": {
@@ -31,10 +33,10 @@
    "open_ranges": 1,
    "missing_codes": 35,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   },
   "2012": {
    "release_version": 1,
@@ -46,10 +48,10 @@
    "open_ranges": 1,
    "missing_codes": 36,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   },
   "2013": {
    "release_version": 1,
@@ -61,10 +63,10 @@
    "open_ranges": 1,
    "missing_codes": 38,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   },
   "2014": {
    "release_version": 1,
@@ -76,10 +78,10 @@
    "open_ranges": 1,
    "missing_codes": 39,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   },
   "2015": {
    "release_version": 1,
@@ -91,10 +93,10 @@
    "open_ranges": 1,
    "missing_codes": 35,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   },
   "2016": {
    "release_version": 1,
@@ -106,10 +108,10 @@
    "open_ranges": 1,
    "missing_codes": 39,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   },
   "2017": {
    "release_version": 1,
@@ -121,10 +123,10 @@
    "open_ranges": 1,
    "missing_codes": 39,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   },
   "2018": {
    "release_version": 1,
@@ -136,10 +138,10 @@
    "open_ranges": 1,
    "missing_codes": 38,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   },
   "2019": {
    "release_version": 1,
@@ -151,10 +153,10 @@
    "open_ranges": 1,
    "missing_codes": 36,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   },
   "2020": {
    "release_version": 1,
@@ -166,10 +168,10 @@
    "open_ranges": 1,
    "missing_codes": 36,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   },
   "2021": {
    "release_version": 1,
@@ -181,10 +183,10 @@
    "open_ranges": 1,
    "missing_codes": 35,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   },
   "2022": {
    "release_version": 1,
@@ -196,10 +198,10 @@
    "open_ranges": 1,
    "missing_codes": 39,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   },
   "2023": {
    "release_version": 1,
@@ -211,10 +213,40 @@
    "open_ranges": 1,
    "missing_codes": 39,
    "several_ranges": 1,
-   "groups": 148,
-   "links": 302,
-   "annotations": 26,
-   "histories": 44
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
+  },
+  "2024": {
+   "release_version": 1,
+   "variables": 23,
+   "numeric_code_labels": 18,
+   "availability": 55,
+   "provenance_fields": 167,
+   "untyped": 2,
+   "open_ranges": 1,
+   "missing_codes": 38,
+   "several_ranges": 1,
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
+  },
+  "2025": {
+   "release_version": 1,
+   "variables": 23,
+   "numeric_code_labels": 18,
+   "availability": 41,
+   "provenance_fields": 167,
+   "untyped": 2,
+   "open_ranges": 1,
+   "missing_codes": 39,
+   "several_ranges": 1,
+   "groups": 172,
+   "links": 347,
+   "annotations": 30,
+   "histories": 53
   }
  }
 }
