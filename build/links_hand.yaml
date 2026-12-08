@@ -159,3 +159,34 @@ links:
       and 201-230 and no code 100. Every code in both keeps its meaning, and the question and
       label are the same. None of the codes removed (100, 108-199, 231-299) is a possible answer,
       and only 100 occurs, once, in the 2024 data (counted 2026-12-08).
+
+  # Strata: the codebook's documentation is the same in 2012 and 2013, so the rule called the pair
+  # same_item, but the data shows the codes were redefined.
+  - from: {release: "2012", name: _STSTR}
+    to: {release: "2013", name: _STSTR}
+    relations: [codes_changed]
+    source: brfss-2013-data
+    location: "_STSTR, every row"
+    note: >
+      CDC's 2012 and 2013 codebooks describe _STSTR the same way: "A five digit number that combines
+      the values for _STATE (first two characters), _GEOSTR (third and fourth character), and
+      _DENSTR2 (final character)". The data shows that the 2011 and 2012 values follow it (1011 to
+      72999; every value is _STATE times 1000 plus three digits). But from 2013 the values run from
+      11011 to 722019, every one _STATE times 10000 plus four digits. Only 24 of 2013's strata codes
+      are also 2012 codes (counted 2026-12-08). The stratum is the same design variable, but its
+      codes were redefined, so the codes don't match across the pair. The 2016 and later codebooks
+      print the description as "Prior to 2011: ...".
+
+  - from: {release: "2018", name: ADDEPEV2}
+    to: {release: "2019", name: ADDEPEV3}
+    relations: [renamed, wording_changed, labels_changed]
+    source: brfss-2019-codebook
+    location: ADDEPEV3
+    note: >
+      2018 ADDEPEV2: "(Ever told) you have a depressive disorder (including depression, major
+      depression, dysthymia, or minor depression)?", label "Ever told you had a depressive
+      disorder"; 2019 ADDEPEV3: "(Ever told) (you had) a depressive disorder (including
+      depression, major depression, dysthymia, or minor depression)?", label "(Ever told) you had
+      a depressive disorder". The codes and their labels (1 Yes, 2 No, 7 Don't know/Not sure, 9
+      Refused) are the same. CDC's 2019 documents don't state the rename (checked 2026-12-08); the
+      wording moves from "you have" to "(you had)", as DIABETE3 to DIABETE4 does the same year.

@@ -3,7 +3,7 @@
 Usage:
     python build/build_links.py      (after build/build_records.py)
 
-Three kinds of link (STANDARD.md §5.2), each written only when both ends have records:
+Four kinds of link (STANDARD.md §5.2), each written only when both ends have records:
 
 1. Renames the publisher states. Each year's "Calculated Variables in Data Files" lists
    "X changed to Y due to A changing to B": X (previous year) -> Y (this year), and A -> B.
@@ -12,7 +12,8 @@ Three kinds of link (STANDARD.md §5.2), each written only when both ends have r
 2. The same name in the next release that has it, with identical documentation: label,
    question text or description, codes with labels and kinds, and valid range. same_item,
    origin rule brfss_identical_documentation 0.1. A same-name pair whose documentation
-   differs gets no link; it's listed in build/links_report.md with what differs. When codes were
+   differs is linked on the shared name with every difference (wording_changed, codes_changed,
+   labels_changed), the note quoting both versions (rule brfss_shared_name; STANDARD §5.2). When codes were
    only added or removed and every shared code is unchanged, the link is codes_extended (rule
    brfss_codes_extended): _STATE's states, IYEAR's years.
 3. derived_from, within a release: a calculated variable -> each variable its codebook notes
@@ -21,7 +22,8 @@ Three kinds of link (STANDARD.md §5.2), each written only when both ends have r
    that aren't in the data.
 
 4. Links by judgment (origin hand), from build/links_hand.yaml, each quoting both years'
-   documentation: pairs the rules leave unlinked. A pair there replaces the same-name rule.
+   documentation: pairs the rules leave unlinked or would link wrongly (_STSTR 2012 -> 2013,
+   whose codes the data shows were redefined). A pair there replaces the same-name rules.
 
 Renames CDC doesn't state (SEX -> SEX1 -> SEXVAR, ADDEPEV2 -> ADDEPEV3, _RACEGR4 -> _RACEGR3)
 get no link unless build/links_hand.yaml judges them; build/links_report.md lists them.
@@ -37,9 +39,10 @@ from pdt.ranges import valid_ranges
 
 ROOT = Path(__file__).resolve().parents[1]
 META, RAW = ROOT / "metadata", ROOT / "data" / "raw"
-RULE_VERSION = "0.4"   # 0.2 (2026-11-29): the 2023 " - Go to" skips and "\u00b4" compare as the earlier forms
+RULE_VERSION = "0.5"   # 0.2 (2026-11-29): the 2023 " - Go to" skips and "\u00b4" compare as the earlier forms
 # 0.3 (2026-12-08): quote marks, apostrophes, accents and U+FFFD aren't compared (INCOME3 2023-2025)
 # 0.4 (2026-12-08): codes only added or removed, each shared code unchanged: codes_extended (PublicDataToolkit v0.6.0)
+# 0.5 (2026-12-08): a same-name pair whose documentation differs is linked with what differs (brfss_shared_name)
 
 # Names printed in the codebook's notes that aren't variables in the data (origin: hand).
 NAME_FIXES = {
@@ -151,6 +154,41 @@ def differences(a, b):
     return rel
 
 
+def quoted(x):
+    return "\u2014" if x in (None, [], "") else "; ".join(f"\"{t}\"" for t in (x if isinstance(x, list) else [x]))
+
+
+def shared_name_note(a, b, rel):
+    """Both versions of what differs (STANDARD §5.2, links from a shared name), quoted as the
+    records give them; what differs is decided by documentation()'s comparison."""
+    da, db = documentation(a), documentation(b)
+    ra, rb = a["release"], b["release"]
+    raw_text = lambda r: [q.get("text") for q in r.get("questions", [])] or r.get("description")
+    raw_vals = lambda r: {v["code"]: v.get("label") for v in r.get("values", [])}
+    parts = []
+    if "wording_changed" in rel:
+        parts.append(f"Text: {ra} {quoted(raw_text(a))}; {rb} {quoted(raw_text(b))}.")
+    if da["label"] != db["label"]:
+        parts.append(f"Label: {ra} {quoted(a.get('label'))}; {rb} {quoted(b.get('label'))}.")
+    va, vb = ({v[0]: v[1:] for v in d["values"]} for d in (da, db))
+    la, lb = raw_vals(a), raw_vals(b)
+    only_a = [f"{c} {quoted(la.get(c))}" for c in va if c not in vb]
+    only_b = [f"{c} {quoted(lb.get(c))}" for c in vb if c not in va]
+    if only_a or only_b:
+        parts.append(f"Codes only in {ra}: {', '.join(only_a) or 'none'}; only in {rb}: {', '.join(only_b) or 'none'}.")
+    relab = [f"{c}: {ra} {quoted(la.get(c))}, {rb} {quoted(lb.get(c))}" for c in va if c in vb and va[c] != vb[c]]
+    if relab:
+        parts.append("Codes whose label or kind differs: " + "; ".join(relab) + ".")
+    if da["range"] != db["range"]:
+        fmt = lambda r: ", ".join(f"{lo}-{hi}" + (f" ({lab})" if lab else "") for lo, hi, lab in r) or "none"
+        parts.append(f"Valid range: {ra} {fmt(da['range'])}; {rb} {fmt(db['range'])}.")
+    for r in (a, b):
+        if r.get("availability") == []:
+            parts.append(f"No one answered it in {r['release']}: the {r['release']} file has no values, and "
+                         "its codebook prints only the blank row.")
+    return " ".join(parts)
+
+
 def main():
     recs = load_records()
     releases = sorted({r for r, _ in recs}, key=int)
@@ -216,7 +254,17 @@ def main():
                                                  "in both keeps its label and kind. Codes were only added or removed."}})
                 continue
             if d:
+                # Links from a shared name (STANDARD §5.2): every difference, both versions quoted.
                 differ.append(f"- `{name}` {a} → {b}: {', '.join(d)}")
+                links.append({"from": {"release": a, "name": name}, "to": {"release": b, "name": name},
+                              "relations": d,
+                              "origin": {"origin": "rule", "rule": "brfss_shared_name",
+                                         "rule_version": RULE_VERSION, "source": f"brfss-{b}-codebook",
+                                         "note": "CDC keeps the name; the two codebooks differ as the link's note "
+                                                 "quotes. Compared: label, question text or description, codes with "
+                                                 "labels and kinds, and valid range (skip instructions, quote marks "
+                                                 "and the BLANK row aren't)."},
+                              "note": shared_name_note(recs[(a, name)], recs[(b, name)], d)})
                 continue
             same += 1
             links.append({"from": {"release": a, "name": name}, "to": {"release": b, "name": name},
@@ -272,11 +320,12 @@ def main():
 
     lines = ["# Links report: BRFSS slice", "", "Generated by `build/build_links.py`. Do not edit.", "",
              f"- Links: {len(links)}: {len(report)} renames CDC states, {same} same name with identical "
-             f"documentation (rule), {ext} codes_extended (rule), {len(derived)} derived_from from the codebook's notes, {len(judged)} by "
+             f"documentation (rule), {ext} codes_extended (rule), {len(differ)} on the shared name with what "
+             f"differs (rule), {len(derived)} derived_from from the codebook's notes, {len(judged)} by "
              "judgment (build/links_hand.yaml)", "",
              "## Renames CDC states (calculated-variables documents)", ""] + (report or ["None."]) + [
              "", "## Name changes with no stated rename (not linked)", ""] + (unlinked or ["None."]) + [
-             "", "## Same name, documentation differs (not linked)", ""] + (differ or ["None."]) + [
+             "", "## Same name, documentation differs (linked on the shared name, with what differs)", ""] + (differ or ["None."]) + [
              "", "## By judgment (build/links_hand.yaml)", ""] + (judged or ["None."]) + [
              "", "## derived_from", ""] + [f"- {d}" for d in derived]
     (ROOT / "build" / "links_report.md").write_text("\n".join(lines) + "\n")
