@@ -2,7 +2,7 @@
 
 Metadata for the [Behavioral Risk Factor Surveillance System](https://www.cdc.gov/brfss/) (BRFSS), built to the [PublicDataToolkit](https://github.com/AllenDowney/PublicDataToolkit) standard.
 
-**Status:** preliminary. A slice of 23 variables in each annual file from 2011 to 2025: design variables, demographics, and health outcomes (general health, days of poor physical and mental health, depression, life satisfaction, drinking, smoking, BMI).
+**Status:** preliminary. A slice of 27 variables in each annual file from 2011 to 2025: design variables, demographics with CDC's income groups, and health outcomes (general health, days of poor physical and mental health, depression, life satisfaction, drinking, smoking, diabetes, and BMI with the weight and height it's computed from).
 
 ## What the dataset is
 

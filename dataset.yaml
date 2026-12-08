@@ -10,7 +10,7 @@ publisher:
   short_name: CDC
   url: "https://www.cdc.gov/"
 url: "https://www.cdc.gov/brfss/"
-scope: "chosen for research on health behaviors and outcomes: the survey design and weight, demographics, general and mental health, depression, life satisfaction (not in the 2018-2021 files), drinking, smoking and body mass index"
+scope: "chosen for research on health behaviors and outcomes: the survey design and weight, demographics, general and mental health, depression, life satisfaction (not in the 2018-2021 files), drinking, smoking, diabetes, body mass index with the weight and height it's computed from, and CDC's income groups"
 description: >
   An annual telephone survey of adults in the US states, the District of Columbia and some US territories about health-related risk behaviors, chronic
   health conditions and use of preventive services, run by the state health departments
@@ -103,6 +103,35 @@ dimensions:
       couldn't collect enough data to meet the minimum for the public file, and that California
       and the US Virgin Islands didn't collect BRFSS data in 2025; the US Virgin Islands are in
       the 2016 and 2021-2024 files.
+concepts:
+  - id: respondent_sex
+    label: Respondent's sex
+    unit: "codes 1 male, 2 female"
+    members:
+      - {release: "2011", name: SEX}
+      - {release: "2012", name: SEX}
+      - {release: "2013", name: SEX}
+      - {release: "2014", name: SEX}
+      - {release: "2015", name: SEX}
+      - {release: "2016", name: SEX, note: "adds code 9, Refused"}
+      - {release: "2017", name: SEX, note: "code 9, Refused"}
+      - {release: "2018", name: SEX1, note: "asked: \"What is your sex? or What was your sex at birth? Was it…\"; codes 7 and 9 are don't know and refused"}
+      - {release: "2019", name: SEXVAR, note: "computed from the landline and cell items (\"Are you male or female?\"); no missing codes"}
+      - {release: "2020", name: SEXVAR}
+      - {release: "2021", name: SEXVAR}
+      - {release: "2022", name: SEXVAR}
+      - {release: "2023", name: SEXVAR}
+      - {release: "2024", name: SEXVAR}
+      - {release: "2025", name: SEXVAR}
+    note: >
+      Three variables, not one item: SEX (2011-2017) is recorded by the interviewer ("Indicate sex
+      of respondent."); SEX1 (2018) is asked ("What is your sex? or What was your sex at birth?
+      Was it…"); SEXVAR (from 2019) is computed by CDC from the landline and cell-phone items,
+      "Code=1 if LANDSEX=1 or CELLSEX=1" in 2019. All code 1 Male and 2 Female, the codes this
+      concept puts in one column. CDC's calculated-variables documents, comparability documents
+      and overviews for 2017-2019 don't name them as one variable or state a rename (checked
+      2026-12-08), so there are no links between them.
+    origin: {origin: hand, author: Claude (PublicDataToolkit Task 94), date: "2026-12-08", note: "From each variable's codebook label, question and codes (pdt-brfss #3)."}
 releases:
   - {id: "2011", kind: wave, label: "BRFSS 2011 (landline and cell phone)", status: current, sources: [brfss-2011-data, brfss-2011-codebook, brfss-2011-calculated]}
   - {id: "2012", kind: wave, label: "BRFSS 2012 (landline and cell phone)", status: current, sources: [brfss-2012-data, brfss-2012-codebook, brfss-2012-calculated]}

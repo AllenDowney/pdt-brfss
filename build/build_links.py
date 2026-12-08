@@ -18,8 +18,11 @@ Three kinds of link (STANDARD.md §5.2), each written only when both ends have r
    taken from the notes by rule brfss_notes_inputs 0.1. NAME_FIXES maps names the notes print
    that aren't in the data.
 
-Renames CDC doesn't state (SEX -> SEX1 -> SEXVAR, ADDEPEV2 -> ADDEPEV3, _RACEGR2 -> _RACEGR3,
-_RACEGR4 -> _RACEGR3) get no link; build/links_report.md lists them.
+4. Links by judgment (origin hand), from build/links_hand.yaml, each quoting both years'
+   documentation: pairs the rules leave unlinked. A pair there replaces the same-name rule.
+
+Renames CDC doesn't state (SEX -> SEX1 -> SEXVAR, ADDEPEV2 -> ADDEPEV3, _RACEGR4 -> _RACEGR3)
+get no link unless build/links_hand.yaml judges them; build/links_report.md lists them.
 """
 
 import json
@@ -32,7 +35,8 @@ from pdt.ranges import valid_ranges
 
 ROOT = Path(__file__).resolve().parents[1]
 META, RAW = ROOT / "metadata", ROOT / "data" / "raw"
-RULE_VERSION = "0.2"   # 0.2 (2026-11-29): the 2023 " - Go to" skips and "\u00b4" compare as the earlier forms
+RULE_VERSION = "0.3"   # 0.2 (2026-11-29): the 2023 " - Go to" skips and "\u00b4" compare as the earlier forms
+# 0.3 (2026-12-08): quote marks, apostrophes, accents and U+FFFD aren't compared (INCOME3 2023-2025)
 
 # Names printed in the codebook's notes that aren't variables in the data (origin: hand).
 NAME_FIXES = {
@@ -80,9 +84,24 @@ def stated_renames(year):
 SKIP = re.compile(r"(?:\s*(?:\u2014|\u2013|--)\s*|\s+-\s+)(?:go to|if|skip)\b.*$", re.I)
 
 
+# Characters CDC's codebooks print inconsistently for quote marks and apostrophes: straight and
+# curly quotes, the acute accent ("Don\u00b4t", "code \u00b4Refused. \u00b4"), and the replacement
+# character U+FFFD where the 2024 codebook lost them ("code \ufffdRefused.\ufffd").
+QUOTES = re.compile("[\"'\u00b4\u2018\u2019\u201c\u201d\ufffd`]")
+
+
+def norm(text):
+    """Text as brfss_identical_documentation compares it: without quote marks, apostrophes, accents
+    or U+FFFD, with spaces collapsed and none before closing punctuation."""
+    if text is None:
+        return None
+    text = re.sub(r"\s+", " ", QUOTES.sub("", text)).strip()
+    return re.sub(r"\s+([).,;:?!])", r"\1", text)
+
+
 def plain(label):
-    """A value label without its skip instruction, with CDC's acute accent ("Don\u00b4t") as an apostrophe."""
-    return SKIP.sub("", label or "").replace("\u00b4", "'").replace("\u2019", "'")
+    """A value label without its skip instruction, compared as norm() does."""
+    return norm(SKIP.sub("", label or ""))
 
 
 def documentation(r):
@@ -92,8 +111,8 @@ def documentation(r):
     until 2022 ("Don\u00b4t"); and the BLANK row ("Not asked or Missing", code "."), which
     the codebook prints only in years when it occurs."""
     return {
-        "label": r.get("label"),
-        "text": [q.get("text") for q in r.get("questions", [])] or r.get("description"),
+        "label": norm(r.get("label")),
+        "text": [norm(q.get("text")) for q in r.get("questions", [])] or norm(r.get("description")),
         "values": [(v["code"], plain(v.get("label")), v["kind"], tuple(v.get("missing_types", [])))
                    for v in r.get("values", []) if v["kind"] != "unresolved" and v["code"] != "."],
         "range": [(x.get("min"), x.get("max"), x.get("label")) for x in valid_ranges(r)],
@@ -139,6 +158,24 @@ def main():
                                         "quote": sentence[:300]}]})
             report.append(f"- {prev}/{old} → {year}/{new}: {', '.join(rel)} (p. {page})")
 
+    # 4. links by judgment (build/links_hand.yaml); they replace the rules for their pairs
+    import yaml
+    hand = yaml.safe_load((ROOT / "build" / "links_hand.yaml").read_text())
+    hand_pairs, judged = set(), []
+    for h in hand["links"]:
+        a, b = h["from"], h["to"]
+        if (a["release"], a["name"]) not in recs or (b["release"], b["name"]) not in recs:
+            sys.exit(f"build/links_hand.yaml: no record for {a} or {b}")
+        hand_pairs.add((a["release"], a["name"], b["release"], b["name"]))
+        link = {"from": a, "to": b, "relations": h["relations"],
+                "origin": {"origin": "hand", "author": hand["author"], "date": hand["date"],
+                           "source": h["source"], "location": h["location"]},
+                "note": " ".join(h["note"].split())}
+        if h.get("evidence"):
+            link["evidence"] = h["evidence"]
+        links.append(link)
+        judged.append(f"- {a['release']}/{a['name']} → {b['release']}/{b['name']}: {', '.join(h['relations'])}")
+
     # 2. same name, identical documentation
     by_name = {}
     for (rel_, name) in recs:
@@ -147,6 +184,8 @@ def main():
     for name, rels in sorted(by_name.items()):
         rels = sorted(rels, key=int)
         for a, b in zip(rels, rels[1:]):
+            if (a, name, b, name) in hand_pairs:
+                continue
             d = differences(recs[(a, name)], recs[(b, name)])
             if d:
                 differ.append(f"- `{name}` {a} → {b}: {', '.join(d)}")
@@ -193,23 +232,24 @@ def main():
 
     # Concepts that change name without a stated rename
     sys.path.insert(0, str(ROOT / "build"))
-    import yaml
     from build_records import name_in
     spec = yaml.safe_load((ROOT / "build" / "slice.yaml").read_text())
     for cid, c in spec["concepts"].items():
         names = [(str(y), name_in(c, y)) for y in range(spec["years"][0], spec["years"][1] + 1)]
         names = [(y, n) for y, n in names if n and (y, n) in recs]
         for (ya, na), (yb, nb) in zip(names, names[1:]):
-            if na != nb and (ya, na, yb, nb) not in renamed_pairs:
+            if na != nb and (ya, na, yb, nb) not in renamed_pairs | hand_pairs:
                 unlinked.append(f"- `{cid}`: {ya}/{na} → {yb}/{nb}, no rename stated in the {yb} "
                                 "calculated-variables document")
 
     lines = ["# Links report: BRFSS slice", "", "Generated by `build/build_links.py`. Do not edit.", "",
              f"- Links: {len(links)}: {len(report)} renames CDC states, {same} same name with identical "
-             f"documentation (rule), {len(derived)} derived_from from the codebook's notes", "",
+             f"documentation (rule), {len(derived)} derived_from from the codebook's notes, {len(judged)} by "
+             "judgment (build/links_hand.yaml)", "",
              "## Renames CDC states (calculated-variables documents)", ""] + (report or ["None."]) + [
              "", "## Name changes with no stated rename (not linked)", ""] + (unlinked or ["None."]) + [
              "", "## Same name, documentation differs (not linked)", ""] + (differ or ["None."]) + [
+             "", "## By judgment (build/links_hand.yaml)", ""] + (judged or ["None."]) + [
              "", "## derived_from", ""] + [f"- {d}" for d in derived]
     (ROOT / "build" / "links_report.md").write_text("\n".join(lines) + "\n")
     print(f"{len(links)} links", file=sys.stderr)

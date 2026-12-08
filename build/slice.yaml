@@ -1,4 +1,4 @@
-# The slice: 23 concepts over the 2011-2025 annual files. Edited by hand; read by
+# The slice: 27 concepts over the 2011-2025 annual files. Edited by hand; read by
 # build/build_records.py. Each concept lists the name its variable has in each year
 # (`names`: a year range, or `all`), as the annual SAS layouts (SASOUT<yy>_LLCP.SAS) and the
 # data files spell it. A concept is our grouping for building and reporting, not a claim
@@ -9,6 +9,10 @@
 # description (origin: hand, dated 2026-11-29) says how to read a count whose codes aren't all
 # numbers of days or times: a code for "none" outside the documented range, or codes that pack
 # a unit with a number. It's written only from the codebook's codes and ranges.
+#
+# hand_description (origin: hand) replaces the codebook's description where it leaves out what a
+# reader needs, with the replaced text kept in the provenance note. hand (origin: hand) gives a
+# year's facts the codebook prints wrongly, each with its evidence.
 years: [2011, 2025]
 concepts:
   # design
@@ -23,6 +27,7 @@ concepts:
   race_group:   {names: {2011-2012: _RACEGR2, 2013-2021: _RACEGR3, 2022: _RACEGR4, 2023-2025: _RACEGR3}, measure: categorical}
   education:    {names: {all: EDUCA},    measure: ordinal}
   income:       {names: {2011-2020: INCOME2, 2021-2025: INCOME3}, measure: ordinal}
+  income_group: {names: {2011-2020: _INCOMG, 2021-2025: _INCOMG1}, measure: ordinal}
   # outcomes
   general_health: {names: {all: GENHLTH},  measure: ordinal}
   physical_days:  {names: {all: PHYSHLTH}, measure: count,
@@ -40,5 +45,16 @@ concepts:
   smoked_100:     {names: {all: SMOKE100}, measure: categorical}
   smoking_now:    {names: {all: SMOKDAY2}, measure: categorical}
   smoker_status:  {names: {all: _SMOKER3}, measure: categorical}
-  bmi:            {names: {all: _BMI5},    measure: continuous}
-  bmi_category:   {names: {all: _BMI5CAT}, measure: ordinal}
+  diabetes:       {names: {2011-2018: DIABETE3, 2019-2025: DIABETE4}, measure: categorical}
+  bmi:            {names: {all: _BMI5},    measure: continuous,
+                   hand_description: {date: "2026-12-08", sources: [calculated, codebook],
+                     note: "Written from CDC's calculated-variables document (Section 8, _BMI5: the derivation and SAS code) and the codebook's WEIGHT2 and HEIGHT3 questions, quoted in the text (pdt-brfss #6).",
+                     text: "Body mass index computed by CDC from the respondent's own report of weight and height, not from measurements. CDC's calculated-variables document: \"_BMI5 is derived from WTKG3 and HTM4. It is calculated by dividing WTKG3 by HTM4²\". WTKG3 and HTM4 convert the answers to WEIGHT2, \"About how much do you weigh without shoes?\", and HEIGHT3, \"About how tall are you without shoes?\". CDC sets _BMI5 to missing when it is below 12.00 or above 99.99, or when the respondent is pregnant (PREGNANT=1), as its SAS code shows. Stored with 2 implied decimal places (2345 is 23.45)."}}
+  bmi_category:   {names: {all: _BMI5CAT}, measure: ordinal,
+                   hand_description: {date: "2026-12-08", sources: [codebook, calculated],
+                     note: "Written from the codebook's notes on _BMI5CAT's codes (\"_BMI5 < 1850\", \"1850 <= _BMI5 < 2500\", ...) and CDC's calculated-variables document on _BMI5 (pdt-brfss #1, #6).",
+                     text: "CDC's four categories of _BMI5, the body mass index computed from the respondent's own report of weight and height, not from measurements (see _BMI5): 1 Underweight (_BMI5 below 18.50), 2 Normal Weight (18.50 to 24.99), 3 Overweight (25.00 to 29.99) and 4 Obese (30.00 or more), as the codebook's notes give them. The codes are categories, not numbers with decimals."}}
+  body_weight_kg: {names: {all: WTKG3},    measure: continuous}
+  height_m:       {names: {all: HTM4},     measure: continuous,
+                   hand: {2011: {range: [91, 244], implied_decimals: 2, date: "2026-12-08",
+                     note: "The 2011 codebook prints HTM4's value table as one row, value \"91\" with no label and frequency 499,420 (100%), and no note on decimals. The 2011 data has 499,420 values from 91 to 236. CDC's 2011 calculated-variables document gives HTM4 as \"Calculated variable for reported height in meters\", with the row \"Height in meters [2 implied decimal places]\" and the SAS code \"HTM4 = round((HTM4*100),1)\". The 2012-2025 codebooks print the row as \"91 - 244, Height in meters [2 implied decimal places]\". The build reads 2011's row as that range, with 2 implied decimals."}}}

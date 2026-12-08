@@ -38,7 +38,9 @@ from pdt.xport import read_sas_xport, xport_variables  # noqa: E402
 RAW, INTERIM, META = ROOT / "data" / "raw", ROOT / "data" / "interim", ROOT / "metadata"
 DATASET = "brfss"
 AUTHOR, DATE = "Claude (PublicDataToolkit Task 30)", "2026-11-19"
-RULE_VERSION = "0.2"   # 0.2 (2026-11-29): " - Go to" skips and "Don´t"; implied decimals; weights described, not asked
+RULE_VERSION = "0.3"   # 0.2 (2026-11-29): " - Go to" skips and "Don´t"; implied decimals; weights described, not asked
+# 0.3 (2026-12-08): implied decimals only from a note about the variable itself; "Not asked" in a
+# compound missing label; the "Calculated Variables" section marks a computed variable
 
 
 # ---------------------------------------------------------------- inputs
@@ -93,7 +95,7 @@ def source_id(year, kind):
 # when every part of its label (split at "/" and "or") is one of these; "Not asked or
 # Missing" (the BLANK row, SAS's system missing) is not asked, or no answer recorded.
 MISSING_PARTS = {"don't know": ["dk"], "not sure": ["dk"], "dk": ["dk"], "ns": ["dk"],
-                 "refused": ["refused"], "missing": ["no_answer"]}
+                 "refused": ["refused"], "missing": ["no_answer"], "not asked": ["not_asked"]}
 
 
 # A skip instruction after the label: "Refused—Go to Section 07.05" (2011-2022) or
@@ -116,7 +118,8 @@ def missing_types(label):
 
 
 # Rule brfss_variable_type: "Calculated variables are identifiable by a preceding underscore"
-# (BRFSS Data User Guide, 2013, p. 10); design and weight variables by name.
+# (BRFSS Data User Guide, 2013, p. 10), or are in the codebook's "Calculated Variables" section
+# (WTKG3, HTM4; from 2026-12-08); design and weight variables by name.
 # _STATE is the state's FIPS code, in the codebook's record identification section; CDC's design variables are
 # _STSTR, _PSU and _LLCPWT (Task 82: it was typed design before).
 DESIGN = {"_STSTR": "design", "_PSU": "design", "_STATE": "administrative", "_LLCPWT": "weight",
@@ -126,10 +129,15 @@ ROLE_OF_TYPE = {"design": "design", "weight": "weight", "administrative": "admin
                 "response": "answer"}
 
 
-def variable_type(name):
+def variable_type(name, entry=None):
+    """CDC's intermediate variables (WTKG3, HTM4) have no underscore but are in the codebook's
+    "Calculated Variables" section ("Most - but not all - of the intermediate variables end with an
+    underscore", the calculated-variables documents): that section marks them too."""
     if name in DESIGN:
         return DESIGN[name]
-    return "computed" if name.startswith("_") else "response"
+    if name.startswith("_") or (entry and (entry.get("section") or "").lower().startswith("calculated variables")):
+        return "computed"
+    return "response"
 
 
 def code_of(text, as_text=False):
@@ -188,7 +196,7 @@ def build_variable(year, name, concept, entry, frame, data_label):
     elif data_label:
         rec["label"] = data_label
         fields["label"] = {"origin": "data_file", "source": data_source}
-    vtype = variable_type(name)
+    vtype = variable_type(name, entry)
     if entry and entry.get("question"):
         if vtype in ("computed", "design", "weight", "administrative"):
             # Calculated, design and weight variables: the codebook's "Question" field describes the
@@ -207,7 +215,15 @@ def build_variable(year, name, concept, entry, frame, data_label):
     is_text = any(isinstance(v, str) and not isinstance(v, Code) for v in col)
     seen = collections.Counter(key(v) for v in col)
     values, ranges, hidden_note = [], [], None
-    for row in (entry["rows"] if entry else []):
+    rows = entry["rows"] if entry else []
+    # A year's facts the codebook prints wrongly, by hand (build/slice.yaml `hand`): 2011's HTM4
+    # table is one unlabeled row "91", the bottom of the range later codebooks print as "91 - 244".
+    hand = (concept.get("hand") or {}).get(year) or {}
+    if hand.get("range"):
+        lo, hi = hand["range"]
+        rows = [r for r in rows if not (r["value"] == str(lo) and not r["label"])]
+        ranges.append((lo, hi, f"{lo} - {hi}", None, None))
+    for row in rows:
         v = row["value"]
         note = " ".join(row["notes"])   # the codebook's "Notes:" under a code, verbatim
         m = RANGE.match(v)
@@ -265,12 +281,34 @@ def build_variable(year, name, concept, entry, frame, data_label):
         rec["valid_range"] = rng
     # The codebook's notes say when a number is stored without its decimal point: _BMI5
     # "WTKG3/(HTM4*HTM4) (Has 2 implied decimal places)", stored 2345 for 23.45.
-    implied = re.search(r"has (\d) implied decimal", json.dumps(rng or "") + " " + " ".join(
-        row.get("label", "") + " " + " ".join(row["notes"]) for row in (entry["rows"] if entry else [])), re.I)
+    # Only a note about this variable: _BMI5CAT's rows say "(_BMI5 has 2 implied decimal
+    # places)", which is about _BMI5, not the category codes (pdt-brfss #1).
+    notes_text = json.dumps(rng or "") + " " + " ".join(
+        row.get("label", "") + " " + " ".join(row["notes"]) for row in (entry["rows"] if entry else []))
+    implied = None
+    # "Has 2 implied decimal places" (_BMI5) or "[2 implied decimal places]" (WTKG3, HTM4).
+    for m in re.finditer(r"(?:\b([A-Z_][A-Z0-9_]*)\s+)?(?:has\s+|\[)(\d) implied decimal", notes_text, re.I):
+        subject = m.group(1)
+        if subject is None or subject.upper() == name.upper() or not re.search(r"[0-9_]|^[A-Z]+$", subject):
+            implied = m
+            break
     if implied:
-        rec["implied_decimals"] = int(implied.group(1))
+        rec["implied_decimals"] = int(implied.group(2))
         fields["implied_decimals"] = {"origin": "publisher", "source": cb_source,
-                                      "note": f"The codebook's note: \"Has {implied.group(1)} implied decimal places\"."}
+                                      "note": f"The codebook's note: \"Has {implied.group(2)} implied decimal places\"."
+                                      if "[" not in implied.group(0) else
+                                      f"The codebook's value label: \"[{implied.group(2)} implied decimal places]\"."}
+    if hand:
+        # build/slice.yaml `hand`: what the codebook prints wrongly for this year, and the evidence.
+        by_hand = {"origin": "hand", "author": "Claude (PublicDataToolkit Task 94)", "date": hand["date"],
+                   "source": cb_source, "note": " ".join(hand["note"].split())}
+        if hand.get("range"):
+            lo, hi = hand["range"]
+            rec["valid_range"] = {"min": lo, "max": hi, "note": f"By hand: {lo} - {hi}; see the field's provenance."}
+            fields["valid_range"] = by_hand
+        if hand.get("implied_decimals"):
+            rec["implied_decimals"] = hand["implied_decimals"]
+            fields["implied_decimals"] = by_hand
     nums = [v for v in col if isinstance(v, float)]
     if is_text:
         rec["storage_type"] = "string"
@@ -282,6 +320,16 @@ def build_variable(year, name, concept, entry, frame, data_label):
         rec["description"] = concept["description"]
         fields["description"] = {"origin": "hand", "author": "Claude (PublicDataToolkit Task 81)", "date": "2026-11-29",
                                  "note": "How to read the codes, from the codebook's codes and valid range."}
+    if concept.get("hand_description"):
+        # build/slice.yaml `hand_description`: what the codebook's description leaves out (pdt-brfss #6).
+        hd = concept["hand_description"]
+        replaced = rec.get("description")
+        rec["description"] = " ".join(hd["text"].split())
+        fields["description"] = {
+            "origin": "hand", "author": "Claude (PublicDataToolkit Task 94)", "date": hd["date"],
+            "source": source_id(year, hd["sources"][0]),
+            "note": " ".join(hd["note"].split())
+                    + (f" It replaces the codebook's description, \"{replaced}\"." if replaced else "")}
     rec["variable_type"] = vtype
     rec["role"] = ROLE_OF_TYPE[vtype]
     # availability: the year, or the year by state when the item is in a module some states skipped

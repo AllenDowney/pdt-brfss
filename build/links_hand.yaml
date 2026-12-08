@@ -1,0 +1,136 @@
+# Links by judgment (origin: hand), read by build/build_links.py. Edited by hand.
+#
+# Each is a pair the rules leave unlinked, judged against both years' documentation, which the
+# note quotes. A pair here replaces what the same-name rule or the rename list would say about
+# it. Links only: where two variables aren't one item, use a concept in dataset.yaml instead
+# (sex: SEX, SEX1, SEXVAR).
+author: Claude (PublicDataToolkit Task 94)
+date: "2026-12-08"
+links:
+  - from: {release: "2012", name: _RACEGR2}
+    to: {release: "2013", name: _RACEGR3}
+    relations: [renamed]
+    source: brfss-2013-calculated
+    location: "p. 2, New calculated variables added in 2013; _RACEGR3"
+    note: >
+      The same five-level race and ethnicity category under a new name. Both codebooks label it
+      "Computed Five level race/ethnicity category." with the same codes: 1 White only,
+      Non-Hispanic; 2 Black only, Non-Hispanic; 3 Other race only, Non-Hispanic; 4 Multiracial,
+      Non-Hispanic; 5 Hispanic; 9 Don't know/Not sure/Refused. CDC doesn't state a rename: its 2013
+      calculated-variables document lists _RACEGR3 among the "New calculated variables added in
+      2013" and says "We derive _RACEGR3 derived from _RACE", where the 2012 document says
+      "_RACEGR2 is derived from RACE2". The source variable changed, so the two years' values
+      come from different race variables; the categories are the same.
+    evidence:
+      - citation: "BRFSS 2012 calculated variables document, _RACEGR2"
+        quote: "_RACEGR2 Calculated variable for five-level race ethnicity category. _RACEGR2 is derived from RACE2."
+      - citation: "BRFSS 2013 calculated variables document, _RACEGR3"
+        quote: "_RACEGR3 Calculated variable for five-level race ethnicity category. We derive _RACEGR3 derived from _RACE."
+
+  # SEXVAR: the code labels name the landline and cell items it's computed from, which CDC
+  # renumbers (LANDSEX, LANDSEX1, LANDSEX2, LANDSEX3, LANDSEX4). The codes and the label are the same.
+  - from: {release: "2021", name: SEXVAR}
+    to: {release: "2022", name: SEXVAR}
+    relations: [same_item]
+    source: brfss-2022-codebook
+    location: SEXVAR
+    note: >
+      2021: "1 Male—Code=1 if LANDSEX=1 or CELLSEX=1 or COLGSEX=1"; 2022: "1 Male—Code=1 if
+      LANDSEX1=1 or CELLSEX1=1 or COLGSEX1=1" (and the same for 2 Female). The label, "Sex of
+      Respondent", and the codes are the same; only the names of the source items changed.
+  - from: {release: "2022", name: SEXVAR}
+    to: {release: "2023", name: SEXVAR}
+    relations: [same_item]
+    source: brfss-2023-codebook
+    location: SEXVAR
+    note: >
+      2022: "1 Male—Code=1 if LANDSEX1=1 or CELLSEX1=1 or COLGSEX1=1"; 2023: "1 Male - Code=1 if
+      LANDSEX2=1 or CELLSEX2=1" (and the same for 2 Female). The label, "Sex of Respondent", and
+      the codes are the same. The source items are renamed, and 2023 no longer names COLGSEX, the
+      item for college housing on the landline.
+  - from: {release: "2023", name: SEXVAR}
+    to: {release: "2024", name: SEXVAR}
+    relations: [same_item]
+    source: brfss-2024-codebook
+    location: SEXVAR
+    note: >
+      2023: "1 Male - Code=1 if LANDSEX2=1 or CELLSEX2=1"; 2024: "1 Male—Code=1 if LANDSEX3=1 or
+      CELLSEX3=1" (and the same for 2 Female). The label, "Sex of Respondent", and the codes are
+      the same; only the names of the source items changed.
+  - from: {release: "2024", name: SEXVAR}
+    to: {release: "2025", name: SEXVAR}
+    relations: [same_item]
+    source: brfss-2025-codebook
+    location: SEXVAR
+    note: >
+      2024: "1 Male—Code=1 if LANDSEX3=1 or CELLSEX3=1"; 2025: "1 Male—Code=1 if LANDSEX4=1 or
+      CELLSEX4=1" (and the same for 2 Female). The label, "Sex of Respondent", and the codes are
+      the same; only the names of the source items changed.
+
+  - from: {release: "2024", name: LSATISFY}
+    to: {release: "2025", name: LSATISFY}
+    relations: [same_item]
+    source: brfss-2025-codebook
+    location: LSATISFY
+    note: >
+      2024: "In general, how satisfied are you with your life?"; 2025: "In general, how satisfied
+      are you with your life? Are you.." The added words lead into the response options, which
+      are the same (1 Very satisfied, 2 Satisfied, 3 Dissatisfied, 4 Very dissatisfied, 7 Don't
+      know/Not sure, 9 Refused), as is the label, "Satisfaction with life".
+
+  - from: {release: "2022", name: INCOME3}
+    to: {release: "2023", name: INCOME3}
+    relations: [same_item]
+    source: brfss-2023-codebook
+    location: INCOME3
+    note: >
+      Three of the 2022 codebook's value labels carry stray question marks that 2021 and
+      2023-2025 don't print: 2022 "Less than $100,000? ($75,000 to < $100,000)", "Less than
+      $150,000? ($100,000 to < $150,000)?" and "Less than $200,000? ($150,000 to < $200,000)";
+      2023 "Less than $100,000 ($75,000 to < $100,000)", "Less than $150,000 ($100,000 to <
+      $150,000)" and "Less than $200,000 ($150,000 to < $200,000)". The codes 1-11, 77 and 99,
+      the other labels, the question and the label, "Income Level", are the same.
+
+  # Diabetes (pdt-brfss #6): the rule leaves these pairs unlinked over punctuation.
+  - from: {release: "2015", name: DIABETE3}
+    to: {release: "2016", name: DIABETE3}
+    relations: [same_item]
+    source: brfss-2016-codebook
+    location: DIABETE3
+    note: >
+      The 2015 label is "Ever told) you have diabetes", missing its opening parenthesis; 2016 is
+      "(Ever told) you have diabetes". The question and the codes (1 Yes; 2 Yes, but female told
+      only during pregnancy; 3 No; 4 No, pre-diabetes or borderline diabetes; 7; 9) are the same.
+  - from: {release: "2018", name: DIABETE3}
+    to: {release: "2019", name: DIABETE4}
+    relations: [renamed, wording_changed]
+    source: brfss-2019-codebook
+    location: DIABETE4
+    note: >
+      2018 DIABETE3: "(Ever told) you have diabetes (If Yes and respondent is female, ask Was this
+      only when you were pregnant?. ...)"; 2019 DIABETE4: "(Ever told) (you had) diabetes? (If Yes
+      and respondent is female, ask Was this only when you were pregnant?. ...)", with the label
+      "(Ever told) you had diabetes". The codes and their labels (1 Yes; 2 Yes, but female told
+      only during pregnancy; 3 No; 4 No, pre-diabetes or borderline diabetes; 7 Don't know/Not
+      Sure; 9 Refused) are the same. CDC's 2019 documents don't state the rename (checked
+      2026-12-08); the wording moves from "you have" to "(you had)".
+  - from: {release: "2022", name: DIABETE4}
+    to: {release: "2023", name: DIABETE4}
+    relations: [same_item]
+    source: brfss-2023-codebook
+    location: DIABETE4
+    note: >
+      2022: "(If Yes and respondent is female, ask Was this only when you were pregnant?. If
+      Respondent says ...)"; 2023: "(If Yes - and respondent is female, ask Was this only when you
+      were pregnant? If Respondent says ...)". Only punctuation differs; the codes and labels are
+      the same.
+  - from: {release: "2023", name: DIABETE4}
+    to: {release: "2024", name: DIABETE4}
+    relations: [same_item]
+    source: brfss-2024-codebook
+    location: DIABETE4
+    note: >
+      2023: "(If Yes - and respondent is female, ask Was this only when you were pregnant? If
+      Respondent says ...)"; 2024: "(If Yes and respondent is female, ask Was this only when you
+      were pregnant?. If Respondent says ...)". Only punctuation differs; the codes and labels are
+      the same.
