@@ -1,6 +1,6 @@
 {
  "pdt_version": "0.5.0",
- "inputs_sha256": "3542b314397c5ea2e9a8b336ad4841d3a2ab57bd9547111148610052dff0dad5",
+ "inputs_sha256": "8dca97c7f7f506d777c6d2c4432d69019f67c2003453377c165649293defb15b",
  "generator_sha256": "276a2da125e2647666ed14e612f61b59be0d6f81dacd0925714bc994e39c11ca",
  "dataset": "brfss",
  "max_tokens": 20000,
@@ -48,22 +48,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 69,
+   "count": 63,
    "files": [
     {
      "path": "shards/table/all.jsonl",
      "form": "jsonl",
-     "variables": 69,
-     "tokens": 4417
+     "variables": 63,
+     "tokens": 4209
     },
     {
      "path": "shards/table/all.txt",
      "form": "txt",
-     "variables": 69,
-     "tokens": 1796
+     "variables": 63,
+     "tokens": 1599
     }
    ]
   },
@@ -112,7 +112,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -176,7 +176,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -240,7 +240,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -304,22 +304,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2011-section-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2151
+     "variables": 8,
+     "tokens": 3313
     },
     {
      "path": "shards/group/2011-section-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 390
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -368,7 +368,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -432,7 +432,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -496,7 +496,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -560,22 +560,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2011-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 564
+     "variables": 2,
+     "tokens": 965
     },
     {
      "path": "shards/group/2011-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 270
+     "variables": 2,
+     "tokens": 332
     }
    ]
   },
@@ -624,7 +624,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -688,7 +688,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -752,7 +752,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -816,7 +816,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -880,7 +880,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -944,7 +944,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -1008,22 +1008,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2012-section-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2137
+     "variables": 8,
+     "tokens": 3445
     },
     {
      "path": "shards/group/2012-section-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 390
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -1072,7 +1072,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -1136,7 +1136,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -1200,7 +1200,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -1264,22 +1264,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2012-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 564
+     "variables": 2,
+     "tokens": 937
     },
     {
      "path": "shards/group/2012-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 270
+     "variables": 2,
+     "tokens": 332
     }
    ]
   },
@@ -1328,7 +1328,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -1392,7 +1392,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -1456,7 +1456,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -1520,7 +1520,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -1584,7 +1584,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -1648,7 +1648,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -1712,22 +1712,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2013-section-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2151
+     "variables": 8,
+     "tokens": 3448
     },
     {
      "path": "shards/group/2013-section-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 390
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -1776,7 +1776,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -1840,7 +1840,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -1904,7 +1904,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -1968,22 +1968,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2013-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 536
+     "variables": 2,
+     "tokens": 937
     },
     {
      "path": "shards/group/2013-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 270
+     "variables": 2,
+     "tokens": 332
     }
    ]
   },
@@ -2032,7 +2032,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -2096,7 +2096,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -2160,7 +2160,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -2224,7 +2224,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -2288,7 +2288,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -2352,7 +2352,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -2416,22 +2416,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2014-section-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2137
+     "variables": 8,
+     "tokens": 3445
     },
     {
      "path": "shards/group/2014-section-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 390
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -2480,7 +2480,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -2544,7 +2544,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -2608,7 +2608,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -2672,22 +2672,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2014-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 564
+     "variables": 2,
+     "tokens": 1002
     },
     {
      "path": "shards/group/2014-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 270
+     "variables": 2,
+     "tokens": 332
     }
    ]
   },
@@ -2736,7 +2736,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -2800,7 +2800,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -2864,7 +2864,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -2928,7 +2928,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -2992,7 +2992,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -3056,7 +3056,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -3120,22 +3120,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2015-section-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2137
+     "variables": 8,
+     "tokens": 3444
     },
     {
      "path": "shards/group/2015-section-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 390
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -3184,7 +3184,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -3248,7 +3248,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -3312,7 +3312,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -3376,22 +3376,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2015-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 536
+     "variables": 2,
+     "tokens": 968
     },
     {
      "path": "shards/group/2015-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 270
+     "variables": 2,
+     "tokens": 332
     }
    ]
   },
@@ -3440,7 +3440,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -3504,7 +3504,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -3568,7 +3568,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -3632,7 +3632,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -3696,7 +3696,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -3760,7 +3760,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -3824,22 +3824,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2016-section-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2132
+     "variables": 8,
+     "tokens": 3459
     },
     {
      "path": "shards/group/2016-section-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 390
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -3888,7 +3888,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -3952,7 +3952,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -4016,7 +4016,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -4080,22 +4080,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2016-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 564
+     "variables": 2,
+     "tokens": 1000
     },
     {
      "path": "shards/group/2016-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 270
+     "variables": 2,
+     "tokens": 332
     }
    ]
   },
@@ -4144,7 +4144,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -4208,7 +4208,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -4272,7 +4272,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -4336,7 +4336,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -4400,7 +4400,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -4464,7 +4464,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -4528,22 +4528,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 3,
+   "count": 6,
    "files": [
     {
      "path": "shards/group/2017-module-calculated-variables-module-section-number-8.jsonl",
      "form": "jsonl",
-     "variables": 3,
-     "tokens": 1474
+     "variables": 6,
+     "tokens": 2836
     },
     {
      "path": "shards/group/2017-module-calculated-variables-module-section-number-8.txt",
      "form": "txt",
-     "variables": 3,
-     "tokens": 320
+     "variables": 6,
+     "tokens": 467
     }
    ]
   },
@@ -4592,7 +4592,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -4656,7 +4656,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -4720,7 +4720,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -4784,22 +4784,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2017-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 562
+     "variables": 2,
+     "tokens": 998
     },
     {
      "path": "shards/group/2017-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 268
+     "variables": 2,
+     "tokens": 330
     }
    ]
   },
@@ -4848,7 +4848,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -4912,7 +4912,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -4976,7 +4976,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -5040,7 +5040,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -5104,7 +5104,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -5168,7 +5168,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -5232,7 +5232,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -5296,7 +5296,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -5360,22 +5360,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 3,
+   "count": 6,
    "files": [
     {
      "path": "shards/group/2018-module-calculated-variables-module-section-number-8.jsonl",
      "form": "jsonl",
-     "variables": 3,
-     "tokens": 1474
+     "variables": 6,
+     "tokens": 2837
     },
     {
      "path": "shards/group/2018-module-calculated-variables-module-section-number-8.txt",
      "form": "txt",
-     "variables": 3,
-     "tokens": 320
+     "variables": 6,
+     "tokens": 467
     }
    ]
   },
@@ -5424,7 +5424,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -5488,7 +5488,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -5552,7 +5552,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -5616,22 +5616,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2018-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 562
+     "variables": 2,
+     "tokens": 998
     },
     {
      "path": "shards/group/2018-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 268
+     "variables": 2,
+     "tokens": 330
     }
    ]
   },
@@ -5680,7 +5680,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -5744,7 +5744,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -5808,7 +5808,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -5872,7 +5872,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -5936,7 +5936,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -6000,7 +6000,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -6064,7 +6064,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -6128,22 +6128,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2019-module-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2146
+     "variables": 8,
+     "tokens": 3479
     },
     {
      "path": "shards/group/2019-module-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 389
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -6192,7 +6192,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -6256,7 +6256,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -6320,7 +6320,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -6384,7 +6384,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -6448,22 +6448,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2019-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 560
+     "variables": 2,
+     "tokens": 993
     },
     {
      "path": "shards/group/2019-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 269
+     "variables": 2,
+     "tokens": 331
     }
    ]
   },
@@ -6512,7 +6512,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -6576,7 +6576,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -6640,7 +6640,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -6704,7 +6704,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -6768,7 +6768,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -6832,22 +6832,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2020-module-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2163
+     "variables": 8,
+     "tokens": 3505
     },
     {
      "path": "shards/group/2020-module-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 389
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -6896,7 +6896,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -6960,7 +6960,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -7024,7 +7024,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -7088,7 +7088,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -7152,22 +7152,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2020-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 563
+     "variables": 2,
+     "tokens": 999
     },
     {
      "path": "shards/group/2020-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 269
+     "variables": 2,
+     "tokens": 331
     }
    ]
   },
@@ -7216,7 +7216,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -7280,7 +7280,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -7344,7 +7344,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -7408,7 +7408,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -7472,7 +7472,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -7536,22 +7536,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2021-module-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2163
+     "variables": 8,
+     "tokens": 3538
     },
     {
      "path": "shards/group/2021-module-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 389
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -7600,7 +7600,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -7664,7 +7664,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -7728,7 +7728,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -7792,7 +7792,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -7856,22 +7856,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2021-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 563
+     "variables": 2,
+     "tokens": 999
     },
     {
      "path": "shards/group/2021-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 269
+     "variables": 2,
+     "tokens": 331
     }
    ]
   },
@@ -7920,7 +7920,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -7984,7 +7984,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -8048,7 +8048,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -8112,7 +8112,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -8176,7 +8176,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -8240,22 +8240,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2022-module-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2143
+     "variables": 8,
+     "tokens": 3509
     },
     {
      "path": "shards/group/2022-module-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 389
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -8304,7 +8304,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -8368,7 +8368,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -8432,7 +8432,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -8496,7 +8496,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -8560,22 +8560,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2022-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 560
+     "variables": 2,
+     "tokens": 987
     },
     {
      "path": "shards/group/2022-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 269
+     "variables": 2,
+     "tokens": 331
     }
    ]
   },
@@ -8624,7 +8624,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -8688,7 +8688,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -8752,7 +8752,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -8816,7 +8816,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -8880,7 +8880,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -8944,7 +8944,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -9008,22 +9008,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2023-module-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2143
+     "variables": 8,
+     "tokens": 3509
     },
     {
      "path": "shards/group/2023-module-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 389
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -9072,7 +9072,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -9136,7 +9136,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -9200,7 +9200,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -9264,7 +9264,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -9328,22 +9328,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2023-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 560
+     "variables": 2,
+     "tokens": 989
     },
     {
      "path": "shards/group/2023-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 269
+     "variables": 2,
+     "tokens": 330
     }
    ]
   },
@@ -9392,7 +9392,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -9456,7 +9456,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -9520,7 +9520,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -9584,7 +9584,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -9648,7 +9648,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -9712,7 +9712,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -9776,22 +9776,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2024-module-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2143
+     "variables": 8,
+     "tokens": 3509
     },
     {
      "path": "shards/group/2024-module-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 389
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -9840,7 +9840,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -9904,7 +9904,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -9968,7 +9968,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -10032,7 +10032,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -10096,22 +10096,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2024-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 560
+     "variables": 2,
+     "tokens": 987
     },
     {
      "path": "shards/group/2024-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 269
+     "variables": 2,
+     "tokens": 331
     }
    ]
   },
@@ -10160,7 +10160,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -10224,7 +10224,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -10288,7 +10288,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -10352,7 +10352,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 3,
@@ -10416,7 +10416,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -10480,7 +10480,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -10544,22 +10544,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 5,
+   "count": 8,
    "files": [
     {
      "path": "shards/group/2025-module-calculated-variables.jsonl",
      "form": "jsonl",
-     "variables": 5,
-     "tokens": 2143
+     "variables": 8,
+     "tokens": 3509
     },
     {
      "path": "shards/group/2025-module-calculated-variables.txt",
      "form": "txt",
-     "variables": 5,
-     "tokens": 389
+     "variables": 8,
+     "tokens": 536
     }
    ]
   },
@@ -10608,7 +10608,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -10672,7 +10672,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -10736,7 +10736,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -10800,7 +10800,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -10864,22 +10864,22 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 1,
+   "count": 2,
    "files": [
     {
      "path": "shards/group/2025-section-chronic-health-conditions.jsonl",
      "form": "jsonl",
-     "variables": 1,
-     "tokens": 560
+     "variables": 2,
+     "tokens": 987
     },
     {
      "path": "shards/group/2025-section-chronic-health-conditions.txt",
      "form": "txt",
-     "variables": 1,
-     "tokens": 269
+     "variables": 2,
+     "tokens": 331
     }
    ]
   },
@@ -10928,7 +10928,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 1,
@@ -10992,7 +10992,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -11056,7 +11056,7 @@
     "2024",
     "2025"
    ],
-   "n_in_scope": 341,
+   "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
    "count": 2,
@@ -11080,8 +11080,8 @@
  "across_releases": [
   {
    "path": "variables.txt",
-   "variables": 71,
-   "tokens": 2325
+   "variables": 67,
+   "tokens": 2323
   }
  ],
  "using": [
