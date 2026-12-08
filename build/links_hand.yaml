@@ -134,3 +134,28 @@ links:
       Respondent says ...)"; 2024: "(If Yes and respondent is female, ask Was this only when you
       were pregnant?. If Respondent says ...)". Only punctuation differs; the codes and labels are
       the same.
+
+  # Drink days (codes_extended, PublicDataToolkit v0.6.0): CDC narrowed the documented ranges to the
+  # values that can occur. No value in either year's data is in the part dropped.
+  - from: {release: "2015", name: ALCDAY5}
+    to: {release: "2016", name: ALCDAY5}
+    relations: [codes_extended]
+    source: brfss-2016-codebook
+    location: ALCDAY5
+    note: >
+      The 2015 codebook gives the ranges 101-199 "Days per week" and 201-299 "Days in past 30
+      days"; 2016 gives 101-107 and 201-230. Every code in both keeps its meaning (1_ _ days per
+      week, 2_ _ days in the past 30, 888 none, 777, 999), and the question and label are the same.
+      The codes removed, 108-199 and 231-299, can't be answers (more than 7 days a week or 30
+      days), and none occurs in the 2014, 2015 or 2016 data (counted 2026-12-08).
+  - from: {release: "2024", name: ALCDAY4}
+    to: {release: "2025", name: ALCDAY4}
+    relations: [codes_extended]
+    source: brfss-2025-codebook
+    location: ALCDAY4
+    note: >
+      The 2024 codebook gives the ranges 101-199 "Days per week" and 201-299 "Days in past 30
+      days", and lists a code 100 with no label (one case in the 2024 data); 2025 gives 101-107
+      and 201-230 and no code 100. Every code in both keeps its meaning, and the question and
+      label are the same. None of the codes removed (100, 108-199, 231-299) is a possible answer,
+      and only 100 occurs, once, in the 2024 data (counted 2026-12-08).
