@@ -1,7 +1,7 @@
 {
- "pdt_version": "0.5.0",
- "inputs_sha256": "8dca97c7f7f506d777c6d2c4432d69019f67c2003453377c165649293defb15b",
- "generator_sha256": "276a2da125e2647666ed14e612f61b59be0d6f81dacd0925714bc994e39c11ca",
+ "pdt_version": "0.6.0",
+ "inputs_sha256": "79e76ab692e95185956691b9f7d46e0e76919b4e5b6d193dd4c1ff811ec8937b",
+ "generator_sha256": "00e1b460f804366f5a143649f41dc252c47d20351d5ff8d08f040bb7899bcb3d",
  "dataset": "brfss",
  "max_tokens": 20000,
  "shards": [
@@ -51,19 +51,19 @@
    "n_in_scope": 401,
    "rule_versions": {},
    "notes": [],
-   "count": 63,
+   "count": 29,
    "files": [
     {
      "path": "shards/table/all.jsonl",
      "form": "jsonl",
-     "variables": 63,
-     "tokens": 4209
+     "variables": 29,
+     "tokens": 3603
     },
     {
      "path": "shards/table/all.txt",
      "form": "txt",
-     "variables": 63,
-     "tokens": 1599
+     "variables": 29,
+     "tokens": 1055
     }
    ]
   },
@@ -11080,8 +11080,8 @@
  "across_releases": [
   {
    "path": "variables.txt",
-   "variables": 67,
-   "tokens": 2323
+   "variables": 40,
+   "tokens": 1827
   }
  ],
  "using": [
